@@ -1,0 +1,16 @@
+# Keeps the actions in .github/workflows up to date. GitHub retires old Node.js runtimes for
+# actions, and a workflow that pins an action built on a retired one stops running, so the
+# poller would stop archiving until someone bumps it by hand. Runtime changes come with major
+# versions, so minor and patch releases are left alone.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-minor", "version-update:semver-patch"]
+    groups:
+      actions:
+        patterns: ["*"]
