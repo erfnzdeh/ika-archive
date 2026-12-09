@@ -456,11 +456,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-10T12:50:00",
-      "estimated": null,
+      "estimated": "2026-12-10T18:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -469,7 +469,27 @@
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T00:50:57+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-10T18:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27605": {
       "flight_number": "IRM5118",
@@ -1172,11 +1192,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-10T05:50:00",
-      "estimated": null,
+      "estimated": "2026-12-10T12:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1201,6 +1221,25 @@
             "chute_text": [
               "06",
               "30"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T00:50:57+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-10T12:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
             ]
           }
         }
