@@ -616,8 +616,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-09T22:51:05+03:30",
+      "gone_at": "2026-12-09T23:00:57+03:30",
       "history": [
         {
           "at": "2026-12-09T20:00:56+03:30",
@@ -868,8 +868,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-09T22:51:05+03:30",
+      "gone_at": "2026-12-09T23:00:57+03:30",
       "history": [
         {
           "at": "2026-12-09T20:51:20+03:30",
@@ -1087,19 +1087,49 @@
       },
       "scheduled": "2026-12-09T21:05:00",
       "estimated": "2026-12-09T23:00:00",
-      "actual": null,
+      "actual": "2026-12-09T22:58:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-09T15:01:19+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T23:00:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-09T22:58:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27572": {
       "flight_number": "SHI7341",
@@ -1389,14 +1419,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T23:00:57+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27585": {
       "flight_number": "IZG3021",
@@ -1880,7 +1926,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
@@ -1942,6 +1991,18 @@
             "estimated": [
               "2026-12-09T21:00:00",
               "2026-12-09T22:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-09T23:00:57+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
             ]
           }
         }
