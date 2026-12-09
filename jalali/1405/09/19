@@ -1113,15 +1113,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
-      "check_in_text": "61-64",
-      "chute_text": "06",
+      "check_in_text": "15-18",
+      "chute_text": "30",
       "check_in_start": "2026-12-10T02:50:00",
       "check_in_end": "2026-12-10T05:05:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T22:31:00+03:30",
+          "changes": {
+            "check_in_text": [
+              "61-64",
+              "15-18"
+            ],
+            "chute_text": [
+              "06",
+              "30"
+            ]
+          }
+        }
+      ]
     },
     "29093": {
       "flight_number": "SHR5293",
