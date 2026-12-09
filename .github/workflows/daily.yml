@@ -1,0 +1,104 @@
+name: Daily Build
+
+# Once a day, after midnight in Tehran: rebuild the monthly full files, publish the release files
+# and refresh the data branch. The day files themselves are kept up to date by poll.yml.
+on:
+  schedule:
+    - cron: "45 20 * * *" # 00:15 in Tehran (UTC+03:30)
+  workflow_dispatch:
+    inputs:
+      force_release:
+        type: boolean
+        description: "Publish a release even if the full files did not change"
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.4.0
+
+      - name: Install Dependencies
+        run: uv sync --no-dev
+
+      - name: Rebuild full files
+        run: uv run --no-sync python -m ika_archive aggregate
+
+      - name: Verify archive
+        run: uv run --no-sync python -m ika_archive verify
+
+      - name: Check if there are any changes
+        id: verify_diff
+        run: |
+          if [ -n "$(git status --porcelain -- gregorian jalali)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and Push Changes
+        if: steps.verify_diff.outputs.changed == 'true'
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gregorian jalali
+          git commit -m "Update full files - $(TZ=Asia/Tehran date +'%Y/%m/%d')"
+          # poll.yml pushes every 10 minutes. It only touches day files, so the rebase is clean.
+          for attempt in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+      - name: Generate artifacts
+        if: steps.verify_diff.outputs.changed == 'true' || inputs.force_release
+        run: |
+          echo "TAG_NAME=$(TZ=Asia/Tehran date +%Y%m%d%H%M)" >> "$GITHUB_ENV"
+          uv run --no-sync python -m ika_archive artifacts
+
+      - name: Upload result as release
+        if: steps.verify_diff.outputs.changed == 'true' || inputs.force_release
+        uses: ncipollo/release-action@v1
+        with:
+          artifacts: "artifact/*.*"
+          token: ${{ secrets.GITHUB_TOKEN }}
+          tag: ${{ env.TAG_NAME }}
+          name: ${{ env.TAG_NAME }}
+
+      # Keeps the 10 newest releases and deletes the rest with their tags.
+      - name: Delete old releases
+        if: steps.verify_diff.outputs.changed == 'true' || inputs.force_release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release list --limit 1000 --json tagName,createdAt \
+            --jq 'sort_by(.createdAt) | reverse | .[10:][] | .tagName' |
+          while read -r tag; do
+            gh release delete "$tag" --cleanup-tag --yes
+          done
+
+      # Replaces the data branch with one commit holding artifact/, in a single force push. GitHub
+      # refuses files over 100 MB in git, so larger release files are only in the release.
+      - name: Push artifacts to data branch
+        if: steps.verify_diff.outputs.changed == 'true' || inputs.force_release
+        run: |
+          find artifact -type f -size +95M -print -delete
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/data-branch-index"
+          git --work-tree=artifact add --all
+          commit=$(git commit-tree "$(git write-tree)" -m "Generate and update data")
+          git push --force origin "${commit}:refs/heads/data"

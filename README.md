@@ -1,0 +1,208 @@
+# IKA Flight Board Archive
+
+This repository archives the flight board of Imam Khomeini International Airport (IKA, OIIE) in Tehran, as published
+on the [ikac.ir flight list](https://www.ikac.ir/fa-IR/airport.ikac/5257/page/%D9%84%DB%8C%D8%B3%D8%AA-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D9%87%D8%A7).
+A GitHub Actions workflow reads the board every 10 minutes and commits every change.
+
+The board only shows today's flights that are not done yet, and the site keeps no history: a flight disappears once it
+has left or its passengers are out, and there is no way to ask for an earlier day. This repository is that history.
+
+## Table of Contents
+
+- [Structure](#structure)
+    * [`{year}/{month}/{day}` file model](#yearmonthday-file-model)
+    * [`full` file model](#full-file-model)
+    * [History](#history)
+- [Files](#files)
+- [Usage](#usage)
+- [Caveats](#caveats)
+- [Development](#development)
+- [License](#license)
+
+## Structure
+
+The repository has two data directories, `gregorian` and `jalali`. A day file is the same in both; only its path
+differs.
+
+```text
+├── gregorian
+│   └── {year}
+│       └── {month}
+│           ├── full -> every day in that month
+│           └── {day}
+├── jalali
+│   └── {year}
+│       └── {month}
+│           ├── full -> every day in that month
+│           └── {day}
+├── ika_archive -> the scripts that update the archive (see Development)
+└── tests
+```
+
+> The archive starts on 2026/12/09 (1405/09/18). There are no yearly `full` files: a year of flights would pass
+> GitHub's 100 MB limit for one file. Use the release files for longer spans.
+
+### `{year}/{month}/{day}` file model
+
+A day file holds the flights **scheduled** on that day, keyed by the board's flight `id`. A flight delayed past
+midnight stays in the day it was scheduled for.
+
+```text
+{
+  "arrivals": {
+    "{id}": {
+      "flight_number": <string>,           // ICAO-style, e.g. "IRB9791"
+      "iata_code": <string>,               // IATA-style, e.g. "B99791"
+      "airline": {"en": <string>, "fa": <string>},
+      "airport": {"en": <string>, "fa": <string>},   // where the flight comes from
+      "terminal": {"en": <string>, "fa": <string>},  // "One" / "یک", "Salam" / "سلام"
+      "scheduled": <datetime>,
+      "estimated": <datetime>,
+      "actual": <datetime>,
+      "dispatch_status": {"en": <string>, "fa": <string>},  // "On Time", "Delayed", "Arrived", ...
+      "remark": {"en": <string>, "fa": <string>},           // "Landed", "Passport Inspection", ...
+      "flight_status": <string>,           // "Operational"
+      "type": <string>,                    // "operational"
+      "belt": <string>,                    // baggage belt
+      "first_seen": <timestamp>,
+      "last_seen": <timestamp>,
+      "history": [<change>, ...]
+    }
+  },
+  "departures": {
+    "{id}": {
+      ...the same fields, without "belt", and "airport" is the destination, plus:
+      "airport_two": {"en": <string>, "fa": <string>},     // a second destination, when there is one
+      "gate": <string>,
+      "check_in_text": <string>,           // check-in counters, e.g. "138-140"
+      "chute_text": <string>,              // baggage chute
+      "check_in_start": <datetime>,
+      "check_in_end": <datetime>,
+      "gate_end": <datetime>
+    }
+  }
+}
+```
+
+- Every `<datetime>` is Tehran local time without an offset, as the board gives it: `2026-12-09T15:00:00`. The board
+  splits each one into a date and a time; the archive joins them.
+- `first_seen` and `last_seen` are when the archive first and last saw the flight on the board, as Tehran time with its
+  offset: `2026-12-09T15:01:19+03:30`. `last_seen` is roughly when the flight left the board.
+- An empty value is `null`. A name has `null` for a language the board left empty.
+- Fields the board adds in the future are kept as they come, after the known ones.
+
+### `full` file model
+
+Every month directory has a `full` file with every day of that month (so far, for the current month). It is written
+without whitespace.
+
+```text
+{
+  "{date}": <day file>
+}
+```
+
+`{date}` is `YYYY/MM/DD` in the directory's calendar.
+
+### History
+
+Each time a reading differs from the stored state of a flight, the difference is appended to its `history`:
+
+```json
+{
+  "at": "2026-12-09T15:41:02+03:30",
+  "changes": {
+    "estimated": ["2026-12-09T16:10:00", "2026-12-09T16:25:00"],
+    "dispatch_status": [{"en": "On Time", "fa": "به‌ موقع"}, {"en": "Delayed", "fa": "تاخیر دارد"}]
+  }
+}
+```
+
+Each change is `[old, new]`, so the state of a flight at any reading can be rebuilt from its current state going back,
+or from its first state going forward. The git history of the day files has every reading too.
+
+## Files
+
+Every night (after 00:15 Tehran time) the daily workflow publishes these release files:
+
+- `flights.csv`: one row per flight, in its last state, with English and Persian names in separate columns
+- `changes.csv`: one row per changed value (`direction, id, date, flight_number, at, field, from, to`)
+- `{calendar}_all.min.json`: every day, keyed by date
+- `{calendar}_31days.min.json`: the last 31 days
+- `{calendar}_7days.min.json`: the last 7 days
+
+`{calendar}` is `gregorian` or `jalali`. Only the 10 newest releases are kept, so always ask for the latest one:
+
+```bash
+curl -Ls https://github.com/erfnzdeh/ika-archive/releases/latest/download/flights.csv
+```
+
+The same files are on the `data` branch, which always has a single commit. Use it if the release links give you CORS
+errors:
+
+```text
+https://raw.githubusercontent.com/erfnzdeh/ika-archive/data/flights.csv
+https://cdn.jsdelivr.net/gh/erfnzdeh/ika-archive@data/gregorian_7days.min.json
+```
+
+## Usage
+
+```bash
+# == Bash + jq: today's delayed departures ==
+curl -s https://raw.githubusercontent.com/erfnzdeh/ika-archive/main/gregorian/2026/12/09 |
+  jq '.departures[] | select(.dispatch_status.en == "Delayed") | {flight_number, airport: .airport.en, scheduled, estimated}'
+```
+
+```python
+# == Python: one day ==
+import requests
+
+day = requests.get('https://raw.githubusercontent.com/erfnzdeh/ika-archive/main/jalali/1405/09/18').json()
+for flight_id, flight in day['arrivals'].items():
+    print(flight['flight_number'], flight['airport']['fa'], flight['scheduled'], flight['actual'])
+```
+
+```python
+# == pandas: every flight so far ==
+import pandas as pd
+
+flights = pd.read_csv('https://github.com/erfnzdeh/ika-archive/releases/latest/download/flights.csv',
+                      parse_dates=['scheduled', 'estimated', 'actual'])
+flights['delay'] = flights['actual'] - flights['scheduled']
+```
+
+## Caveats
+
+- **Readings are 10 minutes apart at best.** GitHub may start scheduled runs late or skip them when it is busy. A
+  change that comes and goes between two readings is not recorded, and a flight that appears and leaves the board
+  between readings is missed.
+- **A missed day cannot be filled in.** The board only has today. `verify` lists days with no flights.
+- **The data is what the board shows.** Times are as published by IKAC, and `actual` is often empty for flights that
+  left the board quickly.
+- **The board's `id`** is IKAC's number for the flight on the board; it is not a flight number and may not be unique
+  across years.
+
+## Development
+
+The archive is maintained by the `ika_archive` package, run with [uv](https://docs.astral.sh/uv/):
+
+```bash
+uv sync
+uv run python -m ika_archive poll                          # read the board once and update the day files
+uv run python -m ika_archive poll --count 6 --interval 600 # six readings, 10 minutes apart
+uv run python -m ika_archive aggregate                     # rewrite the monthly full files
+uv run python -m ika_archive verify                        # check the day files and that both calendars agree
+uv run python -m ika_archive artifacts                     # write the release files to artifact/
+uv run pytest
+```
+
+The board is read from the endpoint the ikac.ir page itself uses
+(`/fa-IR/airport.ikac/5257/16027/Modules/ModuleViewer/Render?lang={en|fa}`). It answers with JSON whose `data` field
+is a `<script>` holding a JavaScript object literal; `ika_archive/source.py` converts it to JSON. If the layout
+changes, `poll` exits with an error instead of storing bad data.
+
+Set `IKA_ARCHIVE_USER_AGENT` to change the User-Agent sent to ikac.ir.
+
+## License
+
+The code is under the MIT license. The flight data is published by Imam Khomeini Airport City Company (IKAC).

@@ -1,0 +1,66 @@
+name: Poll Flight Board
+
+# The board only shows today's flights that are not done yet, and cannot be read back in time,
+# so it is read every 10 minutes and every change is committed. GitHub may start scheduled runs
+# late or skip them when it is busy; a missed run loses detail, not whole days.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# A run that starts while the previous one is still going waits for it instead of racing on the push.
+concurrency:
+  group: poll
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.4.0
+
+      - name: Install Dependencies
+        run: uv sync --no-dev
+
+      # If only the Persian board fails, the English reading is still stored and committed, so this
+      # step carries on and the job fails at the end instead.
+      - name: Read the board
+        id: poll
+        continue-on-error: true
+        run: uv run --no-sync python -m ika_archive poll
+
+      - name: Verify archive
+        run: uv run --no-sync python -m ika_archive verify
+
+      - name: Commit and Push Changes
+        run: |
+          # git status, unlike git diff, also sees new day files.
+          if [ -z "$(git status --porcelain -- gregorian jalali)" ]; then
+            echo "No changes"
+            exit 0
+          fi
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gregorian jalali
+          git commit -m "Update flights - $(TZ=Asia/Tehran date +'%Y/%m/%d %H:%M')"
+          # The daily workflow may have pushed meanwhile. It only touches the full files, so the rebase is clean.
+          for attempt in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+      - name: Fail if the reading failed
+        if: steps.poll.outcome == 'failure'
+        run: |
+          echo "::error::Reading the board failed or its layout changed; see the 'Read the board' step."
+          exit 1
