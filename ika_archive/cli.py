@@ -34,6 +34,14 @@ def main(argv: list[str] | None = None) -> int:
     stats = commands.add_parser("stats", help="write the delay statistics: facts.json, summary.json, live.json")
     stats.add_argument("--out", type=Path, help="the output directory (default: stats/ in the archive)")
 
+    backup = commands.add_parser("backup", help="copy the archive to Zenodo, the Internet Archive or Software Heritage")
+    backup.add_argument(
+        "target", choices=["snapshot", "zenodo", "internet-archive", "software-heritage"], help="what to do"
+    )
+    backup.add_argument("--dir", type=Path, help="the snapshot directory (default: backup/ in the archive)")
+    backup.add_argument("--repository", help="the repository's public URL (default: the GitHub repository)")
+    backup.add_argument("--create", action="store_true", help="zenodo: publish a new record from .zenodo.json")
+
     args = parser.parse_args(argv)
     archive = Archive(args.root)
     return {
@@ -42,6 +50,7 @@ def main(argv: list[str] | None = None) -> int:
         "artifacts": _artifacts,
         "verify": _verify,
         "stats": _stats,
+        "backup": _backup,
     }[args.command](
         archive, args
     )
@@ -122,3 +131,84 @@ def _stats(archive: Archive, args: argparse.Namespace) -> int:
     for path in write_data(archive, args.out or archive.root / "stats"):
         print(f"wrote {path} ({path.stat().st_size:,} bytes)")
     return 0
+
+
+def _backup(archive: Archive, args: argparse.Namespace) -> int:
+    import os
+
+    from . import backup
+
+    directory = args.dir or archive.root / "backup"
+    repository = args.repository or backup.REPOSITORY_URL
+    if not args.repository and os.environ.get("GITHUB_REPOSITORY"):
+        repository = f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{os.environ['GITHUB_REPOSITORY']}"
+
+    def skip(reason: str) -> int:
+        # A GitHub annotation, so a backup that never runs shows up on the run's summary page.
+        print(f"::warning::{args.target} backup skipped: {reason}")
+        return 0
+
+    try:
+        if args.target == "snapshot":
+            snapshot = backup.make_snapshot(archive, directory)
+            for path in snapshot.paths:
+                print(f"wrote {path} ({path.stat().st_size:,} bytes)")
+            return 0
+
+        if args.target == "software-heritage":
+            answer = backup.software_heritage(repository, token=backup.env("SWH_TOKEN"))
+            print(
+                f"Software Heritage save request {answer.get('id')} for {repository}: "
+                f"{answer.get('save_request_status')}, task {answer.get('save_task_status')}"
+            )
+            return 0 if answer.get("save_request_status") != "rejected" else 1
+
+        if args.target == "zenodo":
+            token = backup.env("ZENODO_TOKEN")
+            deposition = backup.env("ZENODO_DEPOSITION_ID")
+            if not token:
+                return skip("the ZENODO_TOKEN secret is not set")
+            if not deposition and not args.create:
+                return skip("the ZENODO_DEPOSITION_ID variable is not set (run once with --create to make the record)")
+            snapshot = backup.load_snapshot(directory)
+            record = backup.zenodo(
+                snapshot,
+                token=token,
+                deposition_id=deposition,
+                metadata_path=archive.root / ".zenodo.json",
+                base_url=backup.env("ZENODO_URL") or backup.ZENODO_URL,
+                create=args.create and not deposition,
+            )
+            links = record.get("links", {})
+            print(f"published Zenodo version {snapshot.date}: {links.get('html') or links.get('record_html')}")
+            print(f"DOI {record.get('doi')}, record {record.get('id')}, concept DOI {record.get('conceptdoi')}")
+            if not deposition:
+                print(f"::notice::Set the ZENODO_DEPOSITION_ID repository variable to {record.get('id')}")
+            return 0
+
+        if args.target == "internet-archive":
+            access, secret = backup.env("IA_ACCESS_KEY"), backup.env("IA_SECRET_KEY")
+            if not access or not secret:
+                return skip("the IA_ACCESS_KEY and IA_SECRET_KEY secrets are not set")
+            snapshot = backup.load_snapshot(directory)
+            identifier = backup.internet_archive(
+                snapshot,
+                access_key=access,
+                secret_key=secret,
+                repository_url=repository,
+                prefix=backup.env("IA_ITEM_PREFIX") or backup.IA_ITEM_PREFIX,
+                collection=backup.env("IA_COLLECTION") or backup.IA_COLLECTION,
+            )
+            print(f"uploaded https://archive.org/details/{identifier}")
+            # The Wayback captures are a bonus: one that fails does not fail the backup.
+            for url in backup.wayback_urls(repository):
+                try:
+                    answer = backup.wayback_save(url, access_key=access, secret_key=secret)
+                    print(f"Wayback Machine capture of {url}: {answer.get('job_id') or answer.get('message')}")
+                except backup.BackupError as error:
+                    print(f"::warning::Wayback Machine capture of {url} failed: {error}")
+            return 0
+    except backup.BackupError as error:
+        print(f"::error::{args.target} backup failed: {error}", file=sys.stderr)
+        return 1
+    raise AssertionError(args.target)

@@ -21,6 +21,7 @@ has left or its passengers are out, and there is no way to ask for an earlier da
     * [Readings](#readings)
 - [Files](#files)
 - [Usage](#usage)
+- [Backups](#backups)
 - [Caveats](#caveats)
 - [Development](#development)
 - [License](#license)
@@ -46,7 +47,7 @@ differs. The `readings` directory logs every reading of the board, in the same t
 │   │   └── {year}/{month}/{day} -> every reading made on that day
 │   └── jalali
 │       └── {year}/{month}/{day}
-├── ika_archive -> the scripts that update the archive (see Development)
+├── ika_archive -> the scripts that update and back up the archive (see Development)
 ├── dashboard -> the delay statistics website (see dashboard/README.md)
 └── tests
 ```
@@ -205,6 +206,44 @@ flights = pd.read_csv('https://github.com/erfnzdeh/ika-archive/releases/latest/d
 flights['delay'] = flights['actual'] - flights['scheduled']
 ```
 
+## Backups
+
+`backup.yml` keeps copies of the archive outside GitHub, so it outlives the repository or the account:
+
+| Where | When | What |
+|---|---|---|
+| [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/erfnzdeh/ika-archive) | weekly | the git repository with its full history (a "Save Code Now" request) |
+| [Internet Archive](https://archive.org/search?query=identifier%3Aika-flight-board-archive-%2A) | weekly | a snapshot as its own item, `ika-flight-board-archive-{YYYYMMDD}`, plus Wayback Machine captures of the dashboard and the `data` branch files |
+| Zenodo | monthly | the same snapshot as a new version of one record, so every version shares one concept DOI |
+
+A snapshot holds `ika-archive.zip` (the repository), `ika-archive.bundle` (a git bundle with the full history:
+`git clone ika-archive.bundle`), the release files, `SHA256SUMS` and `snapshot.json` (date, commit, sizes and hashes).
+Zenodo versions are permanent, so they are kept monthly. A target whose secrets are not set is skipped with a warning
+on the run's summary page. Run the workflow by hand from the Actions tab to back up now, to one target or all.
+
+To set it up, add these in **Settings > Secrets and variables > Actions**:
+
+- **Software Heritage** works without anything. A `SWH_TOKEN` secret (an API token from
+  [archive.softwareheritage.org](https://archive.softwareheritage.org/oidc/profile/)) raises the rate limit.
+- **Internet Archive**: the `IA_ACCESS_KEY` and `IA_SECRET_KEY` secrets, from
+  [archive.org/account/s3.php](https://archive.org/account/s3.php). The `IA_ITEM_PREFIX` (default
+  `ika-flight-board-archive`) and `IA_COLLECTION` (default `opensource_media`) variables change where items go.
+- **Zenodo**: a `ZENODO_TOKEN` secret, a personal access token with the `deposit:write` and `deposit:actions` scopes
+  from [zenodo.org/account/settings/applications](https://zenodo.org/account/settings/applications/). Then make the
+  first version once: run the workflow by hand with target `zenodo` and `zenodo_create` ticked. It publishes a record
+  from [`.zenodo.json`](.zenodo.json) and prints its id; save that id as the `ZENODO_DEPOSITION_ID` variable, and
+  every later run publishes a new version of that record. To try it first, set the `ZENODO_URL` variable to
+  `https://sandbox.zenodo.org` with a sandbox token.
+
+The same steps run locally, with the secrets as environment variables:
+
+```bash
+uv run python -m ika_archive backup snapshot           # write the snapshot to backup/
+uv run python -m ika_archive backup software-heritage
+uv run python -m ika_archive backup internet-archive   # needs IA_ACCESS_KEY and IA_SECRET_KEY
+uv run python -m ika_archive backup zenodo             # needs ZENODO_TOKEN and ZENODO_DEPOSITION_ID (or --create)
+```
+
 ## Caveats
 
 - **Readings are 10 minutes apart at best.** GitHub may start scheduled runs late or skip them when it is busy. A
@@ -228,6 +267,7 @@ uv run python -m ika_archive aggregate                     # rewrite the monthly
 uv run python -m ika_archive verify                        # check the day files and that both calendars agree
 uv run python -m ika_archive artifacts                     # write the release files to artifact/
 uv run python -m ika_archive stats                         # write the delay statistics to stats/
+uv run python -m ika_archive backup snapshot               # write a backup snapshot to backup/ (see Backups)
 uv run pytest
 ```
 

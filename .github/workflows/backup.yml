@@ -1,0 +1,106 @@
+name: Backup
+
+# Copies the archive outside GitHub, so it survives the repository or the account (see the Backups
+# section of the README for the secrets and variables to set):
+# - weekly: asks Software Heritage to crawl the repository, and uploads a snapshot (the repository
+#   as a zip, a git bundle with the full history, the release files) to the Internet Archive as
+#   its own item;
+# - monthly: publishes the same snapshot as a new version of the Zenodo record, under one concept
+#   DOI. Zenodo versions are permanent, so they are kept monthly.
+# A target whose secrets are missing is skipped with a warning on the run's summary.
+on:
+  schedule:
+    - cron: "30 21 * * 0" # weekly, Monday 01:00 in Tehran, after the daily build
+    - cron: "30 22 1 * *" # monthly, the 2nd at 02:00 in Tehran
+  workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        description: "Where to send a copy"
+        options: [all, software-heritage, internet-archive, zenodo]
+        default: all
+      zenodo_create:
+        type: boolean
+        description: "Zenodo: publish a new record from .zenodo.json (only when ZENODO_DEPOSITION_ID is not set)"
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backup
+  cancel-in-progress: false
+
+jobs:
+  software-heritage:
+    if: github.event.schedule == '30 21 * * 0' || inputs.target == 'all' || inputs.target == 'software-heritage'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0
+      - run: uv sync --no-dev
+      - name: Ask Software Heritage to archive the repository
+        env:
+          SWH_TOKEN: ${{ secrets.SWH_TOKEN }}
+        run: uv run --no-sync python -m ika_archive backup software-heritage
+
+  snapshot:
+    if: github.event_name == 'schedule' || inputs.target != 'software-heritage'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # The full history, for the git bundle.
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v10.4.0
+      - run: uv sync --no-dev
+      - name: Write the snapshot
+        run: uv run --no-sync python -m ika_archive backup snapshot --dir backup
+      - uses: actions/upload-artifact@v7
+        with:
+          name: snapshot
+          path: backup/
+          retention-days: 7
+
+  internet-archive:
+    needs: snapshot
+    if: github.event.schedule == '30 21 * * 0' || inputs.target == 'all' || inputs.target == 'internet-archive'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0
+      - run: uv sync --no-dev
+      - uses: actions/download-artifact@v8
+        with:
+          name: snapshot
+          path: backup/
+      - name: Upload the snapshot to the Internet Archive
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+          IA_ITEM_PREFIX: ${{ vars.IA_ITEM_PREFIX }}
+          IA_COLLECTION: ${{ vars.IA_COLLECTION }}
+        run: uv run --no-sync python -m ika_archive backup internet-archive --dir backup
+
+  zenodo:
+    needs: snapshot
+    if: github.event.schedule == '30 22 1 * *' || inputs.target == 'all' || inputs.target == 'zenodo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0
+      - run: uv sync --no-dev
+      - uses: actions/download-artifact@v8
+        with:
+          name: snapshot
+          path: backup/
+      - name: Publish the snapshot on Zenodo
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          ZENODO_DEPOSITION_ID: ${{ vars.ZENODO_DEPOSITION_ID }}
+          ZENODO_URL: ${{ vars.ZENODO_URL }}
+        run: uv run --no-sync python -m ika_archive backup zenodo --dir backup ${{ inputs.zenodo_create && '--create' || '' }}

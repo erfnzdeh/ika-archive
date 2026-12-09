@@ -1,0 +1,14 @@
+{
+  "upload_type": "dataset",
+  "title": "IKA Flight Board Archive",
+  "creators": [
+    {"name": "Erfanzadeh, Pourya"}
+  ],
+  "description": "<p>Every reading of the flight board of Imam Khomeini International Airport (IKA, OIIE) in Tehran, as published on ikac.ir, read every 10 minutes since 2026-12-09. The board only shows today's flights that are not done yet and keeps no history; this archive is that history.</p><p>Each version holds <code>ika-archive.zip</code> (the repository: day files in the Gregorian and Jalali calendars, the readings log and the code), <code>ika-archive.bundle</code> (a git bundle with the full history; restore it with <code>git clone ika-archive.bundle</code>), the release files (<code>flights.csv</code>, <code>changes.csv</code> and JSON files of the whole archive and the last 7 and 31 days), <code>SHA256SUMS</code> and <code>snapshot.json</code>. The file formats are described in the README inside the zip.</p><p>The live archive is at <a href=\"https://github.com/erfnzdeh/ika-archive\">github.com/erfnzdeh/ika-archive</a>. The code is under the MIT license. The flight data is published by Imam Khomeini Airport City Company (IKAC).</p>",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["flights", "aviation", "airport", "flight delays", "Tehran", "Iran", "IKA", "OIIE"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/erfnzdeh/ika-archive", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
