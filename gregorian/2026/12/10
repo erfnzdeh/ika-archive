@@ -16,11 +16,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-10T00:55:00",
-      "estimated": null,
+      "estimated": "2026-12-10T01:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -29,7 +29,27 @@
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T01:10:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-10T01:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27596": {
       "flight_number": "IRM056",
@@ -168,11 +188,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-10T01:35:00",
-      "estimated": null,
+      "estimated": "2026-12-10T04:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -181,7 +201,27 @@
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T01:10:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-10T04:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27598": {
       "flight_number": "IRM050",
@@ -1232,8 +1272,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
-      "check_in_text": "15-18",
-      "chute_text": "30",
+      "check_in_text": "51-54",
+      "chute_text": "08",
       "check_in_start": "2026-12-10T09:00:00",
       "check_in_end": "2026-12-10T11:15:00",
       "gate_end": null,
@@ -1283,6 +1323,19 @@
             "check_in_end": [
               "2026-12-10T05:05:00",
               "2026-12-10T11:15:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T01:10:59+03:30",
+          "changes": {
+            "check_in_text": [
+              "15-18",
+              "51-54"
+            ],
+            "chute_text": [
+              "30",
+              "08"
             ]
           }
         }
@@ -1888,15 +1941,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
-      "check_in_text": "51-53",
-      "chute_text": "08",
+      "check_in_text": "46-48",
+      "chute_text": "22",
       "check_in_start": "2026-12-10T07:45:00",
       "check_in_end": "2026-12-10T09:45:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T01:10:59+03:30",
+          "changes": {
+            "check_in_text": [
+              "51-53",
+              "46-48"
+            ],
+            "chute_text": [
+              "08",
+              "22"
+            ]
+          }
+        }
+      ]
     },
     "29105": {
       "flight_number": "CPN7953",
