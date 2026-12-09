@@ -38,6 +38,11 @@ jobs:
       - name: Read the board
         id: poll
         continue-on-error: true
+        # ikac.ir often does not answer requests from outside Iran, so the poller connects through a
+        # proxy on a server in Tehran that only opens tunnels to www.ikac.ir. Python's urllib picks
+        # it up from HTTPS_PROXY. Without the secret (in a fork, say) it connects directly.
+        env:
+          HTTPS_PROXY: ${{ secrets.IKA_PROXY }}
         run: uv run --no-sync python -m ika_archive poll
 
       - name: Verify archive
