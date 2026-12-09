@@ -7,6 +7,11 @@ A GitHub Actions workflow reads the board every 10 minutes and commits every cha
 The board only shows today's flights that are not done yet, and the site keeps no history: a flight disappears once it
 has left or its passengers are out, and there is no way to ask for an earlier day. This repository is that history.
 
+**Dashboard:** delay statistics computed from the archive (by airline, hour, route and flight number, rolling 3, 7 and
+30-day windows, a live board and more) are published at
+[erfnzdeh.github.io/ika-archive](https://erfnzdeh.github.io/ika-archive/) and updated after every reading. See
+[`dashboard/`](dashboard).
+
 ## Table of Contents
 
 - [Structure](#structure)
@@ -42,6 +47,7 @@ differs. The `readings` directory logs every reading of the board, in the same t
 │   └── jalali
 │       └── {year}/{month}/{day}
 ├── ika_archive -> the scripts that update the archive (see Development)
+├── dashboard -> the delay statistics website (see dashboard/README.md)
 └── tests
 ```
 
@@ -221,6 +227,7 @@ uv run python -m ika_archive poll --count 6 --interval 600 # six readings, 10 mi
 uv run python -m ika_archive aggregate                     # rewrite the monthly full files
 uv run python -m ika_archive verify                        # check the day files and that both calendars agree
 uv run python -m ika_archive artifacts                     # write the release files to artifact/
+uv run python -m ika_archive stats                         # write the delay statistics to stats/
 uv run pytest
 ```
 

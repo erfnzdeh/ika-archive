@@ -3,9 +3,9 @@ name: Tests
 on:
   push:
     branches: [main]
-    paths: ["ika_archive/**", "tests/**", "pyproject.toml", "uv.lock", ".github/workflows/tests.yml"]
+    paths: ["ika_archive/**", "tests/**", "dashboard/**", "pyproject.toml", "uv.lock", ".github/workflows/tests.yml"]
   pull_request:
-    paths: ["ika_archive/**", "tests/**", "pyproject.toml", "uv.lock", ".github/workflows/tests.yml"]
+    paths: ["ika_archive/**", "tests/**", "dashboard/**", "pyproject.toml", "uv.lock", ".github/workflows/tests.yml"]
 
 jobs:
   test:
@@ -15,3 +15,5 @@ jobs:
       - uses: astral-sh/setup-uv@v10.4.0
       - run: uv sync
       - run: uv run --no-sync pytest
+      # The dashboard's statistics library, with the Node.js that the runner image ships.
+      - run: node --test dashboard/site/js/

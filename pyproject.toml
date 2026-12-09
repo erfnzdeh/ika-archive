@@ -18,6 +18,6 @@ dev = [
 package = false
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "dashboard/tests"]
 pythonpath = ["."]
 addopts = ["-ra", "--strict-markers"]

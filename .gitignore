@@ -6,3 +6,5 @@ artifact/
 *.tmp
 .DS_Store
 .idea/
+_site/
+stats/

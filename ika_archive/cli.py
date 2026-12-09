@@ -31,10 +31,18 @@ def main(argv: list[str] | None = None) -> int:
     artifacts = commands.add_parser("artifacts", help="write the release files")
     artifacts.add_argument("--out", type=Path, help="the output directory (default: artifact/ in the archive)")
     commands.add_parser("verify", help="check that every day file is well-formed and both calendars agree")
+    stats = commands.add_parser("stats", help="write the delay statistics: facts.json, summary.json, live.json")
+    stats.add_argument("--out", type=Path, help="the output directory (default: stats/ in the archive)")
 
     args = parser.parse_args(argv)
     archive = Archive(args.root)
-    return {"poll": _poll, "aggregate": _aggregate, "artifacts": _artifacts, "verify": _verify}[args.command](
+    return {
+        "poll": _poll,
+        "aggregate": _aggregate,
+        "artifacts": _artifacts,
+        "verify": _verify,
+        "stats": _stats,
+    }[args.command](
         archive, args
     )
 
@@ -106,3 +114,11 @@ def _verify(archive: Archive, args: argparse.Namespace) -> int:
         f"{len(report.errors)} errors, {len(report.warnings)} warnings"
     )
     return 0 if report.ok else 1
+
+
+def _stats(archive: Archive, args: argparse.Namespace) -> int:
+    from .stats import write_data
+
+    for path in write_data(archive, args.out or archive.root / "stats"):
+        print(f"wrote {path} ({path.stat().st_size:,} bytes)")
+    return 0

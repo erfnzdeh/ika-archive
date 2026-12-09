@@ -1,0 +1,63 @@
+name: Dashboard
+
+# Builds the dashboard (dashboard/site plus the data files that `python -m dashboard build` computes
+# from the archive) and publishes it on GitHub Pages. poll.yml calls this after every reading, so the
+# dashboard is at most one reading behind the archive. A push that changes the dashboard publishes it
+# too. The data files are only in the Pages deployment, never committed, so the repository does not
+# grow with every reading.
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["dashboard/**", "ika_archive/stats.py", ".github/workflows/pages.yml"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # The tip of main, not the commit this run started from: when poll.yml calls this workflow,
+      # it has just pushed the new reading.
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.4.0
+
+      - name: Install Dependencies
+        run: uv sync --no-dev
+
+      - name: Build the dashboard
+        run: uv run --no-sync python -m dashboard build --out _site
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # One deployment at a time; a newer one waiting replaces an older one waiting.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

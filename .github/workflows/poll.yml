@@ -67,3 +67,14 @@ jobs:
         run: |
           echo "::error::Reading the board failed or its layout changed; see the 'Read the board' step."
           exit 1
+
+  # Rebuild and publish the dashboard with the new reading. It also runs when the reading failed,
+  # since the step that fails the job comes after the commit.
+  dashboard:
+    needs: poll
+    if: ${{ !cancelled() }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
