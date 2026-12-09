@@ -16,4 +16,4 @@ jobs:
       - run: uv sync
       - run: uv run --no-sync pytest
       # The dashboard's statistics library, with the Node.js that the runner image ships.
-      - run: node --test dashboard/site/js/
+      - run: node --test dashboard/site/js/stats.test.mjs

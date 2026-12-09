@@ -1,4 +1,4 @@
-// Run with: node --test dashboard/site/js/
+// Run with: node --test dashboard/site/js/stats.test.mjs
 import assert from "node:assert/strict";
 import { test } from "node:test";
 

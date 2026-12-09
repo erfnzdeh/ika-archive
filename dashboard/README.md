@@ -72,7 +72,7 @@ Tests:
 
 ```bash
 uv run pytest                     # includes dashboard/tests, which build the site from a synthetic archive
-node --test dashboard/site/js/    # the browser statistics library
+node --test dashboard/site/js/stats.test.mjs   # the browser statistics library
 ```
 
 GitHub Pages must be set to deploy from GitHub Actions (Settings, Pages, Source: GitHub Actions) for the workflow to
