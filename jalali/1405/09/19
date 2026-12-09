@@ -47,7 +47,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-10T01:30:00",
-      "estimated": "2026-12-10T02:05:00",
+      "estimated": "2026-12-10T02:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -77,6 +77,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T00:20:55+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-10T02:05:00",
+              "2026-12-10T02:30:00"
             ]
           }
         }
@@ -160,11 +169,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-10T03:10:00",
-      "estimated": null,
+      "estimated": "2026-12-10T04:35:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -173,7 +182,27 @@
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T00:20:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-10T04:35:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27599": {
       "flight_number": "IRA768",
@@ -222,11 +251,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-10T04:30:00",
-      "estimated": null,
+      "estimated": "2026-12-10T05:05:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -235,7 +264,27 @@
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T00:20:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-10T05:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27601": {
       "flight_number": "IRM078",
@@ -253,11 +302,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-10T05:15:00",
-      "estimated": null,
+      "estimated": "2026-12-10T08:05:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -266,7 +315,27 @@
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T00:20:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-10T08:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27602": {
       "flight_number": "CPN7950",
