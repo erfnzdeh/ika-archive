@@ -100,8 +100,14 @@ def test_observe_writes_both_calendars(tmp_path):
     assert gregorian.read_text() == (tmp_path / "jalali/1405/09/18").read_text()
     day = json.loads(gregorian.read_text())
     entry = day["arrivals"]["27561"]
-    assert entry["first_seen"] == entry["last_seen"] == "2026-12-09T14:32:00+03:30"
+    assert entry["first_seen"] == "2026-12-09T14:32:00+03:30"
+    assert entry["last_seen"] is None and entry["gone_at"] is None
     assert entry["history"] == []
+    readings = tmp_path / "readings/gregorian/2026/12/09"
+    assert readings.read_text() == (tmp_path / "readings/jalali/1405/09/18").read_text()
+    assert archive.load_readings(date(2026, 12, 9)) == [
+        {"at": "2026-12-09T14:32:00+03:30", "arrivals": 23, "departures": 12, "persian": True}
+    ]
 
 
 def test_observe_records_changes_in_history(tmp_path):
@@ -119,20 +125,99 @@ def test_observe_records_changes_in_history(tmp_path):
     entry = archive.load_day(date(2026, 12, 9))["arrivals"]["27561"]
     assert entry["actual"] == "2026-12-09T16:20:00"
     assert entry["first_seen"] == "2026-12-09T14:30:00+03:30"
-    assert entry["last_seen"] == "2026-12-09T14:40:00+03:30"
+    assert entry["last_seen"] is None and entry["gone_at"] is None
     (event,) = entry["history"]
     assert event["at"] == "2026-12-09T14:40:00+03:30"
     assert event["changes"]["actual"] == [None, "2026-12-09T16:20:00"]
     assert event["changes"]["dispatch_status"][1]["en"] == "Arrived"
 
 
-def test_unchanged_reading_only_moves_last_seen(tmp_path):
+def test_unchanged_reading_only_adds_a_reading(tmp_path):
     archive = Archive(tmp_path)
     observe(archive, board("en"), board("fa"), at(11))
+    day_file = tmp_path / "gregorian/2026/12/09"
+    before = day_file.read_text()
     summary = observe(archive, board("en"), board("fa"), at(11, 10))
-    assert summary.changed == 0 and summary.new == 0
+    assert summary.changed == summary.new == summary.gone == 0
+    assert day_file.read_text() == before
+    assert [r["at"] for r in archive.load_readings(date(2026, 12, 9))] == [
+        "2026-12-09T14:30:00+03:30",
+        "2026-12-09T14:40:00+03:30",
+    ]
+
+
+def without(rows, flight_id):
+    return {direction: [r for r in rows[direction] if r["id"] != flight_id] for direction in rows}
+
+
+def test_flight_leaving_the_board_gets_last_seen_and_gone_at(tmp_path):
+    archive = Archive(tmp_path)
+    observe(archive, board("en"), board("fa"), at(11))
+    observe(archive, board("en"), board("fa"), at(11, 10))
+    summary = observe(archive, without(board("en"), "27561"), without(board("fa"), "27561"), at(11, 20))
+    assert summary.gone == 1
+    entry = archive.load_day(date(2026, 12, 9))["arrivals"]["27561"]
+    assert entry["last_seen"] == "2026-12-09T14:40:00+03:30"
+    assert entry["gone_at"] == "2026-12-09T14:50:00+03:30"
+    assert entry["history"] == []
+    assert list(entry)[-4:] == ["first_seen", "last_seen", "gone_at", "history"]
+
+    summary = observe(archive, without(board("en"), "27561"), None, at(11, 30))
+    assert summary.gone == 0
+    assert archive.load_day(date(2026, 12, 9))["arrivals"]["27561"]["gone_at"] == "2026-12-09T14:50:00+03:30"
+
+
+def test_flight_back_on_the_board_is_recorded_in_history(tmp_path):
+    archive = Archive(tmp_path)
+    observe(archive, board("en"), board("fa"), at(11))
+    observe(archive, without(board("en"), "27561"), None, at(11, 10))
+    summary = observe(archive, board("en"), board("fa"), at(11, 20))
+    assert summary.returned == 1 and summary.changed == 0
+    entry = archive.load_day(date(2026, 12, 9))["arrivals"]["27561"]
+    assert entry["last_seen"] is None and entry["gone_at"] is None
+    (event,) = entry["history"]
+    assert event == {
+        "at": "2026-12-09T14:50:00+03:30",
+        "changes": {
+            "last_seen": ["2026-12-09T14:30:00+03:30", None],
+            "gone_at": ["2026-12-09T14:40:00+03:30", None],
+        },
+    }
+
+
+def test_a_shrunk_board_does_not_mark_flights_gone(tmp_path):
+    archive = Archive(tmp_path)
+    observe(archive, board("en"), board("fa"), at(11))
+    en = board("en")
+    tiny = {"arrivals": en["arrivals"][:2], "departures": []}
+    summary = observe(archive, tiny, None, at(11, 10))
+    assert summary.shrunk and summary.gone == 0
+    # The next reading is compared with the shrunk one, so the missing flights are marked then.
+    summary = observe(archive, tiny, None, at(11, 20))
+    assert not summary.shrunk and summary.gone == 33
     entry = archive.load_day(date(2026, 12, 9))["departures"]["29078"]
-    assert entry["history"] == [] and entry["last_seen"] == "2026-12-09T14:40:00+03:30"
+    assert entry["last_seen"] == "2026-12-09T14:40:00+03:30"
+
+
+def test_flight_stored_before_the_readings_log_keeps_its_last_seen(tmp_path):
+    archive = Archive(tmp_path)
+    observe(archive, board("en"), board("fa"), at(11))
+    day = archive.load_day(date(2026, 12, 9))
+    for entries in day.values():
+        for flight_id, entry in entries.items():
+            del entry["gone_at"]
+            entry["last_seen"] = "2026-12-09T14:35:00+03:30"
+    archive.write_day(date(2026, 12, 9), day)
+    for calendar in ("gregorian", "jalali"):
+        archive.readings_path(date(2026, 12, 9), calendar).unlink()
+
+    observe(archive, without(board("en"), "27561"), board("fa"), at(11, 10))
+    day = archive.load_day(date(2026, 12, 9))
+    assert day["arrivals"]["27561"]["last_seen"] == "2026-12-09T14:35:00+03:30"
+    assert day["arrivals"]["27561"]["gone_at"] == "2026-12-09T14:40:00+03:30"
+    still_there = day["departures"]["29078"]
+    assert still_there["last_seen"] is None and still_there["gone_at"] is None
+    assert verify(archive).ok
 
 
 def test_missing_persian_board_keeps_persian_names(tmp_path):
@@ -149,6 +234,9 @@ def test_flights_stay_in_their_scheduled_day(tmp_path):
     en = {"arrivals": [{"id": "5", "scheduled_date": "2026-12-08", "scheduled_time": "23:50:00"}], "departures": []}
     observe(archive, en, None, at(21))  # 00:30 on 2026-12-10 in Tehran
     assert archive.days() == [date(2026, 12, 8)]
+    assert archive.reading_days() == [date(2026, 12, 10)]
+    summary = observe(archive, {"arrivals": [], "departures": []}, None, at(21, 10))
+    assert summary.gone == 1
 
 
 # --- build and verify --------------------------------------------------------------------------
@@ -177,6 +265,7 @@ def test_csv_exports(tmp_path):
 
     flights = flights_csv(days).splitlines()
     assert len(flights) == 36
+    assert flights[0].endswith(",first_seen,last_seen,gone_at,changes")
     assert flights[0].startswith("direction,id,date,date_jalali,flight_number")
     changes = changes_csv(days).splitlines()
     assert changes[1].endswith(",belt,3,4")
@@ -189,3 +278,18 @@ def test_verify_accepts_a_fresh_archive_and_catches_a_bad_mirror(tmp_path):
     (tmp_path / "jalali/1405/09/18").write_text("{}")
     report = verify(archive)
     assert not report.ok and "differs" in report.errors[0]
+
+
+def test_verify_checks_the_readings(tmp_path):
+    archive = Archive(tmp_path)
+    observe(archive, board("en"), board("fa"), at(11))
+    observe(archive, board("en"), board("fa"), at(11, 10))
+    report = verify(archive)
+    assert report.ok and report.readings == 2
+
+    path = archive.readings_path(date(2026, 12, 9))
+    lines = path.read_text().splitlines()
+    path.write_text("\n".join(reversed(lines)) + "\n")
+    errors = verify(archive).errors
+    assert any("differs from readings/jalali/1405/09/18" in e for e in errors)
+    assert any("not after the reading before it" in e for e in errors)

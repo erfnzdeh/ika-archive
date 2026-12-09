@@ -101,5 +101,8 @@ def _verify(archive: Archive, args: argparse.Namespace) -> int:
         print(f"warning: {warning}")
     for error in report.errors:
         print(f"error: {error}", file=sys.stderr)
-    print(f"{report.days} days, {report.flights} flights, {len(report.errors)} errors, {len(report.warnings)} warnings")
+    print(
+        f"{report.days} days, {report.flights} flights, {report.readings} readings, "
+        f"{len(report.errors)} errors, {len(report.warnings)} warnings"
+    )
     return 0 if report.ok else 1

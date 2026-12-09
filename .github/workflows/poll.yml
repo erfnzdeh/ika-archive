@@ -2,10 +2,12 @@ name: Poll Flight Board
 
 # The board only shows today's flights that are not done yet, and cannot be read back in time,
 # so it is read every 10 minutes and every change is committed. GitHub may start scheduled runs
-# late or skip them when it is busy; a missed run loses detail, not whole days.
+# late or skip them when it is busy; a missed run loses detail, not whole days. The runs start 3
+# minutes past each 10, away from the top of the hour, when most scheduled workflows start and GitHub
+# delays or drops the most.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "3-59/10 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -43,14 +45,15 @@ jobs:
 
       - name: Commit and Push Changes
         run: |
-          # git status, unlike git diff, also sees new day files.
-          if [ -z "$(git status --porcelain -- gregorian jalali)" ]; then
+          # git status, unlike git diff, also sees new day files. Every successful reading at least
+          # appends a line to its readings file.
+          if [ -z "$(git status --porcelain -- gregorian jalali readings)" ]; then
             echo "No changes"
             exit 0
           fi
           git config --local user.name "github-actions[bot]"
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add gregorian jalali
+          git add gregorian jalali readings
           git commit -m "Update flights - $(TZ=Asia/Tehran date +'%Y/%m/%d %H:%M')"
           # The daily workflow may have pushed meanwhile. It only touches the full files, so the rebase is clean.
           for attempt in 1 2 3; do

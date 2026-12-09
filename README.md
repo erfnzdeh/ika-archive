@@ -13,6 +13,7 @@ has left or its passengers are out, and there is no way to ask for an earlier da
     * [`{year}/{month}/{day}` file model](#yearmonthday-file-model)
     * [`full` file model](#full-file-model)
     * [History](#history)
+    * [Readings](#readings)
 - [Files](#files)
 - [Usage](#usage)
 - [Caveats](#caveats)
@@ -22,7 +23,7 @@ has left or its passengers are out, and there is no way to ask for an earlier da
 ## Structure
 
 The repository has two data directories, `gregorian` and `jalali`. A day file is the same in both; only its path
-differs.
+differs. The `readings` directory logs every reading of the board, in the same two calendars.
 
 ```text
 ├── gregorian
@@ -35,6 +36,11 @@ differs.
 │       └── {month}
 │           ├── full -> every day in that month
 │           └── {day}
+├── readings
+│   ├── gregorian
+│   │   └── {year}/{month}/{day} -> every reading made on that day
+│   └── jalali
+│       └── {year}/{month}/{day}
 ├── ika_archive -> the scripts that update the archive (see Development)
 └── tests
 ```
@@ -65,7 +71,8 @@ midnight stays in the day it was scheduled for.
       "type": <string>,                    // "operational"
       "belt": <string>,                    // baggage belt
       "first_seen": <timestamp>,
-      "last_seen": <timestamp>,
+      "last_seen": <timestamp>,            // null while the flight is on the board
+      "gone_at": <timestamp>,              // null while the flight is on the board
       "history": [<change>, ...]
     }
   },
@@ -86,8 +93,11 @@ midnight stays in the day it was scheduled for.
 
 - Every `<datetime>` is Tehran local time without an offset, as the board gives it: `2026-12-09T15:00:00`. The board
   splits each one into a date and a time; the archive joins them.
-- `first_seen` and `last_seen` are when the archive first and last saw the flight on the board, as Tehran time with its
-  offset: `2026-12-09T15:01:19+03:30`. `last_seen` is roughly when the flight left the board.
+- `first_seen`, `last_seen` and `gone_at` are readings of the board, as Tehran time with its offset:
+  `2026-12-09T15:01:19+03:30`. `first_seen` is the first reading that showed the flight. While the flight is on the
+  board, `last_seen` and `gone_at` are `null`. At the first reading that no longer shows it, `gone_at` is set to that
+  reading and `last_seen` to the reading before it, so the flight left the board between the two. Some flights of
+  2026/12/09 (1405/09/18) left the board before the readings log started and keep the `last_seen` they had.
 - An empty value is `null`. A name has `null` for a language the board left empty.
 - Fields the board adds in the future are kept as they come, after the known ones.
 
@@ -119,7 +129,25 @@ Each time a reading differs from the stored state of a flight, the difference is
 ```
 
 Each change is `[old, new]`, so the state of a flight at any reading can be rebuilt from its current state going back,
-or from its first state going forward. The git history of the day files has every reading too.
+or from its first state going forward. A flight that comes back to the board after it was marked as gone gets a change
+that sets `last_seen` and `gone_at` back to `null`.
+
+### Readings
+
+`readings/{calendar}/{year}/{month}/{day}` lists every successful reading of the board made on that day (Tehran time),
+oldest first, one JSON object per line:
+
+```json
+{"at": "2026-12-09T15:04:28+03:30", "arrivals": 23, "departures": 12, "persian": true}
+```
+
+`arrivals` and `departures` count the flights on the board at that reading, and `persian` says whether the Persian
+board was read too. The file shows how often the board was really read, so the gaps GitHub leaves between scheduled
+runs can be measured, and its last line says how fresh the archive is.
+
+A reading that shows less than half of the flights of the reading before it is not trusted to mark the missing
+flights as gone, since ikac.ir may have answered with part of the board. If the drop is real, the next reading marks
+them, with `last_seen` one reading later than it should be.
 
 ## Files
 
@@ -175,7 +203,7 @@ flights['delay'] = flights['actual'] - flights['scheduled']
 
 - **Readings are 10 minutes apart at best.** GitHub may start scheduled runs late or skip them when it is busy. A
   change that comes and goes between two readings is not recorded, and a flight that appears and leaves the board
-  between readings is missed.
+  between readings is missed. The `readings` files show when the board was really read.
 - **A missed day cannot be filled in.** The board only has today. `verify` lists days with no flights.
 - **The data is what the board shows.** Times are as published by IKAC, and `actual` is often empty for flights that
   left the board quickly.

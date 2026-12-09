@@ -34,7 +34,7 @@ FIELDS = {
 }  # fmt: skip
 
 # Bookkeeping fields the archive adds to every record.
-META_FIELDS = ("first_seen", "last_seen", "history")
+META_FIELDS = ("first_seen", "last_seen", "gone_at", "history")
 
 _SOURCE_KEYS = {"id"} | {f"{name}_{part}" for name in TIME_FIELDS for part in ("date", "time")}
 

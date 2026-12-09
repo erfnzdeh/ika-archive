@@ -50,7 +50,7 @@ def _flight_columns() -> list[str]:
                 continue
             seen.add(name)
             columns += [f"{name}_en", f"{name}_fa"] if name in TEXT_FIELDS else [name]
-    return columns + ["first_seen", "last_seen", "changes"]
+    return columns + ["first_seen", "last_seen", "gone_at", "changes"]
 
 
 FLIGHT_COLUMNS = _flight_columns()
@@ -85,6 +85,7 @@ def flights_csv(days: list[tuple[date, Day]]) -> str:
                     "date_jalali": date_key(day, JALALI).replace("/", "-"),
                     "first_seen": record.get("first_seen"),
                     "last_seen": record.get("last_seen"),
+                    "gone_at": record.get("gone_at"),
                     "changes": len(record.get("history") or []),
                 }
                 for name in FIELDS[direction]:
