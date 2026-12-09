@@ -108,19 +108,49 @@
       },
       "scheduled": "2026-12-10T01:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-10T00:59:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T01:00:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-10T00:59:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27587": {
       "flight_number": "IRZ8245",
@@ -1204,8 +1234,8 @@
       "gate": "12",
       "check_in_text": "15-18",
       "chute_text": "30",
-      "check_in_start": "2026-12-10T02:50:00",
-      "check_in_end": "2026-12-10T05:05:00",
+      "check_in_start": "2026-12-10T09:00:00",
+      "check_in_end": "2026-12-10T11:15:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
@@ -1240,6 +1270,19 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T01:00:59+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-10T02:50:00",
+              "2026-12-10T09:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-10T05:05:00",
+              "2026-12-10T11:15:00"
             ]
           }
         }
@@ -1956,15 +1999,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "51-53",
-      "chute_text": "08",
+      "check_in_text": "31-33",
+      "chute_text": "23",
       "check_in_start": "2026-12-10T10:55:00",
       "check_in_end": "2026-12-10T13:10:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T01:00:59+03:30",
+          "changes": {
+            "check_in_text": [
+              "51-53",
+              "31-33"
+            ],
+            "chute_text": [
+              "08",
+              "23"
+            ]
+          }
+        }
+      ]
     },
     "29088": {
       "flight_number": "SHI7302",
