@@ -478,12 +478,15 @@
       },
       "scheduled": "2026-12-09T18:50:00",
       "estimated": "2026-12-09T20:00:00",
-      "actual": null,
+      "actual": "2026-12-09T20:01:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -506,6 +509,32 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-09T20:10:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-09T20:01:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -1091,15 +1120,12 @@
       },
       "scheduled": "2026-12-09T16:00:00",
       "estimated": "2026-12-09T18:45:00",
-      "actual": null,
+      "actual": "2026-12-09T20:05:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
@@ -1144,6 +1170,32 @@
             "check_in_end": [
               "2026-12-09T17:55:00",
               "2026-12-09T19:10:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-09T20:10:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-09T20:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
