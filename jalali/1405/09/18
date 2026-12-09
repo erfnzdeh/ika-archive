@@ -497,8 +497,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-09T21:30:56+03:30",
+      "gone_at": "2026-12-09T21:40:58+03:30",
       "history": [
         {
           "at": "2026-12-09T20:00:56+03:30",
@@ -682,8 +682,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -757,6 +757,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-09T21:40:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -1023,10 +1038,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -1108,6 +1120,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-09T21:40:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -1130,8 +1154,8 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1140,7 +1164,23 @@
       "first_seen": "2026-12-09T15:01:19+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T21:40:58+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27574": {
       "flight_number": "TBN7274",
@@ -1630,7 +1670,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-09T18:45:00",
-      "estimated": "2026-12-09T21:00:00",
+      "estimated": "2026-12-09T22:00:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1689,6 +1729,15 @@
                 "fa": "در حال سوار شدن"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-09T21:40:58+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-09T21:00:00",
+              "2026-12-09T22:00:00"
             ]
           }
         }
@@ -1812,8 +1861,8 @@
       "check_in_end": "2026-12-09T19:15:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-09T21:30:56+03:30",
+      "gone_at": "2026-12-09T21:40:58+03:30",
       "history": [
         {
           "at": "2026-12-09T20:00:56+03:30",
@@ -1972,8 +2021,8 @@
       "check_in_end": "2026-12-09T19:35:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-09T21:30:56+03:30",
+      "gone_at": "2026-12-09T21:40:58+03:30",
       "history": [
         {
           "at": "2026-12-09T20:00:56+03:30",
