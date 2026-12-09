@@ -17,19 +17,49 @@
       },
       "scheduled": "2026-12-09T13:45:00",
       "estimated": "2026-12-09T16:10:00",
-      "actual": null,
+      "actual": "2026-12-09T16:06:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T16:25:45+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-09T16:06:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27578": {
       "flight_number": "SHI7387",
@@ -62,7 +92,7 @@
       "belt": "2",
       "first_seen": "2026-12-09T15:01:19+03:30",
       "last_seen": "2026-12-09T15:04:28+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-09T16:25:45+03:30",
       "history": []
     },
     "27563": {
@@ -81,7 +111,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-09T14:35:00",
-      "estimated": "2026-12-09T19:00:00",
+      "estimated": "2026-12-09T21:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -92,9 +122,19 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T16:25:45+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-09T19:00:00",
+              "2026-12-09T21:30:00"
+            ]
+          }
+        }
+      ]
     },
     "27564": {
       "flight_number": "VRH6818",
@@ -113,19 +153,49 @@
       },
       "scheduled": "2026-12-09T15:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-09T15:51:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T16:25:45+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-09T15:51:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27565": {
       "flight_number": "QSM2212",
@@ -154,7 +224,7 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -185,7 +255,7 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -216,7 +286,7 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -247,7 +317,7 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -278,7 +348,7 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -309,7 +379,7 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -340,7 +410,7 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -371,7 +441,7 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -402,7 +472,7 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -433,7 +503,7 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -464,7 +534,7 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -495,7 +565,7 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -526,7 +596,7 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -557,7 +627,7 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -588,7 +658,7 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -619,7 +689,7 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -650,7 +720,7 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -681,7 +751,7 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     }
@@ -705,15 +775,12 @@
       },
       "scheduled": "2026-12-09T15:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-09T16:23:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "2",
@@ -723,9 +790,36 @@
       "check_in_end": "2026-12-09T14:00:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T16:25:45+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-09T16:23:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              null
+            ]
+          }
+        }
+      ]
     },
     "29079": {
       "flight_number": "CPN7900",
@@ -764,7 +858,7 @@
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
       "last_seen": "2026-12-09T15:04:28+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-09T16:25:45+03:30",
       "history": []
     },
     "29067": {
@@ -785,15 +879,12 @@
       },
       "scheduled": "2026-12-09T15:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-09T15:44:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
@@ -803,9 +894,36 @@
       "check_in_end": "2026-12-09T15:05:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T16:25:45+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-09T15:44:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
+            ]
+          }
+        }
+      ]
     },
     "29068": {
       "flight_number": "IRB9700",
@@ -830,7 +948,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
@@ -840,9 +961,22 @@
       "check_in_end": "2026-12-09T17:55:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T16:25:45+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29069": {
       "flight_number": "IRB9724",
@@ -867,7 +1001,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
@@ -877,9 +1014,22 @@
       "check_in_end": "2026-12-09T17:40:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T16:25:45+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29070": {
       "flight_number": "SHR5291",
@@ -917,7 +1067,7 @@
       "check_in_end": "2026-12-09T16:30:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -954,7 +1104,7 @@
       "check_in_end": "2026-12-09T18:45:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -975,7 +1125,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-09T19:30:00",
-      "estimated": "2026-12-09T21:00:00",
+      "estimated": "2026-12-09T23:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -987,13 +1137,31 @@
       "gate": "21",
       "check_in_text": "21-25",
       "chute_text": "26-27",
-      "check_in_start": "2026-12-09T17:00:00",
-      "check_in_end": "2026-12-09T20:15:00",
+      "check_in_start": "2026-12-09T19:30:00",
+      "check_in_end": "2026-12-09T21:30:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T16:25:45+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-09T21:00:00",
+              "2026-12-09T23:30:00"
+            ],
+            "check_in_start": [
+              "2026-12-09T17:00:00",
+              "2026-12-09T19:30:00"
+            ],
+            "check_in_end": [
+              "2026-12-09T20:15:00",
+              "2026-12-09T21:30:00"
+            ]
+          }
+        }
+      ]
     },
     "29081": {
       "flight_number": "AXV9200",
@@ -1028,7 +1196,7 @@
       "check_in_end": "2026-12-09T19:15:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -1065,7 +1233,7 @@
       "check_in_end": "2026-12-09T19:05:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -1102,7 +1270,7 @@
       "check_in_end": "2026-12-09T19:20:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     },
@@ -1139,7 +1307,7 @@
       "check_in_end": "2026-12-09T20:00:00",
       "gate_end": null,
       "first_seen": "2026-12-09T15:01:19+03:30",
-      "last_seen": "2026-12-09T15:04:28+03:30",
+      "last_seen": null,
       "gone_at": null,
       "history": []
     }
