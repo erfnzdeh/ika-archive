@@ -326,7 +326,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-10T12:45:00",
-      "estimated": null,
+      "estimated": "2026-12-10T14:45:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
@@ -339,7 +339,17 @@
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-09T21:30:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-10T14:45:00"
+            ]
+          }
+        }
+      ]
     },
     "27604": {
       "flight_number": "TBN7282",
