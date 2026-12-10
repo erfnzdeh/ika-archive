@@ -1303,10 +1303,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "25-28",
-      "chute_text": "27",
-      "check_in_start": "2026-12-11T01:10:00",
-      "check_in_end": "2026-12-11T03:40:00",
+      "check_in_text": "11-14",
+      "chute_text": "29",
+      "check_in_start": "2026-12-11T02:40:00",
+      "check_in_end": "2026-12-11T05:20:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
@@ -1328,6 +1328,27 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T23:40:56+03:30",
+          "changes": {
+            "check_in_text": [
+              "25-28",
+              "11-14"
+            ],
+            "chute_text": [
+              "27",
+              "29"
+            ],
+            "check_in_start": [
+              "2026-12-11T01:10:00",
+              "2026-12-11T02:40:00"
+            ],
+            "check_in_end": [
+              "2026-12-11T03:40:00",
+              "2026-12-11T05:20:00"
             ]
           }
         }
