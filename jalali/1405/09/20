@@ -47,11 +47,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-11T03:40:00",
-      "estimated": null,
+      "estimated": "2026-12-11T05:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -60,7 +60,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T22:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T05:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27623": {
       "flight_number": "IRM090",
@@ -273,11 +293,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-11T11:20:00",
-      "estimated": null,
+      "estimated": "2026-12-11T12:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -286,7 +306,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T22:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T12:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27629": {
       "flight_number": "OMS541",
@@ -1223,11 +1263,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-11T04:25:00",
-      "estimated": null,
+      "estimated": "2026-12-11T05:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1241,7 +1281,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T22:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T05:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29119": {
       "flight_number": "AXV9214",
@@ -1371,11 +1431,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-11T06:30:00",
-      "estimated": null,
+      "estimated": "2026-12-11T07:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1389,7 +1449,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T22:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T07:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29123": {
       "flight_number": "CPN7953",
@@ -1963,11 +2043,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-11T13:15:00",
-      "estimated": null,
+      "estimated": "2026-12-11T15:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1981,7 +2061,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T22:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T15:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29148": {
       "flight_number": "SHI7302",
