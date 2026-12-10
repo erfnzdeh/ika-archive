@@ -131,8 +131,9 @@ def test_internet_archive_uploads_one_item_per_snapshot(snapshot, monkeypatch):
 
 
 def test_wayback_urls():
-    urls = backup.wayback_urls("https://github.com/Owner/repo")
-    assert urls[0] == "https://owner.github.io/repo/"
+    urls = backup.wayback_urls("https://github.com/Owner/repo", "https://example.org/")
+    assert urls[0] == "https://example.org/"
+    assert backup.wayback_urls("https://github.com/Owner/repo")[0] == backup.DASHBOARD_URL
     assert "https://raw.githubusercontent.com/Owner/repo/data/flights.csv" in urls
 
 

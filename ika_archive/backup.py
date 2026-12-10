@@ -35,6 +35,7 @@ from .build import artifacts
 from .store import TEHRAN, Archive
 
 REPOSITORY_URL = "https://github.com/erfnzdeh/ika-archive"
+DASHBOARD_URL = "https://airpor.ir/"
 MANIFEST = "snapshot.json"
 CHECKSUMS = "SHA256SUMS"
 ZIP_NAME = "ika-archive.zip"
@@ -283,12 +284,12 @@ def ia_metadata_headers(snapshot: Snapshot, repository_url: str, collection: str
     return headers
 
 
-def wayback_urls(repository_url: str) -> list[str]:
+def wayback_urls(repository_url: str, dashboard_url: str = DASHBOARD_URL) -> list[str]:
     """The public pages worth a Wayback capture: the dashboard and the data branch files."""
     owner, name = urllib.parse.urlsplit(repository_url).path.strip("/").split("/")[:2]
     raw = f"https://raw.githubusercontent.com/{owner}/{name}/data"
     return [
-        f"https://{owner.lower()}.github.io/{name}/",
+        dashboard_url,
         repository_url,
         f"{raw}/flights.csv",
         f"{raw}/changes.csv",

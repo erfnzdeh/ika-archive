@@ -2,7 +2,7 @@
 
 A static website with delay statistics for Imam Khomeini International Airport, built from this repository's archive
 of the airport's flight board. It is published on GitHub Pages at
-[erfnzdeh.github.io/ika-archive](https://erfnzdeh.github.io/ika-archive/) and rebuilt after every reading of the board
+[airpor.ir](https://airpor.ir/) and rebuilt after every reading of the board
 (about every 10 minutes).
 
 ## Pages

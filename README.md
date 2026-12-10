@@ -9,7 +9,7 @@ has left or its passengers are out, and there is no way to ask for an earlier da
 
 **Dashboard:** delay statistics computed from the archive (by airline, hour, route and flight number, rolling 3, 7 and
 30-day windows, a live board and more) are published at
-[erfnzdeh.github.io/ika-archive](https://erfnzdeh.github.io/ika-archive/) and updated after every reading. See
+[airpor.ir](https://airpor.ir/) and updated after every reading. See
 [`dashboard/`](dashboard).
 
 ## Table of Contents
