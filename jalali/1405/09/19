@@ -1713,10 +1713,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -1777,6 +1774,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T19:50:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1875,8 +1884,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T19:40:56+03:30",
+      "gone_at": "2026-12-10T19:50:58+03:30",
       "history": [
         {
           "at": "2026-12-10T18:20:58+03:30",
@@ -3903,11 +3912,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "31-34",
+      "check_in_text": "31-35",
       "chute_text": "23",
       "check_in_start": "2026-12-10T19:45:00",
       "check_in_end": "2026-12-10T21:45:00",
@@ -3915,7 +3927,24 @@
       "first_seen": "2026-12-09T20:21:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T19:50:58+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "31-34",
+              "31-35"
+            ]
+          }
+        }
+      ]
     }
   }
 }
