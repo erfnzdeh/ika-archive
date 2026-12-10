@@ -1489,11 +1489,14 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "11-14",
+      "check_in_text": "11-15",
       "chute_text": "29",
       "check_in_start": "2026-12-11T02:40:00",
       "check_in_end": "2026-12-11T05:20:00",
@@ -1539,6 +1542,22 @@
             "check_in_end": [
               "2026-12-11T03:40:00",
               "2026-12-11T05:20:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T02:21:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "11-14",
+              "11-15"
             ]
           }
         }
