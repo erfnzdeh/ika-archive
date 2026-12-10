@@ -779,7 +779,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-10T12:50:00",
-      "estimated": "2026-12-10T22:00:00",
+      "estimated": "2026-12-11T01:00:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -818,6 +818,15 @@
             "estimated": [
               "2026-12-10T18:50:00",
               "2026-12-10T22:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T21:10:56+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-10T22:00:00",
+              "2026-12-11T01:00:00"
             ]
           }
         }
@@ -1818,8 +1827,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T21:01:03+03:30",
+      "gone_at": "2026-12-10T21:10:56+03:30",
       "history": [
         {
           "at": "2026-12-10T18:50:58+03:30",
@@ -2032,10 +2041,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -2111,6 +2117,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T21:10:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -3897,8 +3915,8 @@
       "check_in_end": "2026-12-10T19:00:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T21:01:03+03:30",
+      "gone_at": "2026-12-10T21:10:56+03:30",
       "history": [
         {
           "at": "2026-12-10T17:50:56+03:30",
