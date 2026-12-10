@@ -30,8 +30,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-10T01:10:59+03:30",
@@ -155,8 +155,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-09T22:00:56+03:30",
@@ -371,8 +371,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-10T01:10:59+03:30",
@@ -422,8 +422,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-10T00:20:55+03:30",
@@ -473,8 +473,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "27600": {
@@ -504,8 +504,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-10T00:20:55+03:30",
@@ -555,8 +555,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-10T00:20:55+03:30",
@@ -615,8 +615,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "27603": {
@@ -646,8 +646,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "27588": {
@@ -811,8 +811,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "27606": {
@@ -907,8 +907,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "27607": {
@@ -938,8 +938,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "27608": {
@@ -1034,8 +1034,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "27611": {
@@ -1061,8 +1061,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1100,6 +1100,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-10T18:00:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1125,10 +1140,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -1159,6 +1171,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T18:00:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1900,8 +1924,8 @@
       "check_in_end": "2026-12-10T05:15:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29094": {
@@ -1937,8 +1961,8 @@
       "check_in_end": "2026-12-10T05:45:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29095": {
@@ -1974,8 +1998,8 @@
       "check_in_end": "2026-12-10T05:50:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29096": {
@@ -2011,8 +2035,8 @@
       "check_in_end": "2026-12-10T06:00:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29097": {
@@ -2048,8 +2072,8 @@
       "check_in_end": "2026-12-10T06:15:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29098": {
@@ -2085,8 +2109,8 @@
       "check_in_end": "2026-12-10T06:30:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29099": {
@@ -2122,8 +2146,8 @@
       "check_in_end": "2026-12-10T07:00:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29083": {
@@ -2159,8 +2183,8 @@
       "check_in_end": "2026-12-10T07:15:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29084": {
@@ -2196,8 +2220,8 @@
       "check_in_end": "2026-12-10T09:30:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-09T21:21:05+03:30",
@@ -2251,8 +2275,8 @@
       "check_in_end": "2026-12-10T07:30:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29085": {
@@ -2288,8 +2312,8 @@
       "check_in_end": "2026-12-10T08:00:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29101": {
@@ -2325,8 +2349,8 @@
       "check_in_end": "2026-12-10T08:30:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29086": {
@@ -2362,8 +2386,8 @@
       "check_in_end": "2026-12-10T09:00:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29102": {
@@ -2399,8 +2423,8 @@
       "check_in_end": "2026-12-10T09:25:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29103": {
@@ -2436,8 +2460,8 @@
       "check_in_end": "2026-12-10T09:30:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29104": {
@@ -2473,8 +2497,8 @@
       "check_in_end": "2026-12-10T09:45:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-10T01:10:59+03:30",
@@ -2524,8 +2548,8 @@
       "check_in_end": "2026-12-10T12:10:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29087": {
@@ -2561,8 +2585,8 @@
       "check_in_end": "2026-12-10T12:45:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29106": {
@@ -2598,8 +2622,8 @@
       "check_in_end": "2026-12-10T13:10:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-10T01:00:59+03:30",
@@ -2649,8 +2673,8 @@
       "check_in_end": "2026-12-10T13:55:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29107": {
@@ -2686,8 +2710,8 @@
       "check_in_end": "2026-12-10T14:25:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": []
     },
     "29108": {
@@ -2714,8 +2738,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2746,6 +2770,21 @@
             "check_in_end": [
               "2026-12-10T15:00:00",
               "2026-12-10T15:20:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T18:00:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
             ]
           }
         }
@@ -2784,8 +2823,8 @@
       "check_in_end": "2026-12-10T15:05:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T17:50:56+03:30",
+      "gone_at": "2026-12-10T18:00:55+03:30",
       "history": [
         {
           "at": "2026-12-10T17:50:56+03:30",
@@ -2840,8 +2879,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2898,6 +2937,21 @@
             "check_in_end": [
               "2026-12-10T15:10:00",
               "2026-12-10T18:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T18:00:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
