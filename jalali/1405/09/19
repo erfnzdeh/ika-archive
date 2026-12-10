@@ -1408,7 +1408,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -1441,6 +1444,18 @@
             "estimated": [
               "2026-12-10T22:00:00",
               "2026-12-11T00:55:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T01:00:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
             ]
           }
         }
