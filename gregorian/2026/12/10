@@ -1808,14 +1808,14 @@
       },
       "scheduled": "2026-12-10T19:00:00",
       "estimated": "2026-12-10T19:45:00",
-      "actual": null,
+      "actual": "2026-12-10T19:34:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1851,6 +1851,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T20:11:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-10T19:34:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -1974,14 +2003,14 @@
       },
       "scheduled": "2026-12-10T19:25:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-10T20:02:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1998,6 +2027,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T20:11:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-10T20:02:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -3723,15 +3781,12 @@
       },
       "scheduled": "2026-12-10T20:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-10T20:06:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
@@ -3802,6 +3857,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T20:11:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-10T20:06:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
