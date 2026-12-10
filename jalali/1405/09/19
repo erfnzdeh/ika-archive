@@ -3452,8 +3452,8 @@
       "check_in_end": "2026-12-10T18:00:00",
       "gate_end": null,
       "first_seen": "2026-12-09T20:21:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-10T20:50:56+03:30",
+      "gone_at": "2026-12-10T21:01:03+03:30",
       "history": [
         {
           "at": "2026-12-10T17:50:56+03:30",
@@ -3805,7 +3805,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
-      "check_in_text": "113-115",
+      "check_in_text": "112-114",
       "chute_text": "02",
       "check_in_start": "2026-12-10T20:50:00",
       "check_in_end": "2026-12-10T23:15:00",
@@ -3850,6 +3850,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-10T21:01:03+03:30",
+          "changes": {
+            "check_in_text": [
+              "113-115",
+              "112-114"
             ]
           }
         }
