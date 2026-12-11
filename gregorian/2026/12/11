@@ -2448,8 +2448,8 @@
       "check_in_end": "2026-12-11T06:45:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-11T09:30:56+03:30",
+      "gone_at": "2026-12-11T09:40:55+03:30",
       "history": [
         {
           "at": "2026-12-10T22:50:56+03:30",
@@ -3486,15 +3486,12 @@
       },
       "scheduled": "2026-12-11T09:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-11T09:38:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -3561,6 +3558,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T09:40:55+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-11T09:38:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -4408,12 +4431,22 @@
       "check_in_text": "35-38",
       "chute_text": "25",
       "check_in_start": "2026-12-11T17:15:00",
-      "check_in_end": "2026-12-10T19:45:00",
+      "check_in_end": "2026-12-11T19:45:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T09:40:55+03:30",
+          "changes": {
+            "check_in_end": [
+              "2026-12-10T19:45:00",
+              "2026-12-11T19:45:00"
+            ]
+          }
+        }
+      ]
     },
     "29152": {
       "flight_number": "VRH6813",
