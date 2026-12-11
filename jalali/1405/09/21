@@ -140,16 +140,13 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-12T03:40:00",
-      "estimated": "2026-12-11T06:00:00",
+      "estimated": "2026-12-12T06:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "Early",
-        "fa": "زودتر"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
-      "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -180,6 +177,32 @@
                 "en": "New Time",
                 "fa": "زمان جدید"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T23:20:58+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-11T06:00:00",
+              "2026-12-12T06:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              null
             ]
           }
         }
@@ -1220,23 +1243,20 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-12T06:30:00",
-      "estimated": "2026-12-11T08:00:00",
+      "estimated": "2026-12-12T08:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "Early",
-        "fa": "زودتر"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
-      "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "21-24",
-      "chute_text": "26",
-      "check_in_start": "2026-12-12T03:15:00",
-      "check_in_end": "2026-12-12T05:45:00",
+      "check_in_text": "25-28",
+      "chute_text": "28",
+      "check_in_start": "2026-12-12T05:00:00",
+      "check_in_end": "2026-12-12T07:15:00",
       "gate_end": null,
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
@@ -1265,6 +1285,48 @@
                 "en": "New Time",
                 "fa": "زمان جدید"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T23:20:58+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-11T08:00:00",
+              "2026-12-12T08:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              null
+            ],
+            "check_in_text": [
+              "21-24",
+              "25-28"
+            ],
+            "chute_text": [
+              "26",
+              "28"
+            ],
+            "check_in_start": [
+              "2026-12-12T03:15:00",
+              "2026-12-12T05:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-12T05:45:00",
+              "2026-12-12T07:15:00"
             ]
           }
         }
