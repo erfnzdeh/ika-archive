@@ -1273,7 +1273,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "13",
+      "gate": "14",
       "check_in_text": "82-83",
       "chute_text": "01",
       "check_in_start": "2026-12-12T04:00:00",
@@ -1282,7 +1282,17 @@
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T23:00:58+03:30",
+          "changes": {
+            "gate": [
+              "13",
+              "14"
+            ]
+          }
+        }
+      ]
     },
     "29163": {
       "flight_number": "IZG3070",
