@@ -1596,16 +1596,16 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "61-64",
+      "check_in_text": "62",
       "chute_text": "06",
       "check_in_start": "2026-12-11T02:00:00",
-      "check_in_end": "2026-12-11T04:15:00",
+      "check_in_end": "2026-12-11T04:35:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
@@ -1620,6 +1620,29 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T04:20:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "check_in_text": [
+              "61-64",
+              "62"
+            ],
+            "check_in_end": [
+              "2026-12-11T04:15:00",
+              "2026-12-11T04:35:00"
             ]
           }
         }
@@ -2011,7 +2034,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "7",
@@ -2023,7 +2049,20 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T04:20:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29126": {
       "flight_number": "QSM2213",
