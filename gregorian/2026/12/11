@@ -140,7 +140,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-11T03:40:00",
-      "estimated": "2026-12-11T05:30:00",
+      "estimated": "2026-12-11T05:40:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -170,6 +170,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T04:30:58+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-11T05:30:00",
+              "2026-12-11T05:40:00"
             ]
           }
         }
@@ -1988,7 +1997,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
-      "check_in_text": "45-48",
+      "check_in_text": "46-48",
       "chute_text": "22",
       "check_in_start": "2026-12-11T04:00:00",
       "check_in_end": "2026-12-11T06:00:00",
@@ -2006,6 +2015,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T04:30:58+03:30",
+          "changes": {
+            "check_in_text": [
+              "45-48",
+              "46-48"
             ]
           }
         }
