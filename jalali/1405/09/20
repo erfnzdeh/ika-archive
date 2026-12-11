@@ -1967,8 +1967,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-10T21:01:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-11T20:11:00+03:30",
+      "gone_at": "2026-12-11T20:20:57+03:30",
       "history": [
         {
           "at": "2026-12-11T14:20:59+03:30",
@@ -2808,8 +2808,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-10T21:01:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-11T20:11:00+03:30",
+      "gone_at": "2026-12-11T20:20:57+03:30",
       "history": [
         {
           "at": "2026-12-11T18:30:56+03:30",
@@ -3147,19 +3147,49 @@
       },
       "scheduled": "2026-12-11T20:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-11T20:18:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T20:20:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-11T20:18:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27642": {
       "flight_number": "SHI7341",
@@ -3177,11 +3207,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-11T21:25:00",
-      "estimated": null,
+      "estimated": "2026-12-11T22:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3190,7 +3220,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T20:20:57+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T22:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27643": {
       "flight_number": "TBN7274",
