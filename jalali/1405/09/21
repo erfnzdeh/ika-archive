@@ -1620,14 +1620,24 @@
       "type": "operational",
       "gate": "24",
       "check_in_text": "32-35",
-      "chute_text": "24",
+      "chute_text": "23",
       "check_in_start": "2026-12-12T09:00:00",
       "check_in_end": "2026-12-12T11:15:00",
       "gate_end": null,
       "first_seen": "2026-12-11T20:01:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T20:40:58+03:30",
+          "changes": {
+            "chute_text": [
+              "24",
+              "23"
+            ]
+          }
+        }
+      ]
     },
     "29181": {
       "flight_number": "AXV9200",
@@ -1699,6 +1709,43 @@
       "check_in_end": "2026-12-12T14:00:00",
       "gate_end": null,
       "first_seen": "2026-12-11T18:50:56+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29186": {
+      "flight_number": "CPN7900",
+      "iata_code": "CPN7900",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-12T15:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "9",
+      "check_in_text": "101-104",
+      "chute_text": "5",
+      "check_in_start": "2026-12-12T12:15:00",
+      "check_in_end": "2026-12-12T14:30:00",
+      "gate_end": null,
+      "first_seen": "2026-12-11T20:40:58+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
