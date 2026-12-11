@@ -1701,7 +1701,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "12",
+      "gate": "23",
       "check_in_text": "41-44",
       "chute_text": "20",
       "check_in_start": "2026-12-12T07:30:00",
@@ -1710,7 +1710,17 @@
       "first_seen": "2026-12-11T20:01:04+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T23:40:56+03:30",
+          "changes": {
+            "gate": [
+              "12",
+              "23"
+            ]
+          }
+        }
+      ]
     },
     "29166": {
       "flight_number": "CPN7951",
