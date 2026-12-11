@@ -1123,8 +1123,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-10T21:01:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-11T14:00:56+03:30",
+      "gone_at": "2026-12-11T14:10:57+03:30",
       "history": [
         {
           "at": "2026-12-11T12:30:56+03:30",
@@ -1238,8 +1238,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1307,6 +1307,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:10:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -1440,8 +1455,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1472,6 +1487,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:10:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -1506,7 +1536,7 @@
       },
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "6",
+      "belt": "5",
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -1587,6 +1617,15 @@
                 "en": "Landed",
                 "fa": "فرود آمد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:10:57+03:30",
+          "changes": {
+            "belt": [
+              "6",
+              "5"
             ]
           }
         }
@@ -5101,7 +5140,7 @@
       "check_in_text": "119-120",
       "chute_text": "01",
       "check_in_start": "2026-12-11T12:00:00",
-      "check_in_end": "2026-12-11T14:00:00",
+      "check_in_end": "2026-12-11T14:11:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
@@ -5144,6 +5183,15 @@
             "check_in_text": [
               "119-121",
               "119-120"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:10:57+03:30",
+          "changes": {
+            "check_in_end": [
+              "2026-12-11T14:00:00",
+              "2026-12-11T14:11:00"
             ]
           }
         }
