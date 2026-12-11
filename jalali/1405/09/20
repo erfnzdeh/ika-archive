@@ -2074,11 +2074,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-11T16:40:00",
-      "estimated": null,
+      "estimated": "2026-12-11T17:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2087,7 +2087,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T16:50:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T17:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27637": {
       "flight_number": "QSM2212",
@@ -2112,8 +2132,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2176,6 +2196,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-11T16:50:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2226,20 +2261,50 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-11T17:15:00",
-      "estimated": null,
+      "estimated": "2026-12-11T17:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Early",
+        "fa": "زودتر"
       },
-      "remark": null,
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T16:50:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T17:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27640": {
       "flight_number": "IZG3071",
@@ -5871,7 +5936,7 @@
       },
       "scheduled": "2026-12-11T15:55:00",
       "estimated": null,
-      "actual": "2026-12-11T16:15:00",
+      "actual": "2026-12-11T16:42:00",
       "dispatch_status": {
         "en": "Departed",
         "fa": "پرواز کرد"
@@ -5958,6 +6023,15 @@
                 "fa": "در حال سوار شدن"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T16:50:55+03:30",
+          "changes": {
+            "actual": [
+              "2026-12-11T16:15:00",
+              "2026-12-11T16:42:00"
             ]
           }
         }
