@@ -3257,8 +3257,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-10T21:01:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-11T23:40:56+03:30",
+      "gone_at": "2026-12-11T23:50:57+03:30",
       "history": [
         {
           "at": "2026-12-11T20:20:57+03:30",
@@ -3389,7 +3389,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "4",
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -3429,6 +3429,15 @@
                 "fa": "زمان جدید"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T23:50:57+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              "4"
             ]
           }
         }
@@ -3549,19 +3558,49 @@
       },
       "scheduled": "2026-12-11T23:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-11T23:50:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T23:50:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-11T23:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27654": {
       "flight_number": "VRH6814",
