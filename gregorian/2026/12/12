@@ -776,6 +776,37 @@
       "gone_at": null,
       "history": []
     },
+    "27688": {
+      "flight_number": "IRB9713",
+      "iata_code": "B99713",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-12T18:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "6",
+      "first_seen": "2026-12-12T00:21:05+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "27681": {
       "flight_number": "SHI7303",
       "iata_code": "IS7303",
