@@ -3635,8 +3635,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3685,6 +3685,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-12T00:30:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3715,8 +3730,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-10T21:01:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T00:21:05+03:30",
+      "gone_at": "2026-12-12T00:30:57+03:30",
       "history": [
         {
           "at": "2026-12-11T23:00:58+03:30",
