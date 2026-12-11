@@ -762,8 +762,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -813,6 +813,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T11:20:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -1132,11 +1147,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-11T14:30:00",
-      "estimated": null,
+      "estimated": "2026-12-11T18:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1145,7 +1160,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T11:20:57+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T18:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27635": {
       "flight_number": "IRA718",
@@ -3700,8 +3735,8 @@
       "check_in_end": "2026-12-11T09:00:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-11T11:10:57+03:30",
+      "gone_at": "2026-12-11T11:20:57+03:30",
       "history": [
         {
           "at": "2026-12-11T07:00:55+03:30",
@@ -4014,13 +4049,10 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
-      "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -4066,6 +4098,28 @@
             "gate": [
               "25",
               "22"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T11:20:57+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              null
             ]
           }
         }
@@ -4449,11 +4503,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-11T16:30:00",
-      "estimated": null,
+      "estimated": "2026-12-11T20:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -4467,7 +4521,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T11:20:57+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T20:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29136": {
       "flight_number": "TBN7273",
