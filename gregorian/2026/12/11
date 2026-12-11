@@ -1351,8 +1351,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1426,6 +1426,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:20:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -1531,8 +1546,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1626,6 +1641,21 @@
             "belt": [
               "6",
               "5"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:20:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
             ]
           }
         }
@@ -1748,11 +1778,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-11T14:35:00",
-      "estimated": null,
+      "estimated": "2026-12-11T18:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1761,7 +1791,27 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T14:20:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T18:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27636": {
       "flight_number": "IRM099",
@@ -5221,8 +5271,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5244,6 +5294,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:20:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -5486,7 +5551,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
@@ -5498,7 +5566,20 @@
       "first_seen": "2026-12-10T21:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T14:20:59+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29137": {
       "flight_number": "SHR5291",
@@ -5638,11 +5719,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-11T19:30:00",
-      "estimated": null,
+      "estimated": "2026-12-11T20:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -5650,7 +5731,7 @@
       "gate": "22",
       "check_in_text": "35-38",
       "chute_text": "25",
-      "check_in_start": "2026-12-11T17:15:00",
+      "check_in_start": "2026-12-11T17:30:00",
       "check_in_end": "2026-12-11T19:45:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
@@ -5663,6 +5744,29 @@
             "check_in_end": [
               "2026-12-10T19:45:00",
               "2026-12-11T19:45:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:20:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-11T20:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "check_in_start": [
+              "2026-12-11T17:15:00",
+              "2026-12-11T17:30:00"
             ]
           }
         }
