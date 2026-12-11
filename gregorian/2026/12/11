@@ -3347,10 +3347,7 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -3381,6 +3378,18 @@
                 "en": "New Time",
                 "fa": "زمان جدید"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T22:31:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              null
             ]
           }
         }
