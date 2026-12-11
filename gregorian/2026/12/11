@@ -1365,10 +1365,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -1457,6 +1454,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:41:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1576,8 +1585,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1685,6 +1694,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T14:41:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -4967,8 +4991,8 @@
       "check_in_end": "2026-12-11T11:25:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-11T14:30:55+03:30",
+      "gone_at": "2026-12-11T14:41:01+03:30",
       "history": [
         {
           "at": "2026-12-11T09:20:55+03:30",
@@ -5759,6 +5783,43 @@
       "check_in_end": "2026-12-11T18:00:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29154": {
+      "flight_number": "IRB9712",
+      "iata_code": "B99712",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-11T19:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "21",
+      "check_in_text": "21-22",
+      "chute_text": "26",
+      "check_in_start": "2026-12-11T16:00:00",
+      "check_in_end": "2026-12-11T18:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-11T14:41:01+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
