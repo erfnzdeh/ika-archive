@@ -3894,8 +3894,8 @@
       "check_in_end": "2026-12-11T09:30:00",
       "gate_end": null,
       "first_seen": "2026-12-10T21:01:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-11T12:00:57+03:30",
+      "gone_at": "2026-12-11T12:10:55+03:30",
       "history": [
         {
           "at": "2026-12-11T07:21:00+03:30",
@@ -4091,15 +4091,12 @@
       },
       "scheduled": "2026-12-11T11:05:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-11T12:06:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -4194,6 +4191,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T12:10:55+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-11T12:06:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -4487,7 +4510,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
-      "check_in_text": "118-121",
+      "check_in_text": "119-121",
       "chute_text": "01",
       "check_in_start": "2026-12-11T12:00:00",
       "check_in_end": "2026-12-11T14:00:00",
@@ -4505,6 +4528,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-11T12:10:55+03:30",
+          "changes": {
+            "check_in_text": [
+              "118-121",
+              "119-121"
             ]
           }
         }
