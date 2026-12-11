@@ -1050,8 +1050,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1083,6 +1083,21 @@
             "check_in_text": [
               "21-24",
               "21-23"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T00:10:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
@@ -1452,7 +1467,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "12",
+      "gate": "24",
       "check_in_text": "11-14",
       "chute_text": "29",
       "check_in_start": "2026-12-12T04:30:00",
@@ -1461,7 +1476,17 @@
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T00:10:57+03:30",
+          "changes": {
+            "gate": [
+              "12",
+              "24"
+            ]
+          }
+        }
+      ]
     },
     "29177": {
       "flight_number": "QSM2237",
@@ -1637,7 +1662,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "11",
+      "gate": "24",
       "check_in_text": "21-24",
       "chute_text": "26",
       "check_in_start": "2026-12-12T06:15:00",
@@ -1646,7 +1671,17 @@
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T00:10:57+03:30",
+          "changes": {
+            "gate": [
+              "11",
+              "24"
+            ]
+          }
+        }
+      ]
     },
     "29180": {
       "flight_number": "SHI7386",
@@ -1758,7 +1793,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "11",
+      "gate": "24",
       "check_in_text": "61-63",
       "chute_text": "06",
       "check_in_start": "2026-12-12T08:05:00",
@@ -1767,7 +1802,17 @@
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T00:10:57+03:30",
+          "changes": {
+            "gate": [
+              "11",
+              "24"
+            ]
+          }
+        }
+      ]
     },
     "29185": {
       "flight_number": "VRH6846",
@@ -2212,7 +2257,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "12",
+      "gate": "23",
       "check_in_text": "32-35",
       "chute_text": "24",
       "check_in_start": "2026-12-12T17:30:00",
@@ -2221,7 +2266,17 @@
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T00:10:57+03:30",
+          "changes": {
+            "gate": [
+              "12",
+              "23"
+            ]
+          }
+        }
+      ]
     },
     "29175": {
       "flight_number": "IRM091",
