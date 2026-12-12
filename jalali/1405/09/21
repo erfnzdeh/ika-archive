@@ -1132,8 +1132,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1194,6 +1194,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T13:00:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -4482,11 +4497,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "32-35",
+      "check_in_text": "32-34",
       "chute_text": "24",
       "check_in_start": "2026-12-12T12:55:00",
       "check_in_end": "2026-12-12T15:05:00",
@@ -4494,7 +4512,24 @@
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T13:00:58+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "32-35",
+              "32-34"
+            ]
+          }
+        }
+      ]
     },
     "29169": {
       "flight_number": "IRB9700",
@@ -4519,11 +4554,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "21-24",
+      "check_in_text": "21-23",
       "chute_text": "27",
       "check_in_start": "2026-12-12T13:00:00",
       "check_in_end": "2026-12-12T15:10:00",
@@ -4531,7 +4569,24 @@
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T13:00:58+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "21-24",
+              "21-23"
+            ]
+          }
+        }
+      ]
     },
     "29170": {
       "flight_number": "TBN7273",
@@ -4594,8 +4649,8 @@
         "fa": "زودتر"
       },
       "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4640,6 +4695,21 @@
             "check_in_end": [
               "2026-12-12T16:30:00",
               "2026-12-12T15:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T13:00:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
@@ -4783,8 +4853,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "32-35",
-      "chute_text": "24",
+      "check_in_text": "32-38",
+      "chute_text": "24-25",
       "check_in_start": "2026-12-12T17:30:00",
       "check_in_end": "2026-12-12T19:40:00",
       "gate_end": null,
@@ -4807,6 +4877,19 @@
             "gate": [
               "23",
               "14"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T13:00:58+03:30",
+          "changes": {
+            "check_in_text": [
+              "32-35",
+              "32-38"
+            ],
+            "chute_text": [
+              "24",
+              "24-25"
             ]
           }
         }
