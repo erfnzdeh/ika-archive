@@ -2111,7 +2111,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -2140,6 +2143,18 @@
             "estimated": [
               null,
               "2026-12-12T17:50:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T17:50:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
             ]
           }
         }
@@ -2272,8 +2287,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-11T19:00:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T17:40:57+03:30",
+      "gone_at": "2026-12-12T17:50:56+03:30",
       "history": [
         {
           "at": "2026-12-12T09:41:01+03:30",
@@ -2385,10 +2400,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -2458,6 +2470,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T17:50:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -5561,8 +5585,8 @@
       "check_in_end": "2026-12-12T15:05:00",
       "gate_end": null,
       "first_seen": "2026-12-11T18:50:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T17:40:57+03:30",
+      "gone_at": "2026-12-12T17:50:56+03:30",
       "history": [
         {
           "at": "2026-12-12T13:00:58+03:30",
