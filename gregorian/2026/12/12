@@ -3383,8 +3383,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3430,6 +3430,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T22:50:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -6990,15 +7005,12 @@
       },
       "scheduled": "2026-12-12T20:05:00",
       "estimated": "2026-12-12T22:45:00",
-      "actual": null,
+      "actual": "2026-12-12T22:44:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -7105,6 +7117,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-12T22:50:55+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-12T22:44:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -7141,8 +7179,8 @@
       "check_in_end": "2026-12-12T19:40:00",
       "gate_end": null,
       "first_seen": "2026-12-11T18:50:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T22:40:57+03:30",
+      "gone_at": "2026-12-12T22:50:55+03:30",
       "history": [
         {
           "at": "2026-12-12T00:10:57+03:30",
