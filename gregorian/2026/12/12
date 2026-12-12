@@ -1791,8 +1791,8 @@
       "check_in_end": "2026-12-12T04:45:00",
       "gate_end": null,
       "first_seen": "2026-12-11T18:50:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T06:50:53+03:30",
+      "gone_at": "2026-12-12T07:00:56+03:30",
       "history": [
         {
           "at": "2026-12-12T02:01:00+03:30",
@@ -2421,15 +2421,12 @@
       },
       "scheduled": "2026-12-12T06:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-12T06:59:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -2496,6 +2493,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T07:00:56+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-12T06:59:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -3036,7 +3059,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -3055,6 +3081,18 @@
             "check_in_text": [
               "118-121",
               "118-120"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T07:00:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
