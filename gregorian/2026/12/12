@@ -1457,8 +1457,8 @@
         "fa": "زودتر"
       },
       "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1489,6 +1489,21 @@
               {
                 "en": "New Time",
                 "fa": "زمان جدید"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T13:30:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
               }
             ]
           }
@@ -4507,7 +4522,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -4544,6 +4562,18 @@
             "check_in_end": [
               "2026-12-12T14:30:00",
               "2026-12-12T16:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T13:30:57+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
