@@ -2732,14 +2732,14 @@
       },
       "scheduled": "2026-12-12T18:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-12T18:22:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2761,6 +2761,35 @@
             "belt": [
               "2",
               "3"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T18:31:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-12T18:22:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
             ]
           }
         }
@@ -2879,14 +2908,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-11T19:00:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T18:31:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27682": {
       "flight_number": "MRJ4802",
@@ -6127,8 +6172,8 @@
       "check_in_end": "2026-12-12T15:10:00",
       "gate_end": null,
       "first_seen": "2026-12-11T18:50:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T18:20:55+03:30",
+      "gone_at": "2026-12-12T18:31:00+03:30",
       "history": [
         {
           "at": "2026-12-12T09:30:55+03:30",
