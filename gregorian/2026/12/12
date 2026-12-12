@@ -331,7 +331,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-12T03:10:00",
-      "estimated": "2026-12-12T05:00:00",
+      "estimated": "2026-12-12T04:25:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -365,6 +365,15 @@
             "belt": [
               "3",
               "5"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T04:00:56+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-12T05:00:00",
+              "2026-12-12T04:25:00"
             ]
           }
         }
@@ -1829,7 +1838,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -1848,6 +1860,18 @@
             "gate": [
               "13",
               "14"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T04:00:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
