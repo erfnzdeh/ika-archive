@@ -1133,7 +1133,7 @@
       },
       "remark": {
         "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
+        "fa": null
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1212,6 +1212,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-12T13:11:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": null
+              }
+            ]
+          }
         }
       ]
     },
@@ -1282,11 +1297,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-12T13:25:00",
-      "estimated": null,
+      "estimated": "2026-12-12T13:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1295,7 +1310,27 @@
       "first_seen": "2026-12-11T19:00:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T13:11:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-12T13:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27679": {
       "flight_number": "SHI7387",
@@ -4611,7 +4646,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -4623,7 +4661,20 @@
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T13:11:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29171": {
       "flight_number": "SHR5291",
