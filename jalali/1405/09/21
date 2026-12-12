@@ -902,10 +902,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -995,6 +992,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T09:30:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -4076,25 +4085,63 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-12T17:30:00",
-      "estimated": null,
+      "estimated": "2026-12-12T16:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Early",
+        "fa": "زودتر"
       },
-      "remark": null,
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
       "check_in_text": "41-44",
       "chute_text": "20",
-      "check_in_start": "2026-12-12T14:30:00",
-      "check_in_end": "2026-12-12T16:30:00",
+      "check_in_start": "2026-12-12T13:00:00",
+      "check_in_end": "2026-12-12T15:00:00",
       "gate_end": null,
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T09:30:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-12T16:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ],
+            "check_in_start": [
+              "2026-12-12T14:30:00",
+              "2026-12-12T13:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-12T16:30:00",
+              "2026-12-12T15:00:00"
+            ]
+          }
+        }
+      ]
     },
     "29172": {
       "flight_number": "IRA769",
