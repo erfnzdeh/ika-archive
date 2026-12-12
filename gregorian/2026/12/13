@@ -1157,8 +1157,8 @@
       "gate": "25",
       "check_in_text": "21-26",
       "chute_text": "26-27",
-      "check_in_start": "2026-12-13T03:15:00",
-      "check_in_end": "2026-12-13T05:45:00",
+      "check_in_start": "2026-12-13T05:15:00",
+      "check_in_end": "2026-12-13T07:45:00",
       "gate_end": null,
       "first_seen": "2026-12-12T22:10:55+03:30",
       "last_seen": null,
@@ -1180,6 +1180,19 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T23:50:54+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-13T03:15:00",
+              "2026-12-13T05:15:00"
+            ],
+            "check_in_end": [
+              "2026-12-13T05:45:00",
+              "2026-12-13T07:45:00"
             ]
           }
         }
@@ -1559,15 +1572,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "21-26",
-      "chute_text": "26-27",
+      "check_in_text": "44-48",
+      "chute_text": "22",
       "check_in_start": "2026-12-13T06:15:00",
       "check_in_end": "2026-12-13T08:25:00",
       "gate_end": null,
       "first_seen": "2026-12-12T22:10:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T23:50:54+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-26",
+              "44-48"
+            ],
+            "chute_text": [
+              "26-27",
+              "22"
+            ]
+          }
+        }
+      ]
     },
     "29189": {
       "flight_number": "MRJ4803",
@@ -1968,13 +1995,27 @@
       "gate": "11",
       "check_in_text": "31-36",
       "chute_text": "23-24",
-      "check_in_start": "2026-12-13T13:30:00",
-      "check_in_end": "2026-12-13T15:40:00",
+      "check_in_start": "2026-12-13T15:30:00",
+      "check_in_end": "2026-12-13T17:40:00",
       "gate_end": null,
       "first_seen": "2026-12-12T22:10:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T23:50:54+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-13T13:30:00",
+              "2026-12-13T15:30:00"
+            ],
+            "check_in_end": [
+              "2026-12-13T15:40:00",
+              "2026-12-13T17:40:00"
+            ]
+          }
+        }
+      ]
     },
     "29212": {
       "flight_number": "IRB9712",
