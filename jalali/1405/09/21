@@ -479,18 +479,18 @@
       },
       "scheduled": "2026-12-12T03:40:00",
       "estimated": "2026-12-12T06:00:00",
-      "actual": null,
+      "actual": "2026-12-12T05:44:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "4",
+      "belt": "5",
       "first_seen": "2026-12-11T19:00:57+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -556,6 +556,39 @@
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T05:50:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-12T05:44:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ],
+            "belt": [
+              "4",
+              "5"
             ]
           }
         }
@@ -1196,6 +1229,47 @@
       "gone_at": null,
       "history": []
     },
+    "27683": {
+      "flight_number": "CPN7919",
+      "iata_code": "CPN7919",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-12T18:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-11T19:00:57+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-12T05:50:57+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-12T19:05:00",
+              "2026-12-12T18:00:00"
+            ]
+          }
+        }
+      ]
+    },
     "27680": {
       "flight_number": "QSM2236",
       "iata_code": "QB2236",
@@ -1315,37 +1389,6 @@
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
-      "first_seen": "2026-12-11T19:00:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
-      "history": []
-    },
-    "27683": {
-      "flight_number": "CPN7919",
-      "iata_code": "CPN7919",
-      "airline": {
-        "en": "CASPIAN AIRLINES",
-        "fa": "کاسپین"
-      },
-      "airport": {
-        "en": "Najaf",
-        "fa": "نجف"
-      },
-      "terminal": {
-        "en": "Salam",
-        "fa": "سلام"
-      },
-      "scheduled": "2026-12-12T19:05:00",
-      "estimated": null,
-      "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
-      },
-      "remark": null,
-      "flight_status": "Operational",
-      "type": "operational",
-      "belt": "4",
       "first_seen": "2026-12-11T19:00:57+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -1647,8 +1690,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1723,6 +1766,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T05:50:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -2125,8 +2183,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2148,6 +2206,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T05:50:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
@@ -2331,6 +2404,81 @@
         }
       ]
     },
+    "29178": {
+      "flight_number": "CPN7918",
+      "iata_code": "CPN7918",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-12T08:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "3",
+      "check_in_text": "123-125",
+      "chute_text": "05",
+      "check_in_start": "2026-12-12T05:50:00",
+      "check_in_end": "2026-12-12T07:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-11T18:50:56+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-12T05:10:58+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T05:30:55+03:30",
+          "changes": {
+            "check_in_text": [
+              "123-126",
+              "123-125"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T05:50:57+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-12T08:50:00",
+              "2026-12-12T08:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-12T08:05:00",
+              "2026-12-12T07:15:00"
+            ]
+          }
+        }
+      ]
+    },
     "29164": {
       "flight_number": "QSM2251",
       "iata_code": "QB2251",
@@ -2379,68 +2527,6 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
-            ]
-          }
-        }
-      ]
-    },
-    "29178": {
-      "flight_number": "CPN7918",
-      "iata_code": "CPN7918",
-      "airline": {
-        "en": "CASPIAN AIRLINES",
-        "fa": "کاسپین"
-      },
-      "airport": {
-        "en": "Najaf",
-        "fa": "نجف"
-      },
-      "airport_two": null,
-      "terminal": {
-        "en": "Salam",
-        "fa": "سلام"
-      },
-      "scheduled": "2026-12-12T08:50:00",
-      "estimated": null,
-      "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
-      },
-      "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
-      },
-      "flight_status": "Operational",
-      "type": "operational",
-      "gate": "3",
-      "check_in_text": "123-125",
-      "chute_text": "05",
-      "check_in_start": "2026-12-12T05:50:00",
-      "check_in_end": "2026-12-12T08:05:00",
-      "gate_end": null,
-      "first_seen": "2026-12-11T18:50:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
-      "history": [
-        {
-          "at": "2026-12-12T05:10:58+03:30",
-          "changes": {
-            "remark": [
-              null,
-              {
-                "en": "Check-in Now",
-                "fa": "در حال پذیرش"
-              }
-            ]
-          }
-        },
-        {
-          "at": "2026-12-12T05:30:55+03:30",
-          "changes": {
-            "check_in_text": [
-              "123-126",
-              "123-125"
             ]
           }
         }
