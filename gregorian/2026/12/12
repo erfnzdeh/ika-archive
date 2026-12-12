@@ -222,10 +222,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -301,6 +298,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T03:50:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1652,8 +1661,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "25-28",
-      "chute_text": "28",
+      "check_in_text": "21-27",
+      "chute_text": "26-27",
       "check_in_start": "2026-12-12T05:00:00",
       "check_in_end": "2026-12-12T07:15:00",
       "gate_end": null,
@@ -1728,6 +1737,19 @@
               "2026-12-12T07:15:00"
             ]
           }
+        },
+        {
+          "at": "2026-12-12T03:50:55+03:30",
+          "changes": {
+            "check_in_text": [
+              "25-28",
+              "21-27"
+            ],
+            "chute_text": [
+              "28",
+              "26-27"
+            ]
+          }
         }
       ]
     },
@@ -1754,7 +1776,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -1766,7 +1791,20 @@
       "first_seen": "2026-12-11T18:50:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-12T03:50:55+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29162": {
       "flight_number": "IRM098",
@@ -2037,8 +2075,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
-      "check_in_text": "21-24",
-      "chute_text": "26",
+      "check_in_text": "32-35",
+      "chute_text": "23",
       "check_in_start": "2026-12-12T06:15:00",
       "check_in_end": "2026-12-12T08:25:00",
       "gate_end": null,
@@ -2052,6 +2090,19 @@
             "gate": [
               "11",
               "24"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T03:50:55+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-24",
+              "32-35"
+            ],
+            "chute_text": [
+              "26",
+              "23"
             ]
           }
         }
