@@ -227,8 +227,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-11T19:00:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T04:10:57+03:30",
+      "gone_at": "2026-12-12T04:20:55+03:30",
       "history": [
         {
           "at": "2026-12-12T02:40:55+03:30",
@@ -337,7 +337,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -374,6 +377,18 @@
             "estimated": [
               "2026-12-12T05:00:00",
               "2026-12-12T04:25:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T04:20:55+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
             ]
           }
         }
