@@ -3173,10 +3173,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -3237,6 +3234,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T20:30:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -6618,8 +6627,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6675,6 +6684,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T20:30:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -7004,11 +7028,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-12T21:20:00",
-      "estimated": "2026-12-12T20:30:00",
+      "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Early",
-        "fa": "زودتر"
+        "en": "On Time",
+        "fa": "به‌ موقع"
       },
       "remark": {
         "en": "Check-in Gate",
@@ -7077,6 +7101,25 @@
             "check_in_end": [
               "2026-12-12T20:20:00",
               "2026-12-12T20:30:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T20:30:55+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-12T20:30:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              },
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              }
             ]
           }
         }
