@@ -1131,10 +1131,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": null
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -1225,6 +1222,18 @@
                 "en": "Customs Inspection",
                 "fa": null
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T13:20:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": null
+              },
+              null
             ]
           }
         }
@@ -2008,6 +2017,37 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-11T19:00:57+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "27689": {
+      "flight_number": "IRB9701",
+      "iata_code": "B99701",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-12T23:45:00",
+      "estimated": "2026-12-13T00:35:00",
+      "actual": null,
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "5",
+      "first_seen": "2026-12-12T13:20:55+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -4179,8 +4219,8 @@
       "check_in_end": "2026-12-12T11:15:00",
       "gate_end": null,
       "first_seen": "2026-12-11T20:01:04+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T13:11:01+03:30",
+      "gone_at": "2026-12-12T13:20:55+03:30",
       "history": [
         {
           "at": "2026-12-11T20:40:58+03:30",
@@ -4294,8 +4334,8 @@
       "check_in_end": "2026-12-12T11:30:00",
       "gate_end": null,
       "first_seen": "2026-12-11T18:50:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T13:11:01+03:30",
+      "gone_at": "2026-12-12T13:20:55+03:30",
       "history": [
         {
           "at": "2026-12-12T09:21:00+03:30",
