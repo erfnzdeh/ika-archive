@@ -1266,8 +1266,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-11T19:00:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T15:10:57+03:30",
+      "gone_at": "2026-12-12T15:20:56+03:30",
       "history": [
         {
           "at": "2026-12-12T12:40:55+03:30",
@@ -1504,8 +1504,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-11T19:00:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-12T15:10:57+03:30",
+      "gone_at": "2026-12-12T15:20:56+03:30",
       "history": [
         {
           "at": "2026-12-12T13:50:57+03:30",
@@ -1689,8 +1689,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1755,6 +1755,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T15:20:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -5199,8 +5214,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5244,6 +5259,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-12T15:20:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5271,8 +5301,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5294,6 +5324,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T15:20:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -5324,8 +5369,8 @@
         "fa": "زودتر"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5409,6 +5454,21 @@
             "check_in_end": [
               "2026-12-12T15:00:00",
               "2026-12-12T15:10:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-12T15:20:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
