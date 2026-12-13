@@ -66,6 +66,50 @@
         "adsb.lol"
       ]
     },
+    "27568": {
+      "flight_number": "IRM099",
+      "registration": "EP-MTA",
+      "type": "B772",
+      "icao24": "733681",
+      "tracked_from": "2026-12-09T13:36:13+03:30",
+      "tracked_to": "2026-12-09T16:53:40+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
+    "27569": {
+      "flight_number": "IRM1102",
+      "registration": "EP-MMC",
+      "type": "A343",
+      "icao24": "7335a3",
+      "tracked_from": "2026-12-09T16:03:32+03:30",
+      "tracked_to": "2026-12-09T18:51:10+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
+    "27582": {
+      "flight_number": "MRJ4802",
+      "registration": "EP-AJJ",
+      "type": "A320",
+      "icao24": "73054a",
+      "tracked_from": "2026-12-09T20:09:24+03:30",
+      "tracked_to": "2026-12-09T21:15:05+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
+    "27583": {
+      "flight_number": "IRA5328",
+      "registration": "EP-IJD",
+      "type": "A332",
+      "icao24": "732544",
+      "tracked_from": "2026-12-09T20:24:35+03:30",
+      "tracked_to": "2026-12-09T21:30:00+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
     "27570": {
       "flight_number": "AXV9215",
       "registration": "EP-RBC",

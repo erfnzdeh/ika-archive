@@ -4,9 +4,9 @@ The board does not say which aircraft flies a flight. Aircraft broadcast that th
 ADS-B messages carry the transponder's address (``icao24``) and the flight number as callsign. No
 open network has receivers near Tehran, but most flights to and from IKA are heard at the other end
 of their route, so a flight is looked up by its callsign anywhere in the world around the time the
-board gives for it. Nobody hears the flights to Iraq and Afghanistan either; ``sightings`` sees some of those.
-A flight nobody heard gets no aircraft: nothing here is guessed from a schedule or from the return
-flight.
+board gives for it. Nobody hears the flights to Iraq and Afghanistan either; ``sightings`` sees some of those,
+and ``flightera`` knows some. A flight without any of them gets no aircraft: nothing here is guessed from
+a schedule or from the return flight.
 
 adsb.lol publishes everything it heard on a UTC day as one tar file of about 3.5 GB, a few hours
 after that day ends. It is read over HTTP without storing it. It starts with about 1 GB of heatmaps,
