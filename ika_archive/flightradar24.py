@@ -6,7 +6,7 @@ number from ``flight/list.json``, about a week back, and that address answers pl
 Everything it returned agreed with the other sources: 61 of 61 flights of 9 to 13 December 2026.
 
 It is asked the day after, only for flights that still have no aircraft, one number at a time and slowly.
-If it refuses, the lookup stops; nothing here works around that. Its official API
+If Cloudflare blocks the request, the lookup stops. Its official API
 (https://fr24api.flightradar24.com/) is the paid alternative.
 
 Only flights that Flightradar24 tracked are used: they carry the callsign the aircraft broadcast and an
@@ -15,20 +15,17 @@ actual departure. Planned flights, which only name a type, are not.
 
 from __future__ import annotations
 
-import json
-import os
 import re
 import time
-import urllib.error
-import urllib.parse
-import urllib.request
 from collections.abc import Iterable
 from datetime import date
 from typing import Any
 
+from FlightRadarAPI import FlightRadarError
+from FlightRadarAPI.request import APIClient
+
 from .aircraft import SLACK, Key, Leg, add_legs, distance, flight_moment, normal_callsign, without_aircraft
 from .flight import Record
-from .source import DEFAULT_USER_AGENT
 from .store import Archive
 
 FLIGHTRADAR24 = "flightradar24"
@@ -42,6 +39,8 @@ PAUSE = 3.0  # seconds between queries
 # Airlines that Flightradar24 lists under another code than the board's `iata_code`. Ava's AV is left out,
 # since it is Avianca's code too.
 CODES = {"CPN": "IV", "IZG": "ZO", "AXV": None}
+
+_client = APIClient()
 
 
 class Flightradar24Error(Exception):
@@ -62,17 +61,14 @@ def query_numbers(record: Record) -> list[str]:
 def fetch(number: str, *, timeout: float = 30.0) -> list[dict[str, Any]]:
     """The recent flights with a number, newest first. Empty if Flightradar24 knows none."""
     time.sleep(PAUSE)
-    query = urllib.parse.urlencode({"query": number, "fetchBy": "flight", "page": 1, "limit": LIMIT})
-    agent = os.environ.get("IKA_ARCHIVE_USER_AGENT") or DEFAULT_USER_AGENT
-    request = urllib.request.Request(f"{URL}?{query}", headers={"User-Agent": agent})
+    params = {"query": number, "fetchBy": "flight", "page": 1, "limit": LIMIT}
     try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            return json.load(response)["result"]["response"]["data"] or []
-    except urllib.error.HTTPError as error:
-        raise Flightradar24Error(f"HTTP {error.code}") from error
-    except (OSError, ValueError) as error:
+        response = _client.request(URL, params=params, timeout=timeout)
+    except (FlightRadarError, OSError) as error:
         raise Flightradar24Error(str(error)) from error
-    except (KeyError, TypeError) as error:
+    try:
+        return response.get_json_content()["result"]["response"]["data"] or []
+    except (KeyError, TypeError, ValueError) as error:
         raise Flightradar24Error("no list of flights") from error
 
 

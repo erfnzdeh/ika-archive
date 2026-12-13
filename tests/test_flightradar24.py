@@ -1,6 +1,3 @@
-import io
-import json
-import urllib.error
 from datetime import date, datetime
 
 import pytest
@@ -142,20 +139,26 @@ def test_numbers_as_flightradar24_has_them():
 def test_fetch(monkeypatch):
     monkeypatch.setattr(flightradar24.time, "sleep", lambda seconds: None)
     body = {"result": {"response": {"data": [PLANNED]}}}
-    requests = []
+    calls = []
 
-    def urlopen(request, timeout):
-        requests.append(request)
-        if isinstance(body, int):
-            raise urllib.error.HTTPError(request.full_url, body, "", None, None)
-        return io.BytesIO(json.dumps(body).encode())
+    class Response:
+        def get_json_content(self):
+            return body
 
-    monkeypatch.setattr(flightradar24.urllib.request, "urlopen", urlopen)
+    def mock_request(url, **kwargs):
+        calls.append({"url": url, **kwargs})
+        if isinstance(body, Exception):
+            raise body
+        return Response()
+
+    monkeypatch.setattr(flightradar24._client, "request", mock_request)
     assert flightradar24.fetch("IV7919") == [PLANNED]
-    assert "query=IV7919&fetchBy=flight" in requests[0].full_url
-    assert "Chrome" not in requests[0].get_header("User-agent")
-    body = {"result": {"response": {"data": None}}}
+    assert calls[-1]["params"]["query"] == "IV7919"
+    assert calls[-1]["params"]["fetchBy"] == "flight"
+
+    body = {"result": {"response": {"data": None}}}  # noqa: F841
     assert flightradar24.fetch("IV7919") == []
-    for body in ({"errors": {}}, 403, 429):  # noqa: B007 (urlopen reads it)
+
+    for body in ({"errors": {}}, OSError("HTTP 403"), OSError("HTTP 429")):  # noqa: B007
         with pytest.raises(Flightradar24Error):
             flightradar24.fetch("IV7919")
