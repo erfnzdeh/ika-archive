@@ -1037,14 +1037,14 @@
       },
       "scheduled": "2026-12-13T11:40:00",
       "estimated": "2026-12-13T12:15:00",
-      "actual": null,
+      "actual": "2026-12-13T12:19:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1080,6 +1080,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T12:30:56+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-13T12:19:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -4111,7 +4140,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "21-23",
+      "check_in_text": "21-25",
       "chute_text": "26",
       "check_in_start": "2026-12-13T13:00:00",
       "check_in_end": "2026-12-13T15:10:00",
@@ -4126,6 +4155,15 @@
             "check_in_text": [
               "21-24",
               "21-23"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T12:30:56+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-23",
+              "21-25"
             ]
           }
         }
@@ -4159,7 +4197,7 @@
       "type": "operational",
       "gate": "11",
       "check_in_text": "31-34",
-      "chute_text": "23-24",
+      "chute_text": "23",
       "check_in_start": "2026-12-13T15:30:00",
       "check_in_end": "2026-12-13T17:40:00",
       "gate_end": null,
@@ -4186,6 +4224,15 @@
             "check_in_text": [
               "31-36",
               "31-34"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T12:30:56+03:30",
+          "changes": {
+            "chute_text": [
+              "23-24",
+              "23"
             ]
           }
         }
