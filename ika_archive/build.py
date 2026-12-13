@@ -10,6 +10,7 @@ from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
 
+from .aircraft import load_aircraft
 from .flight import FIELDS, TEXT_FIELDS
 from .source import DIRECTIONS
 from .store import CALENDARS, JALALI, Archive, Day, date_key, write_text
@@ -50,7 +51,8 @@ def _flight_columns() -> list[str]:
                 continue
             seen.add(name)
             columns += [f"{name}_en", f"{name}_fa"] if name in TEXT_FIELDS else [name]
-    return columns + ["first_seen", "last_seen", "gone_at", "changes"]
+    # The aircraft come from adsb.lol and AirLabs, not from the board (see aircraft.py and sightings.py).
+    return columns + ["first_seen", "last_seen", "gone_at", "changes", "registration", "aircraft_type", "icao24"]
 
 
 FLIGHT_COLUMNS = _flight_columns()
@@ -73,11 +75,13 @@ def _csv(rows: list[dict[str, Any]], columns: list[str]) -> str:
     return buffer.getvalue()
 
 
-def flights_csv(days: list[tuple[date, Day]]) -> str:
+def flights_csv(days: list[tuple[date, Day]], aircraft: dict[date, Day] | None = None) -> str:
     rows = []
     for day, content in days:
+        flown_by = (aircraft or {}).get(day) or {}
         for direction in DIRECTIONS:
             for flight_id, record in content[direction].items():
+                plane = flown_by.get(direction, {}).get(flight_id) or {}
                 row: dict[str, Any] = {
                     "direction": direction,
                     "id": flight_id,
@@ -87,6 +91,9 @@ def flights_csv(days: list[tuple[date, Day]]) -> str:
                     "last_seen": record.get("last_seen"),
                     "gone_at": record.get("gone_at"),
                     "changes": len(record.get("history") or []),
+                    "registration": plane.get("registration"),
+                    "aircraft_type": plane.get("type"),
+                    "icao24": plane.get("icao24"),
                 }
                 for name in FIELDS[direction]:
                     row.update(_flat(name, record.get(name)))
@@ -124,7 +131,7 @@ def artifacts(archive: Archive, out: Path) -> list[Path]:
     days = list(archive.iter_days())
     out.mkdir(parents=True, exist_ok=True)
     files: dict[str, str] = {
-        "flights.csv": flights_csv(days),
+        "flights.csv": flights_csv(days, {day: load_aircraft(archive, day) for day, _ in days}),
         "changes.csv": changes_csv(days),
     }
     if days:

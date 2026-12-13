@@ -45,6 +45,16 @@ jobs:
           HTTPS_PROXY: ${{ secrets.IKA_PROXY }}
         run: uv run --no-sync python -m ika_archive poll
 
+      # AirLabs hears some of the flights to Najaf and Kabul, which adsb.lol does not, but only for some
+      # minutes after take-off. It is only asked when the board says that a flight just took off.
+      # Without the secret this step does nothing.
+      - name: Look for aircraft in the air
+        continue-on-error: true
+        env:
+          AIRLABS_KEY: ${{ secrets.AIRLABS_KEY }}
+          AIRLABS_KEY_2: ${{ secrets.AIRLABS_KEY_2 }} # used when the first one is used up or refused
+        run: uv run --no-sync python -m ika_archive look
+
       - name: Verify archive
         run: uv run --no-sync python -m ika_archive verify
 
@@ -52,15 +62,17 @@ jobs:
         run: |
           # git status, unlike git diff, also sees new day files. Every successful reading at least
           # appends a line to its readings file.
-          if [ -z "$(git status --porcelain -- gregorian jalali readings)" ]; then
+          if [ -z "$(git status --porcelain -- gregorian jalali readings aircraft/live)" ]; then
             echo "No changes"
             exit 0
           fi
           git config --local user.name "github-actions[bot]"
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add gregorian jalali readings
+          if [ -d aircraft/live ]; then git add aircraft/live; fi
           git commit -m "Update flights - $(TZ=Asia/Tehran date +'%Y/%m/%d %H:%M')"
-          # The daily workflow may have pushed meanwhile. It only touches the full files, so the rebase is clean.
+          # The daily and aircraft workflows may have pushed meanwhile. They only touch the full files
+          # and the matched aircraft, so the rebase is clean.
           for attempt in 1 2 3; do
             git pull --rebase --quiet && git push && exit 0
             sleep $((attempt * 5))

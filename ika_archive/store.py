@@ -106,7 +106,7 @@ def write_text(path: Path, text: str) -> bool:
     return True
 
 
-def _dated_files(base: Path, calendar: str) -> list[date]:
+def dated_files(base: Path, calendar: str) -> list[date]:
     """The Gregorian dates of the ``YYYY/MM/DD`` files under ``base``, oldest first."""
     found = []
     for path in base.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]/[0-9][0-9]"):
@@ -126,7 +126,7 @@ class Archive:
 
     def days(self, calendar: str = GREGORIAN) -> list[date]:
         """Every day that has a file in a calendar, as Gregorian dates, oldest first."""
-        return _dated_files(self.root / calendar, calendar)
+        return dated_files(self.root / calendar, calendar)
 
     def load_day(self, day: date) -> Day:
         path = self.day_path(day)
@@ -154,7 +154,7 @@ class Archive:
 
     def reading_days(self, calendar: str = GREGORIAN) -> list[date]:
         """Every day that has a readings file in a calendar, as Gregorian dates, oldest first."""
-        return _dated_files(self.root / READINGS / calendar, calendar)
+        return dated_files(self.root / READINGS / calendar, calendar)
 
     def load_readings(self, day: date) -> list[Reading]:
         path = self.readings_path(day)

@@ -7,9 +7,20 @@ from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from .aircraft import AIRCRAFT, aircraft_path
 from .flight import META_FIELDS, flight_day
+from .sightings import LIVE, live_legs
 from .source import DIRECTIONS
-from .store import GONE_WINDOW, GREGORIAN, JALALI, READINGS, Archive, date_key, tehran_day
+from .store import (
+    GONE_WINDOW,
+    GREGORIAN,
+    JALALI,
+    READINGS,
+    Archive,
+    date_key,
+    dated_files,
+    tehran_day,
+)
 
 
 @dataclass
@@ -29,6 +40,7 @@ def verify(archive: Archive) -> Report:
     report = Report()
     _verify_days(archive, report)
     _verify_readings(archive, report)
+    _verify_aircraft(archive, report)
     return report
 
 
@@ -132,3 +144,37 @@ def _verify_readings(archive: Archive, report: Report) -> None:
             f"{READINGS}/{JALALI}/{date_key(day, JALALI)}: no {READINGS}/{GREGORIAN}/{date_key(day, GREGORIAN)}"
         )
 
+
+def _verify_aircraft(archive: Archive, report: Report) -> None:
+    base = archive.root / AIRCRAFT
+    gregorian = dated_files(base / GREGORIAN, GREGORIAN)
+    for day in gregorian:
+        name = f"{AIRCRAFT}/{GREGORIAN}/{date_key(day, GREGORIAN)}"
+        text = aircraft_path(archive, day).read_text(encoding="utf-8")
+        mirror = f"{AIRCRAFT}/{JALALI}/{date_key(day, JALALI)}"
+        _check_mirror(report, name, text, aircraft_path(archive, day, JALALI), mirror)
+        try:
+            content = json.loads(text)
+            flights = archive.load_day(day)
+            for direction in DIRECTIONS:
+                for flight_id, record in content[direction].items():
+                    flight = flights[direction].get(flight_id)
+                    if flight is None or flight.get("flight_number") != record["flight_number"]:
+                        # Only a warning: the board may change a number later, and that must not stop poll.yml,
+                        # which verifies before it commits. The next match of that day puts it right.
+                        report.warnings.append(f"{name} {direction}/{flight_id}: not a flight of that day")
+                    if not record["icao24"]:
+                        report.errors.append(f"{name} {direction}/{flight_id}: no icao24")
+        except (json.JSONDecodeError, AttributeError, KeyError, TypeError) as error:
+            report.errors.append(f"{name}: not an aircraft file ({error!r})")
+
+    for day in dated_files(base / LIVE, GREGORIAN):
+        try:
+            live_legs(archive, day)
+        except (json.JSONDecodeError, AttributeError, KeyError, TypeError, ValueError) as error:
+            report.errors.append(f"{AIRCRAFT}/{LIVE}/{date_key(day, GREGORIAN)}: not a list of sightings ({error!r})")
+
+    for day in sorted(set(dated_files(base / JALALI, JALALI)) - set(gregorian)):
+        report.errors.append(
+            f"{AIRCRAFT}/{JALALI}/{date_key(day, JALALI)}: no {AIRCRAFT}/{GREGORIAN}/{date_key(day, GREGORIAN)}"
+        )
