@@ -4554,7 +4554,7 @@
       },
       "scheduled": "2026-12-13T15:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-13T15:08:00",
       "dispatch_status": {
         "en": "On Time",
         "fa": "به‌ موقع"
@@ -4629,6 +4629,15 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T15:11:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-13T15:08:00"
             ]
           }
         }
@@ -4730,16 +4739,16 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "61-64",
+      "check_in_text": "62",
       "chute_text": "06",
       "check_in_start": "2026-12-13T12:45:00",
-      "check_in_end": "2026-12-13T15:00:00",
+      "check_in_end": "2026-12-13T15:15:00",
       "gate_end": null,
       "first_seen": "2026-12-12T22:10:55+03:30",
       "last_seen": null,
@@ -4789,6 +4798,29 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-13T15:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "check_in_text": [
+              "61-64",
+              "62"
+            ],
+            "check_in_end": [
+              "2026-12-13T15:00:00",
+              "2026-12-13T15:15:00"
+            ]
+          }
         }
       ]
     },
@@ -4816,8 +4848,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4876,6 +4908,21 @@
             "gate": [
               "13",
               "12"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T15:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
