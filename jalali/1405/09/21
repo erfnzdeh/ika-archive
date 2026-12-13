@@ -3617,8 +3617,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-11T19:00:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-13T05:20:55+03:30",
+      "gone_at": "2026-12-13T05:30:55+03:30",
       "history": [
         {
           "at": "2026-12-12T21:30:56+03:30",
