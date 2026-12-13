@@ -99,6 +99,17 @@
         "adsb.lol"
       ]
     },
+    "27665": {
+      "flight_number": "IRM1102",
+      "registration": "EP-MMD",
+      "type": "A343",
+      "icao24": "7335a4",
+      "tracked_from": "2026-12-12T11:14:11+03:30",
+      "tracked_to": "2026-12-12T13:55:32+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
     "27666": {
       "flight_number": "IZG3071",
       "registration": "EP-ZAX",
@@ -187,6 +198,17 @@
         "adsb.lol"
       ]
     },
+    "27680": {
+      "flight_number": "QSM2236",
+      "registration": "EP-FQP",
+      "type": "A320",
+      "icao24": "731a30",
+      "tracked_from": "2026-12-12T17:18:03+03:30",
+      "tracked_to": "2026-12-12T18:15:36+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
     "27688": {
       "flight_number": "IRB9713",
       "registration": "EP-MDQ",
@@ -196,6 +218,17 @@
       "tracked_to": "2026-12-12T15:56:45+03:30",
       "sources": [
         "adsb.lol"
+      ]
+    },
+    "27682": {
+      "flight_number": "MRJ4802",
+      "registration": "EP-AJJ",
+      "type": "A320",
+      "icao24": "73054a",
+      "tracked_from": "2026-12-12T18:22:32+03:30",
+      "tracked_to": "2026-12-12T19:24:22+03:30",
+      "sources": [
+        "flightera"
       ]
     },
     "27686": {
@@ -299,6 +332,28 @@
         "adsb.lol"
       ]
     },
+    "29161": {
+      "flight_number": "IRM1101",
+      "registration": "EP-MMD",
+      "type": "A343",
+      "icao24": "7335a4",
+      "tracked_from": "2026-12-12T06:58:45+03:30",
+      "tracked_to": "2026-12-12T09:14:01+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
+    "29162": {
+      "flight_number": "IRM098",
+      "registration": "EP-MTB",
+      "type": "B772",
+      "icao24": "733682",
+      "tracked_from": "2026-12-12T07:25:11+03:30",
+      "tracked_to": "2026-12-12T10:56:26+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
     "29163": {
       "flight_number": "IZG3070",
       "registration": "EP-ZAX",
@@ -308,6 +363,17 @@
       "tracked_to": "2026-12-12T10:43:13+03:30",
       "sources": [
         "adsb.lol"
+      ]
+    },
+    "29177": {
+      "flight_number": "QSM2237",
+      "registration": "EP-FQP",
+      "type": "A320",
+      "icao24": "731a30",
+      "tracked_from": "2026-12-12T08:14:21+03:30",
+      "tracked_to": "2026-12-12T09:33:03+03:30",
+      "sources": [
+        "flightera"
       ]
     },
     "29164": {
@@ -321,6 +387,17 @@
         "adsb.lol"
       ]
     },
+    "29179": {
+      "flight_number": "MRJ4803",
+      "registration": "EP-AJJ",
+      "type": "A320",
+      "icao24": "73054a",
+      "tracked_from": "2026-12-12T09:15:04+03:30",
+      "tracked_to": "2026-12-12T10:31:21+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
     "29165": {
       "flight_number": "IRB9710",
       "registration": "EP-MDL",
@@ -330,6 +407,17 @@
       "tracked_to": "2026-12-12T12:26:25+03:30",
       "sources": [
         "adsb.lol"
+      ]
+    },
+    "29184": {
+      "flight_number": "VRH6817",
+      "registration": "EP-VAA",
+      "type": "B733",
+      "icao24": "735821",
+      "tracked_from": "2026-12-12T10:50:16+03:30",
+      "tracked_to": "2026-12-12T12:18:13+03:30",
+      "sources": [
+        "flightera"
       ]
     },
     "29166": {

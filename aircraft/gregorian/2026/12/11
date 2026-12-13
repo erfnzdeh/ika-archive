@@ -209,6 +209,17 @@
         "adsb.lol"
       ]
     },
+    "27649": {
+      "flight_number": "MRJ4802",
+      "registration": "EP-AJJ",
+      "type": "A320",
+      "icao24": "73054a",
+      "tracked_from": "2026-12-11T17:45:27+03:30",
+      "tracked_to": "2026-12-11T18:49:26+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
     "27641": {
       "flight_number": "VRH6847",
       "registration": "EP-VAI",
@@ -253,6 +264,17 @@
         "adsb.lol"
       ]
     },
+    "27652": {
+      "flight_number": "IRA5328",
+      "registration": "EP-IJD",
+      "type": "A332",
+      "icao24": "732544",
+      "tracked_from": "2026-12-12T00:34:43+03:30",
+      "tracked_to": "2026-12-12T01:35:32+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
     "27645": {
       "flight_number": "IRB9701",
       "registration": "EP-MDT",
@@ -286,6 +308,17 @@
       "tracked_to": "2026-12-11T03:15:08+03:30",
       "sources": [
         "adsb.lol"
+      ]
+    },
+    "29118": {
+      "flight_number": "IRA818",
+      "registration": "EP-IJD",
+      "type": "A332",
+      "icao24": "732544",
+      "tracked_from": "2026-12-11T06:17:28+03:30",
+      "tracked_to": "2026-12-11T08:31:49+03:30",
+      "sources": [
+        "flightera"
       ]
     },
     "29119": {
@@ -387,6 +420,17 @@
         "adsb.lol"
       ]
     },
+    "29145": {
+      "flight_number": "MRJ4803",
+      "registration": "EP-AJJ",
+      "type": "A320",
+      "icao24": "73054a",
+      "tracked_from": "2026-12-11T08:59:31+03:30",
+      "tracked_to": "2026-12-11T10:14:57+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
     "29128": {
       "flight_number": "IRB9710",
       "registration": "EP-MDL",
@@ -451,6 +495,17 @@
       "tracked_to": "2026-12-11T16:15:37+03:30",
       "sources": [
         "adsb.lol"
+      ]
+    },
+    "29147": {
+      "flight_number": "IRA5329",
+      "registration": "EP-IJD",
+      "type": "A332",
+      "icao24": "732544",
+      "tracked_from": "2026-12-11T16:14:39+03:30",
+      "tracked_to": "2026-12-11T17:32:12+03:30",
+      "sources": [
+        "flightera"
       ]
     },
     "29135": {
