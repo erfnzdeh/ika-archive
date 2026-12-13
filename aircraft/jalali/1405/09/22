@@ -1,0 +1,49 @@
+{
+  "arrivals": {
+    "27699": {
+      "flight_number": "SHR5290",
+      "registration": "EP-HNA",
+      "type": null,
+      "icao24": "7321c1",
+      "tracked_from": "2026-12-12T21:33:45+03:30",
+      "tracked_to": "2026-12-12T22:21:55+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "27701": {
+      "flight_number": "IRM080",
+      "registration": "EP-MMC",
+      "type": "A343",
+      "icao24": "7335a3",
+      "tracked_from": "2026-12-12T19:22:21+03:30",
+      "tracked_to": "2026-12-13T01:24:18+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "27702": {
+      "flight_number": "IRM076",
+      "registration": "EP-MMG",
+      "type": "A346",
+      "icao24": "7335a7",
+      "tracked_from": "2026-12-12T20:28:35+03:30",
+      "tracked_to": "2026-12-13T03:06:18+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "27703": {
+      "flight_number": "IRM078",
+      "registration": "EP-MTA",
+      "type": "B772",
+      "icao24": "733681",
+      "tracked_from": "2026-12-12T21:59:18+03:30",
+      "tracked_to": "2026-12-13T03:29:57+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    }
+  },
+  "departures": {}
+}
