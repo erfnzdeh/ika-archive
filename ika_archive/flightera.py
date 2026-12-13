@@ -24,11 +24,10 @@ import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from typing import Any
 
-from .aircraft import SLACK, Leg, add_legs, flight_moment, load_aircraft, normal_callsign
+from .aircraft import SLACK, Leg, add_legs, flight_moment, normal_callsign, without_aircraft
 from .flight import Record
 from .source import DEFAULT_USER_AGENT
-from .stats import is_cancelled
-from .store import TEHRAN, Archive
+from .store import Archive
 
 FLIGHTERA = "flightera"
 URL = "https://www.flightera.net/dapi/v1/flight/info"
@@ -131,30 +130,23 @@ def ask(archive: Archive, key: str, day: date) -> str:
 
     What was found is stored even if Flightera stops answering on the way, such as when the credits run out.
     """
-    flights = archive.load_day(day) if archive.day_path(day).is_file() else {}
-    known = load_aircraft(archive, day)
+    missing = without_aircraft(archive, day)
     answers: dict[tuple[str, date], list[dict[str, Any]]] = {}
     legs: list[Leg] = []
     asked = 0
     try:
-        for direction, entries in flights.items():
-            for flight_id, record in entries.items():
-                number = query_number(record)
-                if flight_id in known[direction] or is_cancelled(record) or not number or not record.get("scheduled"):
-                    continue
-                asked += 1
-                for departed in query_dates(direction, record):
-                    if (number, departed) not in answers:
-                        answers[number, departed] = fetch(key, number, departed)
-                    found = [flown_leg(direction, record, flight) for flight in answers[number, departed]]
-                    if leg := next(filter(None, found), None):
-                        legs.append(leg)
-                        break
+        for (_, direction, _), record in missing.items():
+            number = query_number(record)
+            if not number or not record.get("scheduled"):
+                continue
+            asked += 1
+            for departed in query_dates(direction, record):
+                if (number, departed) not in answers:
+                    answers[number, departed] = fetch(key, number, departed)
+                found = [flown_leg(direction, record, flight) for flight in answers[number, departed]]
+                if leg := next(filter(None, found), None):
+                    legs.append(leg)
+                    break
     finally:
         new = add_legs(archive, day, legs) if legs else 0
     return f"{day}: {asked} flights without aircraft, {new} of them found"
-
-
-def finished_days(now: datetime) -> list[date]:
-    today = now.astimezone(TEHRAN).date()
-    return [today - timedelta(days=offset) for offset in range(DAYS, 0, -1)]

@@ -51,7 +51,7 @@ def _flight_columns() -> list[str]:
                 continue
             seen.add(name)
             columns += [f"{name}_en", f"{name}_fa"] if name in TEXT_FIELDS else [name]
-    # The aircraft do not come from the board (see aircraft.py, sightings.py and flightera.py).
+    # The aircraft do not come from the board (see aircraft.py, sightings.py, flightradar24.py and flightera.py).
     return columns + ["first_seen", "last_seen", "gone_at", "changes", "registration", "aircraft_type", "icao24"]
 
 

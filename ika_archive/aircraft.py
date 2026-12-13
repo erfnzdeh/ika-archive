@@ -3,10 +3,10 @@
 The board does not say which aircraft flies a flight. Aircraft broadcast that themselves: their
 ADS-B messages carry the transponder's address (``icao24``) and the flight number as callsign. No
 open network has receivers near Tehran, but most flights to and from IKA are heard at the other end
-of their route, so a flight is looked up by its callsign anywhere in the world around the time the
-board gives for it. Nobody hears the flights to Iraq and Afghanistan either; ``sightings`` sees some of those,
-and ``flightera`` knows some. A flight without any of them gets no aircraft: nothing here is guessed from
-a schedule or from the return flight.
+of their route, so a flight is looked up by its callsign anywhere in the world around the time the board
+gives for it. Nobody hears the flights to Iraq and Afghanistan either; ``sightings`` sees some of those,
+and ``flightradar24`` and ``flightera`` know most of the rest. A flight without any of them gets no
+aircraft: nothing here is guessed from a schedule or from the return flight.
 
 adsb.lol publishes everything it heard on a UTC day as one tar file of about 3.5 GB, a few hours
 after that day ends. It is read over HTTP without storing it. It starts with about 1 GB of heatmaps,
@@ -42,6 +42,7 @@ from typing import Any
 
 from .flight import Record
 from .source import DEFAULT_USER_AGENT
+from .stats import is_cancelled
 from .store import (
     CALENDARS,
     GREGORIAN,
@@ -424,6 +425,25 @@ def add_legs(archive: Archive, day: date, legs: list[Leg]) -> int:
             for calendar in CALENDARS:
                 write_text(aircraft_path(archive, item, calendar), text)
     return len(found) - before
+
+
+def without_aircraft(archive: Archive, day: date) -> dict[Key, Record]:
+    """The flights of a day that were not cancelled and that nobody named an aircraft for yet."""
+    if not archive.day_path(day).is_file():
+        return {}
+    known = load_aircraft(archive, day)
+    return {
+        (day, direction, flight_id): record
+        for direction, entries in archive.load_day(day).items()
+        for flight_id, record in entries.items()
+        if flight_id not in known[direction] and record.get("flight_number") and not is_cancelled(record)
+    }
+
+
+def finished_days(now: datetime, count: int) -> list[date]:
+    """The last days in Tehran that are over, oldest first."""
+    today = now.astimezone(TEHRAN).date()
+    return [today - timedelta(days=offset) for offset in range(count, 0, -1)]
 
 
 def store(archive: Archive, day: date, legs: list[Leg], source: dict[str, Any]) -> int:

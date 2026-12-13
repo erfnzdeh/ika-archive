@@ -42,6 +42,11 @@ def main(argv: list[str] | None = None) -> int:
 
     commands.add_parser("look", help="ask AirLabs which aircraft are in the air, if a flight just took off")
 
+    flightradar24 = commands.add_parser(
+        "flightradar24", help="ask Flightradar24 for the aircraft of flights that have none yet"
+    )
+    flightradar24.add_argument("--day", type=date.fromisoformat, help="ask about this day (default: the last three)")
+
     flightera = commands.add_parser("flightera", help="ask Flightera for the aircraft of flights that have none yet")
     flightera.add_argument("--day", type=date.fromisoformat, help="ask about this day (default: the last two)")
 
@@ -63,6 +68,7 @@ def main(argv: list[str] | None = None) -> int:
         "stats": _stats,
         "aircraft": _aircraft,
         "look": _look,
+        "flightradar24": _flightradar24,
         "flightera": _flightera,
         "backup": _backup,
     }[args.command](
@@ -191,17 +197,30 @@ def _look(archive: Archive, args: argparse.Namespace) -> int:
     return 0
 
 
+def _flightradar24(archive: Archive, args: argparse.Namespace) -> int:
+    from .aircraft import finished_days
+    from .flightradar24 import DAYS, Flightradar24Error, ask
+
+    try:
+        print(f"Flightradar24: {ask(archive, [args.day] if args.day else finished_days(datetime.now(TEHRAN), DAYS))}")
+    except Flightradar24Error as error:
+        print(f"::warning::Flightradar24: {error}", file=sys.stderr)
+        return 1
+    return 0
+
+
 def _flightera(archive: Archive, args: argparse.Namespace) -> int:
     import os
 
-    from .flightera import FlighteraError, ask, finished_days
+    from .aircraft import finished_days
+    from .flightera import DAYS, FlighteraError, ask
 
     key = os.environ.get("FLIGHTERA_KEY")
     if not key:
         print("FLIGHTERA_KEY is not set, so Flightera is not asked")
         return 0
     try:
-        for day in [args.day] if args.day else finished_days(datetime.now(TEHRAN)):
+        for day in [args.day] if args.day else finished_days(datetime.now(TEHRAN), DAYS):
             print(f"Flightera: {ask(archive, key, day)}", flush=True)
     except FlighteraError as error:
         print(f"::warning::Flightera: {error}", file=sys.stderr)
