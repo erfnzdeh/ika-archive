@@ -17,19 +17,49 @@
       },
       "scheduled": "2026-12-14T00:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-14T00:43:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-13T18:50:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T00:50:55+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-14T00:43:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27750": {
       "flight_number": "CPN7901",
@@ -50,8 +80,8 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -60,7 +90,23 @@
       "first_seen": "2026-12-13T18:50:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T00:50:55+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27725": {
       "flight_number": "SHR5290",
@@ -1016,6 +1062,43 @@
       "check_in_end": "2026-12-14T03:15:00",
       "gate_end": null,
       "first_seen": "2026-12-13T18:10:57+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29220": {
+      "flight_number": "IRM071",
+      "iata_code": "W5071",
+      "airline": {
+        "en": "MAHAN AIR",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Delhi",
+        "fa": "دهلي"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-14T04:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "12",
+      "check_in_text": "38",
+      "chute_text": "25",
+      "check_in_start": "2026-12-14T01:30:00",
+      "check_in_end": "2026-12-14T03:30:00",
+      "gate_end": null,
+      "first_seen": "2026-12-14T00:50:55+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
