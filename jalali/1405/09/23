@@ -1695,13 +1695,27 @@
       "gate": "14",
       "check_in_text": "71-73",
       "chute_text": "03",
-      "check_in_start": "2026-12-13T14:00:00",
-      "check_in_end": "2026-12-13T16:15:00",
+      "check_in_start": "2026-12-14T10:30:00",
+      "check_in_end": "2026-12-14T12:45:00",
       "gate_end": null,
       "first_seen": "2026-12-13T18:10:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-13T22:50:55+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-13T14:00:00",
+              "2026-12-14T10:30:00"
+            ],
+            "check_in_end": [
+              "2026-12-13T16:15:00",
+              "2026-12-14T12:45:00"
+            ]
+          }
+        }
+      ]
     },
     "29248": {
       "flight_number": "SHI7302",
