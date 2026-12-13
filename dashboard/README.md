@@ -22,11 +22,44 @@ of the airport's flight board. It is published on GitHub Pages at
   ends up from the first one shown, and how accurate the last estimate is.
 - **Live Board**: the board at the last reading, with every change the archive saw for each flight.
 - **Day View**: a timeline of every flight on one day.
+- **RSS Feeds**: the feed of all disruptions, and the feeds of each flight number, airline and airport.
 - **Data Quality**: readings per day, gaps, how each delay was measured, and the status values the board uses.
 - **Methodology**: definitions, statistical methods and caveats.
 
-Every page except the last three follows the filter bar: period, direction, terminal, airline, and whether to use only
-flights with an actual time. The state is kept in the URL, so a filtered view can be linked to.
+Every page except Live Board, RSS Feeds, Data Quality and Methodology follows the filter bar: period, direction,
+terminal, airline, and whether to use only flights with an actual time. The state is kept in the URL, so a filtered view
+can be linked to.
+
+## RSS feeds
+
+[`ika_archive/feeds.py`](../ika_archive/feeds.py) turns the history of the flights into RSS 2.0 feeds:
+
+| Feed | Items |
+|---|---|
+| `feed.xml` | disruptions at the airport: delays, earlier times, reschedulings, cancellations, diversions |
+| `feeds/airlines/{code}.xml` | the disruptions of one airline, by ICAO code (`IRB`) |
+| `feeds/airports/{name}.xml` | the disruptions of flights to and from one airport (`istanbul`, `mazar-i-sharif`) |
+| `feeds/flights/{flight number}.xml` | one flight number (`IRB9700`): its disruptions, plus listed, check-in open, boarding, gate changes, departed or landed |
+
+`feeds/index.json` lists them. Like the data files, they are built into the Pages deployment and never committed.
+
+- **Only news makes an item.** The board changes over 300 times a day, mostly routine remarks. A time change is an item
+  when the expected time is 15 minutes or more from the one last announced.
+- **An item never changes.** Readers show an item once per `guid`, so each one is decided only from what the board had
+  shown by that reading, and its text is what the board said then. Its `guid` is the flight and the reading. Changing
+  the rules in `flight_events` can add items to the past 14 days, which subscribers then see as new.
+- **Every item has its own link.** Some readers compare links and drop what follows the `#`, so the link carries an
+  `?item=` query that the site ignores.
+- **Both codes are named.** The board's flight number (`IRA718`) names the feed; the code on the ticket (`IR718`) is in
+  the titles and in the lookup of the RSS Feeds page.
+- **Categories** are the kind of event, the direction, the airline and the airport, for readers that can filter.
+- **One item for each flight and reading.** If several things changed, the most important one is the title and the others
+  are in the text.
+- **Short stages are left out.** "Ready to Land", "Passport Inspection" and the like last 10 to 30 minutes. The board is
+  read every 10 minutes, GitHub Pages caches files for another 10, and readers poll on their own schedule.
+- **Leaving the board is not an item**, since a gap between readings looks the same.
+- Feeds go back 14 days, up to 200 items. A flight number, airline or airport with nothing recent keeps an empty feed, so
+  its address keeps working.
 
 ## How it is built
 

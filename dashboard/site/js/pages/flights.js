@@ -150,7 +150,10 @@ function detail(data, filters, fn) {
     [...ops].reverse(),
     { limit: 30 },
   );
-  return [panel(title, [panelFigures, legend([...BANDS, { name: "Cancelled", color: CANCELLED_COLOR }]), bars, opsTable], { note: "Early flights show as no bar. Filters for direction and basis apply to the figures." })];
+  return [panel(title, [panelFigures, legend([...BANDS, { name: "Cancelled", color: CANCELLED_COLOR }]), bars, opsTable], {
+    tools: el("a", { href: `feeds/flights/${encodeURIComponent(fn)}.xml` }, "RSS feed of this flight"),
+    note: "Early flights show as no bar. Filters for direction and basis apply to the figures.",
+  })];
 }
 
 function f0(sample) {

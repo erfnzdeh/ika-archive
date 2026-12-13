@@ -143,14 +143,14 @@ def is_diverted(record: Record) -> bool:
 TRACKED = ("estimated", "actual", "dispatch_status", "remark")
 
 
-def snapshots(record: Record) -> list[tuple[datetime | None, dict[str, Any]]]:
+def snapshots(record: Record, tracked: Iterable[str] = TRACKED) -> list[tuple[datetime | None, dict[str, Any]]]:
     """Every state of the tracked fields the board showed, oldest first, each with the reading
     that first showed it (the first one at ``first_seen``).
 
     The record holds the last state and ``history`` holds every change as ``[old, new]``, so the
     earlier states are rebuilt by undoing the changes from the newest back.
     """
-    state = {name: record.get(name) for name in TRACKED}
+    state = {name: record.get(name) for name in tracked}
     states = []
     for entry in reversed(record.get("history") or []):
         states.append((local_time(entry.get("at")), dict(state)))
@@ -373,7 +373,7 @@ def airline_names(facts: Iterable[Fact]) -> dict[str, dict[str, Any]]:
         airline = fact.record.get("airline") or {}
         if isinstance(airline, dict):
             if airline.get("en"):
-                names[fact.airline][_display_name(airline["en"])] += 1
+                names[fact.airline][display_name(airline["en"])] += 1
             if airline.get("fa"):
                 persian[fact.airline][airline["fa"]] += 1
         prefix = iata_prefix(fact.record)
@@ -390,7 +390,7 @@ def airline_names(facts: Iterable[Fact]) -> dict[str, dict[str, Any]]:
     }
 
 
-def _display_name(name: str) -> str:
+def display_name(name: str) -> str:
     """``IRAN AIRTOUR`` -> ``Iran Airtour``; names already in mixed case are kept."""
     name = " ".join(name.split())
     return name.title() if name.isupper() else name
