@@ -4001,15 +4001,12 @@
       },
       "scheduled": "2026-12-13T13:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-13T13:08:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
@@ -4046,6 +4043,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T13:10:56+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-13T13:08:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -4274,7 +4297,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "61-64",
+      "check_in_text": "61,64",
       "chute_text": "06",
       "check_in_start": "2026-12-13T12:45:00",
       "check_in_end": "2026-12-13T15:00:00",
@@ -4292,6 +4315,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T13:10:56+03:30",
+          "changes": {
+            "check_in_text": [
+              "61-64",
+              "61,64"
             ]
           }
         }
@@ -4327,7 +4359,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "21-25",
+      "check_in_text": "21-23",
       "chute_text": "26",
       "check_in_start": "2026-12-13T13:00:00",
       "check_in_end": "2026-12-13T15:10:00",
@@ -4363,6 +4395,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T13:10:56+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-25",
+              "21-23"
             ]
           }
         }
@@ -4460,11 +4501,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "25-28",
+      "check_in_text": "62-63,65",
       "chute_text": "27",
       "check_in_start": "2026-12-13T14:00:00",
       "check_in_end": "2026-12-13T16:10:00",
@@ -4472,7 +4516,24 @@
       "first_seen": "2026-12-12T22:10:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-13T13:10:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "25-28",
+              "62-63,65"
+            ]
+          }
+        }
+      ]
     },
     "29213": {
       "flight_number": "SHR5291",
