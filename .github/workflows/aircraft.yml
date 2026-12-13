@@ -1,0 +1,69 @@
+name: Match Aircraft
+
+# Once a day: match flights to the aircraft AirLabs saw (poll.yml collects those in aircraft/live) and
+# to those in adsb.lol's history of the day before, which is published around 03:30 UTC. Days that were
+# not read yet, for whatever reason, are caught up on, so the second run mostly matters when the first
+# one came too early or failed.
+on:
+  schedule:
+    - cron: "40 4 * * *"
+    - cron: "40 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aircraft
+  cancel-in-progress: false
+
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.4.0
+
+      - name: Install Dependencies
+        run: uv sync --no-dev
+
+      # Days that were read are stored even if a later one fails, so this step carries on and the job
+      # fails at the end instead.
+      - name: Match aircraft
+        id: match
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: uv run --no-sync python -m ika_archive aircraft
+
+      - name: Verify archive
+        run: uv run --no-sync python -m ika_archive verify
+
+      - name: Commit and Push Changes
+        run: |
+          if [ -z "$(git status --porcelain -- aircraft)" ]; then
+            echo "No changes"
+            exit 0
+          fi
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add aircraft
+          git commit -m "Update aircraft - $(TZ=Asia/Tehran date +'%Y/%m/%d')"
+          # poll.yml pushes every 10 minutes. It only touches aircraft/live, which this job only reads,
+          # so the rebase is clean.
+          for attempt in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+      - name: Fail if a day could not be read
+        if: steps.match.outcome == 'failure'
+        run: |
+          echo "::error::Reading adsb.lol failed; see the 'Match aircraft' step."
+          exit 1

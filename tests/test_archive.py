@@ -265,7 +265,7 @@ def test_csv_exports(tmp_path):
 
     flights = flights_csv(days).splitlines()
     assert len(flights) == 36
-    assert flights[0].endswith(",first_seen,last_seen,gone_at,changes")
+    assert flights[0].endswith(",first_seen,last_seen,gone_at,changes,registration,aircraft_type,icao24")
     assert flights[0].startswith("direction,id,date,date_jalali,flight_number")
     changes = changes_csv(days).splitlines()
     assert changes[1].endswith(",belt,3,4")

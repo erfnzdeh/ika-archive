@@ -5,10 +5,10 @@ from __future__ import annotations
 import argparse
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from .store import Archive
+from .store import TEHRAN, Archive
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -34,6 +34,14 @@ def main(argv: list[str] | None = None) -> int:
     stats = commands.add_parser("stats", help="write the delay statistics: facts.json, summary.json, live.json")
     stats.add_argument("--out", type=Path, help="the output directory (default: stats/ in the archive)")
 
+    aircraft = commands.add_parser("aircraft", help="look up which aircraft flew each flight in adsb.lol's history")
+    aircraft.add_argument("--day", type=date.fromisoformat, help="read this UTC day, even if it was read before")
+    aircraft.add_argument(
+        "--limit", type=_positive_int, default=7, help="how many unread days to read at most, oldest first (default: 7)"
+    )
+
+    commands.add_parser("look", help="ask AirLabs which aircraft are in the air, if a flight just took off")
+
     backup = commands.add_parser("backup", help="copy the archive to Zenodo, the Internet Archive or Software Heritage")
     backup.add_argument(
         "target", choices=["snapshot", "zenodo", "internet-archive", "software-heritage"], help="what to do"
@@ -50,6 +58,8 @@ def main(argv: list[str] | None = None) -> int:
         "artifacts": _artifacts,
         "verify": _verify,
         "stats": _stats,
+        "aircraft": _aircraft,
+        "look": _look,
         "backup": _backup,
     }[args.command](
         archive, args
@@ -130,6 +140,50 @@ def _stats(archive: Archive, args: argparse.Namespace) -> int:
 
     for path in write_data(archive, args.out or archive.root / "stats"):
         print(f"wrote {path} ({path.stat().st_size:,} bytes)")
+    return 0
+
+
+def _aircraft(archive: Archive, args: argparse.Namespace) -> int:
+    from .aircraft import AircraftError, pending_days, update
+    from .sightings import match_sightings
+
+    if new := match_sightings(archive, datetime.now(TEHRAN).date()):
+        print(f"AirLabs: {new} flights newly matched", flush=True)
+    today = datetime.now(timezone.utc).date()
+    days = [args.day] if args.day else pending_days(archive, today)[: args.limit]
+    failed = False
+    for day in days:
+        try:
+            result = update(archive, day, today)
+        except AircraftError as error:
+            print(f"::error::aircraft of {day}: {error}", file=sys.stderr, flush=True)
+            failed = True
+            continue
+        if result:
+            print(result, flush=True)
+        else:
+            # A day is normally published a few hours after it ends; one that stays away is worth a look.
+            late = "::warning::" if today - day > timedelta(days=3) else ""
+            print(f"{late}adsb.lol has not published {day}", flush=True)
+    if not days:
+        print("every finished day was read already")
+    return 1 if failed else 0
+
+
+def _look(archive: Archive, args: argparse.Namespace) -> int:
+    import os
+
+    from .sightings import AirLabsError, look
+
+    keys = [key for name in ("AIRLABS_KEY", "AIRLABS_KEY_2") if (key := os.environ.get(name))]
+    if not keys:
+        print("AIRLABS_KEY is not set, so AirLabs is not asked")
+        return 0
+    try:
+        print(look(archive, keys, datetime.now(TEHRAN)))
+    except AirLabsError as error:
+        print(f"::warning::AirLabs: {error}", file=sys.stderr)
+        return 1
     return 0
 
 
