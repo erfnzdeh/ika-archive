@@ -1642,10 +1642,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -1706,6 +1703,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -4694,7 +4703,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "61,64",
+      "check_in_text": "61-64",
       "chute_text": "06",
       "check_in_start": "2026-12-13T12:45:00",
       "check_in_end": "2026-12-13T15:00:00",
@@ -4721,6 +4730,15 @@
             "check_in_text": [
               "61-64",
               "61,64"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T14:50:58+03:30",
+          "changes": {
+            "check_in_text": [
+              "61,64",
+              "61-64"
             ]
           }
         }
