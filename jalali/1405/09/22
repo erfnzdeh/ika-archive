@@ -1579,11 +1579,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-13T23:30:00",
-      "estimated": null,
+      "estimated": "2026-12-14T01:05:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1592,7 +1592,27 @@
       "first_seen": "2026-12-12T22:20:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-13T10:40:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-14T01:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27723": {
       "flight_number": "IRB9701",
@@ -3223,8 +3243,8 @@
       "check_in_end": "2026-12-13T08:25:00",
       "gate_end": null,
       "first_seen": "2026-12-12T22:10:55+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-13T10:30:57+03:30",
+      "gone_at": "2026-12-13T10:40:55+03:30",
       "history": [
         {
           "at": "2026-12-13T06:30:56+03:30",
@@ -4015,11 +4035,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-13T20:05:00",
-      "estimated": null,
+      "estimated": "2026-12-13T23:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -4027,13 +4047,41 @@
       "gate": "1",
       "check_in_text": "113-115",
       "chute_text": "03",
-      "check_in_start": "2026-12-13T17:05:00",
-      "check_in_end": "2026-12-13T19:05:00",
+      "check_in_start": "2026-12-13T20:00:00",
+      "check_in_end": "2026-12-13T22:05:00",
       "gate_end": null,
       "first_seen": "2026-12-12T22:10:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-13T10:40:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-13T23:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "check_in_start": [
+              "2026-12-13T17:05:00",
+              "2026-12-13T20:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-13T19:05:00",
+              "2026-12-13T22:05:00"
+            ]
+          }
+        }
+      ]
     },
     "29217": {
       "flight_number": "IRM091",
