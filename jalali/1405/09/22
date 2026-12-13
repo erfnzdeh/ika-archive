@@ -270,8 +270,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-12T22:20:55+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-13T09:20:59+03:30",
+      "gone_at": "2026-12-13T09:31:00+03:30",
       "history": [
         {
           "at": "2026-12-13T08:00:54+03:30",
@@ -724,8 +724,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -790,6 +790,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T09:31:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -2931,15 +2946,12 @@
       },
       "scheduled": "2026-12-13T09:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-13T09:24:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
@@ -3004,6 +3016,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T09:31:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-13T09:24:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
