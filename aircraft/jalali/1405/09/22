@@ -43,7 +43,52 @@
       "sources": [
         "adsb.lol"
       ]
+    },
+    "27720": {
+      "flight_number": "SHI7341",
+      "registration": "EP-FSL",
+      "type": "B733",
+      "icao24": "731a6c",
+      "tracked_from": "2026-12-13T20:50:52+03:30",
+      "tracked_to": "2026-12-13T21:00:16+03:30",
+      "sources": [
+        "airlabs"
+      ]
     }
   },
-  "departures": {}
+  "departures": {
+    "29216": {
+      "flight_number": "IRA769",
+      "registration": "EP-IJD",
+      "type": "A332",
+      "icao24": "732544",
+      "tracked_from": "2026-12-13T20:50:41+03:30",
+      "tracked_to": "2026-12-13T21:00:56+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29217": {
+      "flight_number": "IRM091",
+      "registration": "EP-MTA",
+      "type": "B772",
+      "icao24": "733681",
+      "tracked_from": "2026-12-13T20:59:52+03:30",
+      "tracked_to": "2026-12-13T20:59:52+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29218": {
+      "flight_number": "IRM077",
+      "registration": "EP-MMG",
+      "type": "A346",
+      "icao24": "7335a7",
+      "tracked_from": "2026-12-13T20:49:31+03:30",
+      "tracked_to": "2026-12-13T20:54:25+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    }
+  }
 }
