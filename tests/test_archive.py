@@ -1,12 +1,15 @@
+import io
 import json
+import urllib.error
 from datetime import date, datetime, timezone
 from pathlib import Path
 
 import pytest
 
+from ika_archive import source
 from ika_archive.build import aggregate, artifacts, changes_csv, flights_csv
 from ika_archive.flight import make_record
-from ika_archive.source import LayoutError, js_to_json, parse_response, parse_script
+from ika_archive.source import FetchError, LayoutError, fetch_board, js_to_json, parse_response, parse_script
 from ika_archive.store import Archive, date_key, observe, parse_key
 from ika_archive.verify import verify
 
@@ -60,6 +63,66 @@ def test_empty_board_is_not_an_error():
 def test_layout_changes_are_reported(body):
     with pytest.raises(LayoutError):
         parse_response(body)
+
+
+class Response(io.BytesIO):
+    status = 200
+
+
+@pytest.fixture
+def site(monkeypatch):
+    """Answer requests for the board from a list, and collect the waits between them."""
+    answers, waits = [], []
+
+    def urlopen(request, timeout):
+        answer = answers.pop(0)
+        if isinstance(answer, Exception):
+            raise answer
+        return Response(answer.encode())
+
+    monkeypatch.setattr(source.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(source.time, "sleep", waits.append)
+    return answers, waits
+
+
+GOOD = json.dumps({"data": "<script>window.flightsJSON = { arrivals: [], departures: [] }</script>"})
+EMPTY = json.dumps({"data": "", "itemsCount": 1})
+
+
+def test_a_response_without_flights_is_asked_for_again(site, capsys):
+    answers, waits = site
+    answers += [EMPTY, GOOD]
+    assert fetch_board("en") == {"arrivals": [], "departures": []}
+    assert waits == [5.0]
+    log = capsys.readouterr().err
+    assert "attempt 1 of 3, en board: the response has no flightsJSON; HTTP 200" in log
+    assert "itemsCount" in log
+
+
+def test_flights_missing_every_time_is_a_layout_error(site, capsys):
+    answers, waits = site
+    answers += [EMPTY] * 3
+    with pytest.raises(LayoutError, match="no flightsJSON"):
+        fetch_board("en")
+    assert waits == [5.0, 10.0] and not answers
+    assert len(capsys.readouterr().err.splitlines()) == 3
+
+
+def test_network_trouble_is_still_a_fetch_error(site):
+    answers, _ = site
+    answers += [EMPTY, urllib.error.URLError("down"), urllib.error.URLError("down")]
+    with pytest.raises(FetchError, match="down"):
+        fetch_board("en")
+
+
+def test_the_logged_response_is_short_and_has_no_addresses(site, capsys):
+    answers, _ = site
+    answers += ["<p>Blocked: 203.0.113.7, 2001:db8::7:1\n::error::at 10:20:30</p>" + "x" * 5000, GOOD]
+    fetch_board("en")
+    log = capsys.readouterr().err
+    assert "203.0.113.7" not in log and "2001:db8" not in log and log.count("[IP]") == 2
+    assert "10:20:30" in log
+    assert len(log.splitlines()) == 1 and len(log) < 700
 
 
 # --- records -----------------------------------------------------------------------------------

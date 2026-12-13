@@ -9,8 +9,9 @@ literal (unquoted keys, single-quoted strings, trailing commas) to ``window.flig
 
 ``itemsCount`` is always 1, whatever the board holds. The endpoint only serves the current day:
 flights leave the board once they are done, and the ``date`` parameter returns empty lists for
-every other day. A board with no flights still has both lists, so a response without them means
-the site changed and is reported as a ``LayoutError``.
+every other day. A board with no flights still has both lists, so a response without them is
+reported as a ``LayoutError``. Either the site changed, or it is in one of its spells of answering
+without the flights, so such a response is logged and asked for again first.
 """
 
 from __future__ import annotations
@@ -18,6 +19,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -69,7 +71,16 @@ def fetch_board(lang: str, *, timeout: float = 30.0, retries: int = 3, backoff: 
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 body = response.read().decode("utf-8")
-            return parse_response(body)
+            try:
+                return parse_response(body)
+            except LayoutError as layout_error:
+                error = layout_error
+                print(
+                    f"attempt {attempt + 1} of {retries}, {lang} board: {layout_error}; "
+                    f"HTTP {response.status}, {len(body)} characters: {_excerpt(body)}",
+                    file=sys.stderr,
+                    flush=True,
+                )
         except urllib.error.HTTPError as http_error:
             error = http_error
             # A 4xx other than 429 will not get better by asking again.
@@ -77,7 +88,21 @@ def fetch_board(lang: str, *, timeout: float = 30.0, retries: int = 3, backoff: 
                 break
         except (urllib.error.URLError, TimeoutError, ConnectionError) as network_error:
             error = network_error
+    if isinstance(error, LayoutError):
+        raise error
     raise FetchError(f"could not fetch the {lang} board: {error}")
+
+
+_IP_ADDRESS = re.compile(r"\b\d{1,3}(?:\.\d{1,3}){3}\b|(?<![\w:])(?:[0-9a-f]{0,4}:){3,7}[0-9a-f]{0,4}(?![\w:])", re.I)
+
+
+def _excerpt(body: str, limit: int = 500) -> str:
+    """The start of a response on one line, for the log.
+
+    The logs of the workflows are public and an error page may name the address that asked, which is
+    the proxy's, so IP addresses are left out.
+    """
+    return ascii(_IP_ADDRESS.sub("[IP]", " ".join(body.split()))[:limit])
 
 
 def parse_response(body: str) -> Board:
