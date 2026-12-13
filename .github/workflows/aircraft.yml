@@ -3,7 +3,7 @@ name: Match Aircraft
 # Once a day: match flights to the aircraft AirLabs saw (poll.yml collects those in aircraft/live) and
 # to those in adsb.lol's history of the day before, which is published around 03:30 UTC. Days that were
 # not read yet, for whatever reason, are caught up on, so the second run mostly matters when the first
-# one came too early or failed.
+# one came too early or failed. Flights that still have no aircraft are then looked up in Flightera.
 on:
   schedule:
     - cron: "40 4 * * *"
@@ -40,6 +40,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: uv run --no-sync python -m ika_archive aircraft
+
+      # Flightera knows some of the flights to Najaf and Kabul that nobody else hears. Without it the rest
+      # of the archive is still complete, so a failure is only a warning.
+      - name: Ask Flightera
+        continue-on-error: true
+        env:
+          FLIGHTERA_KEY: ${{ secrets.FLIGHTERA_KEY }}
+        run: uv run --no-sync python -m ika_archive flightera
 
       - name: Verify archive
         run: uv run --no-sync python -m ika_archive verify

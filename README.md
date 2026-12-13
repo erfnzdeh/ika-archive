@@ -171,9 +171,10 @@ them, with `last_seen` one reading later than it should be.
 
 ### Aircraft
 
-The board does not say which aircraft flies a flight, so tail numbers come from two networks that receive the signals
+The board does not say which aircraft flies a flight, so tail numbers come from networks that receive the signals
 aircraft broadcast: the daily history of [adsb.lol](https://www.adsb.lol/), and [AirLabs](https://airlabs.co/) for some
-of the departures adsb.lol does not hear.
+of the departures adsb.lol does not hear. Flights that still have no aircraft the day after are looked up in
+[Flightera](https://www.flightera.net/).
 `aircraft/{calendar}/{year}/{month}/{day}` has the same keys as the day file:
 
 ```text
@@ -186,7 +187,7 @@ of the departures adsb.lol does not hear.
       "icao24": <string>,                  // the transponder's address, e.g. "732543"
       "tracked_from": <timestamp>,         // when the aircraft was heard with this flight number
       "tracked_to": <timestamp>,
-      "sources": [<string>]                // who heard it: "adsb.lol", "airlabs" or both
+      "sources": [<string>]                // who named it: "adsb.lol", "airlabs", "flightera"
     }
   },
   "departures": {...}
@@ -196,11 +197,14 @@ of the departures adsb.lol does not hear.
 - **A flight that is missing was not heard.** adsb.lol has no receivers near Tehran, so it recognizes a flight at the
   other end of its route. On 2026/12/12 that worked for every Istanbul flight and for none to or from Najaf or Kabul:
   about 6 in 10 flights overall.
-- **Most flights to and from Iraq and Afghanistan have no aircraft yet.** AirLabs hears some aircraft for a few minutes
-  after they leave Tehran. On the evening of 2026/12/13 it listed 4 of 8 departures, one of two to Najaf, and none of
-  the 6 arrivals. So it is only asked about departures: after the first reading of the board that says a flight took
-  off, and once more if it did not list the flight. A free key allows 1,000 queries a month, and flights to Iraq and
-  Afghanistan go first. What it saw is in `aircraft/live/{year}/{month}/{day}` (Gregorian), one line per query.
+- **Most flights to and from Iraq have no aircraft yet.** Flightera names those of Iran Air and Meraj, some of Qeshm's,
+  and Mahan's to Kabul: from 2026/12/09 to 2026/12/12 that was 13 of 68 Najaf flights and 4 of 7 Kabul flights. It does
+  not know Caspian's, and lists Sepehran's mostly without an aircraft. Only flights it says have landed are used.
+- AirLabs hears some aircraft for a few minutes after they leave Tehran. On the evening of 2026/12/13 it listed 4 of 8
+  departures, one of two to Najaf, and none of the 6 arrivals. So it is only asked about departures: after the first
+  reading of the board that says a flight took off, and once more if it did not list the flight. A free key allows
+  1,000 queries a month, and flights to Iraq and Afghanistan go first. What it saw is in
+  `aircraft/live/{year}/{month}/{day}` (Gregorian), one line per query.
 - A flight is matched by the callsign its aircraft broadcast (the board's `flight_number`) near the time on the board.
   Nothing is guessed from the schedule or from the return flight.
 - adsb.lol does not know the registration of every Iranian aircraft. Iranian transponder addresses encode the letters
@@ -208,6 +212,7 @@ of the departures adsb.lol does not hear.
 - A day is added the morning after, when adsb.lol has published it.
 - To run this in a fork, add an [AirLabs key](https://airlabs.co/signup) as the repository secret `AIRLABS_KEY`.
   Without it, only adsb.lol is used. `AIRLABS_KEY_2` is optional and takes over when the first key is refused.
+  A [Flightera key](https://www.flightera.net/en/data/docs) goes in `FLIGHTERA_KEY`; its free plan is enough.
 
 ## Files
 
@@ -320,6 +325,7 @@ uv run python -m ika_archive poll --count 6 --interval 600 # six readings, 10 mi
 uv run python -m ika_archive aggregate                     # rewrite the monthly full files
 uv run python -m ika_archive aircraft                      # look up the aircraft of every day not read yet (2.5 GB each)
 AIRLABS_KEY=... uv run python -m ika_archive look            # ask AirLabs, if a flight just took off
+FLIGHTERA_KEY=... uv run python -m ika_archive flightera     # ask Flightera about flights without aircraft
 uv run python -m ika_archive verify                        # check the day files and that both calendars agree
 uv run python -m ika_archive artifacts                     # write the release files to artifact/
 uv run python -m ika_archive stats                         # write the delay statistics to stats/
@@ -339,4 +345,5 @@ Set `IKA_ARCHIVE_USER_AGENT` to change the User-Agent sent to ikac.ir.
 The code is under the MIT license. The flight data is published by Imam Khomeini Airport City Company (IKAC). The
 aircraft data (the `aircraft` directory and the aircraft columns of `flights.csv`) comes from
 [adsb.lol](https://www.adsb.lol/), under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/), and
-from [AirLabs](https://airlabs.co/), under its own terms. The `sources` of each aircraft say which.
+from [AirLabs](https://airlabs.co/) and [Flightera](https://www.flightera.net/), under their own terms. The `sources`
+of each aircraft say which.
