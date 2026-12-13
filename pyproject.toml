@@ -6,6 +6,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
+    "flightradarapi>=1.7.1",
     "jdatetime>=5.0",
 ]
 
