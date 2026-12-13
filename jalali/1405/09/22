@@ -1856,7 +1856,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
@@ -1956,6 +1959,18 @@
                 "fa": "در حال سوار شدن"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-13T10:00:55+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
             ]
           }
         }
@@ -3417,7 +3432,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
@@ -3429,7 +3447,20 @@
       "first_seen": "2026-12-12T22:10:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-13T10:00:55+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29208": {
       "flight_number": "IRZ8272",
