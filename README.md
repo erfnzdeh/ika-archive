@@ -174,7 +174,7 @@ them, with `last_seen` one reading later than it should be.
 The board does not say which aircraft flies a flight, so tail numbers come from networks that receive the signals
 aircraft broadcast: the daily history of [adsb.lol](https://www.adsb.lol/), and [AirLabs](https://airlabs.co/) for some
 of the departures adsb.lol does not hear. Flights that still have no aircraft the day after are looked up in
-[Flightera](https://www.flightera.net/).
+the flight history of [Flightradar24](https://www.flightradar24.com/), and then in [Flightera](https://www.flightera.net/).
 `aircraft/{calendar}/{year}/{month}/{day}` has the same keys as the day file:
 
 ```text
@@ -187,7 +187,7 @@ of the departures adsb.lol does not hear. Flights that still have no aircraft th
       "icao24": <string>,                  // the transponder's address, e.g. "732543"
       "tracked_from": <timestamp>,         // when the aircraft was heard with this flight number
       "tracked_to": <timestamp>,
-      "sources": [<string>]                // who named it: "adsb.lol", "airlabs", "flightera"
+      "sources": [<string>]                // who named it: "adsb.lol", "airlabs", "flightradar24", "flightera"
     }
   },
   "departures": {...}
@@ -197,9 +197,10 @@ of the departures adsb.lol does not hear. Flights that still have no aircraft th
 - **A flight that is missing was not heard.** adsb.lol has no receivers near Tehran, so it recognizes a flight at the
   other end of its route. On 2026/12/12 that worked for every Istanbul flight and for none to or from Najaf or Kabul:
   about 6 in 10 flights overall.
-- **Most flights to and from Iraq have no aircraft yet.** Flightera names those of Iran Air and Meraj, some of Qeshm's,
-  and Mahan's to Kabul: from 2026/12/09 to 2026/12/12 that was 13 of 68 Najaf flights and 4 of 7 Kabul flights. It does
-  not know Caspian's, and lists Sepehran's mostly without an aircraft. Only flights it says have landed are used.
+- **Flights to and from Iraq and Afghanistan** mostly come from Flightradar24, which has receivers near Tehran and
+  Najaf. From 2026/12/09 to 2026/12/13 it raised the Najaf flights with an aircraft from 13 to 66 of 85, and those to
+  Kabul from 4 to 8 of 9. It is asked once a day about the flights of the last three days that still have none, and
+  Flightera after it. Only flights they tracked or saw land are used, not planned aircraft.
 - AirLabs hears some aircraft for a few minutes after they leave Tehran. On the evening of 2026/12/13 it listed 4 of 8
   departures, one of two to Najaf, and none of the 6 arrivals. So it is only asked about departures: after the first
   reading of the board that says a flight took off, and once more if it did not list the flight. A free key allows
@@ -326,6 +327,7 @@ uv run python -m ika_archive aggregate                     # rewrite the monthly
 uv run python -m ika_archive aircraft                      # look up the aircraft of every day not read yet (2.5 GB each)
 AIRLABS_KEY=... uv run python -m ika_archive look            # ask AirLabs, if a flight just took off
 FLIGHTERA_KEY=... uv run python -m ika_archive flightera     # ask Flightera about flights without aircraft
+uv run python -m ika_archive flightradar24                 # the same at Flightradar24, which needs no key
 uv run python -m ika_archive verify                        # check the day files and that both calendars agree
 uv run python -m ika_archive artifacts                     # write the release files to artifact/
 uv run python -m ika_archive stats                         # write the delay statistics to stats/
@@ -345,5 +347,5 @@ Set `IKA_ARCHIVE_USER_AGENT` to change the User-Agent sent to ikac.ir.
 The code is under the MIT license. The flight data is published by Imam Khomeini Airport City Company (IKAC). The
 aircraft data (the `aircraft` directory and the aircraft columns of `flights.csv`) comes from
 [adsb.lol](https://www.adsb.lol/), under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/), and
-from [AirLabs](https://airlabs.co/) and [Flightera](https://www.flightera.net/), under their own terms. The `sources`
-of each aircraft say which.
+from [AirLabs](https://airlabs.co/), [Flightradar24](https://www.flightradar24.com/) and
+[Flightera](https://www.flightera.net/), under their own terms. The `sources` of each aircraft say which.

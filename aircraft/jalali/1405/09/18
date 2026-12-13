@@ -88,6 +88,28 @@
         "flightera"
       ]
     },
+    "27579": {
+      "flight_number": "AXV9201",
+      "registration": "EP-AXE",
+      "type": "B735",
+      "icao24": "730705",
+      "tracked_from": "2026-12-09T17:52:43+03:30",
+      "tracked_to": "2026-12-09T18:58:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "27581": {
+      "flight_number": "CPN7919",
+      "registration": "EP-KPB",
+      "type": "B735",
+      "icao24": "732e02",
+      "tracked_from": "2026-12-09T20:20:41+03:30",
+      "tracked_to": "2026-12-09T21:23:36+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "27582": {
       "flight_number": "MRJ4802",
       "registration": "EP-AJJ",
@@ -165,6 +187,17 @@
         "adsb.lol"
       ]
     },
+    "27585": {
+      "flight_number": "IZG3021",
+      "registration": "EP-ZAX",
+      "type": "A319",
+      "icao24": "736838",
+      "tracked_from": "2026-12-09T22:26:41+03:30",
+      "tracked_to": "2026-12-09T23:29:31+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "27575": {
       "flight_number": "IRB9701",
       "registration": "EP-MDL",
@@ -178,6 +211,17 @@
     }
   },
   "departures": {
+    "29079": {
+      "flight_number": "CPN7900",
+      "registration": "EP-DOA",
+      "type": "B733",
+      "icao24": "7311e1",
+      "tracked_from": "2026-12-09T15:16:13+03:30",
+      "tracked_to": "2026-12-09T16:34:39+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "29067": {
       "flight_number": "TBN7273",
       "registration": "C5-SUA",
@@ -222,6 +266,17 @@
         "adsb.lol"
       ]
     },
+    "29080": {
+      "flight_number": "VRH6813",
+      "registration": "EP-VAT",
+      "type": "B733",
+      "icao24": "735834",
+      "tracked_from": "2026-12-09T23:10:13+03:30",
+      "tracked_to": "2026-12-10T00:23:53+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "29071": {
       "flight_number": "IRA769",
       "registration": "EP-IJD",
@@ -231,6 +286,28 @@
       "tracked_to": "2026-12-10T03:27:24+03:30",
       "sources": [
         "adsb.lol"
+      ]
+    },
+    "29081": {
+      "flight_number": "AXV9200",
+      "registration": "EP-AXE",
+      "type": "B735",
+      "icao24": "730705",
+      "tracked_from": "2026-12-09T20:35:05+03:30",
+      "tracked_to": "2026-12-09T21:50:26+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29082": {
+      "flight_number": "IZG3020",
+      "registration": "EP-ZAX",
+      "type": "A319",
+      "icao24": "736838",
+      "tracked_from": "2026-12-09T20:14:55+03:30",
+      "tracked_to": "2026-12-09T21:26:22+03:30",
+      "sources": [
+        "flightradar24"
       ]
     },
     "29072": {

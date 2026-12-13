@@ -6,11 +6,10 @@ from datetime import date, datetime
 import pytest
 
 from ika_archive import flightera
-from ika_archive.aircraft import Leg, iranian_registration, load_aircraft, store
+from ika_archive.aircraft import Leg, finished_days, iranian_registration, load_aircraft, store
 from ika_archive.flightera import (
     FlighteraError,
     ask,
-    finished_days,
     flown_leg,
     iranian_address,
     query_dates,
@@ -148,7 +147,7 @@ def test_addresses_of_iranian_aircraft():
 
 
 def test_finished_days():
-    assert finished_days(datetime(2026, 12, 13, 0, 10, tzinfo=TEHRAN)) == [date(2026, 12, 11), DAY]
+    assert finished_days(datetime(2026, 12, 13, 0, 10, tzinfo=TEHRAN), 2) == [date(2026, 12, 11), DAY]
 
 
 def test_fetch(monkeypatch):
