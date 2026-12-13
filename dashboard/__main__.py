@@ -27,8 +27,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "build":
         from .build import build_site
 
-        for path in build_site(Archive(args.root), args.out):
-            print(f"wrote {path} ({path.stat().st_size:,} bytes)")
+        written = build_site(Archive(args.root), args.out)
+        # There is a feed per flight number, so those are only counted.
+        feeds = [path for path in written if path.suffix == ".xml" and path.parent != args.out]
+        for path in written:
+            if path not in feeds:
+                print(f"wrote {path} ({path.stat().st_size:,} bytes)")
+        print(f"wrote {len(feeds)} feeds to {args.out / 'feeds'}")
         return 0
 
     from .fake_archive import generate

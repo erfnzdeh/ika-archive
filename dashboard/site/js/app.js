@@ -8,6 +8,7 @@ import airlines from "./pages/airlines.js";
 import about from "./pages/about.js";
 import board from "./pages/board.js";
 import day from "./pages/day.js";
+import feeds from "./pages/feeds.js";
 import flights from "./pages/flights.js";
 import hours from "./pages/hours.js";
 import live from "./pages/live.js";
@@ -25,6 +26,7 @@ const PAGES = [
   { id: "board", title: "Announcements", module: board, filters: ["w", "dir", "term", "al"] },
   { id: "live", title: "Live Board", module: live, filters: [] },
   { id: "day", title: "Day View", module: day, filters: ["dir", "term", "al", "basis"] },
+  { id: "feeds", title: "RSS Feeds", module: feeds, filters: [] },
   { id: "quality", title: "Data Quality", module: quality, filters: [] },
   { id: "about", title: "Methodology", module: about, filters: [] },
 ];

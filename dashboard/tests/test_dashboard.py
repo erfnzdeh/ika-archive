@@ -57,3 +57,11 @@ def test_live_board_lists_flights_on_the_board(site):
     for flight in live["flights"]:
         assert flight["timeline"] and flight["timeline"][0]["at"] == flight["first_seen"]
         assert flight["state"] != "unresolved"
+
+
+def test_feeds_are_built_with_the_site(site):
+    index = json.loads((site / "feeds" / "index.json").read_text(encoding="utf-8"))
+    live = json.loads((site / "data" / "live.json").read_text(encoding="utf-8"))
+    assert {flight["flight_number"] for flight in live["flights"]} <= {entry["key"] for entry in index["flights"]}
+    assert "<item>" in (site / "feed.xml").read_text(encoding="utf-8")
+    assert 'href="feed.xml"' in (site / "index.html").read_text(encoding="utf-8")

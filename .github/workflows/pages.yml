@@ -1,16 +1,16 @@
 name: Dashboard
 
-# Builds the dashboard (dashboard/site plus the data files that `python -m dashboard build` computes
-# from the archive) and publishes it on GitHub Pages. poll.yml calls this after every reading, so the
+# Builds the dashboard (dashboard/site plus the data files and RSS feeds that `python -m dashboard build`
+# computes from the archive) and publishes it on GitHub Pages. poll.yml calls this after every reading, so the
 # dashboard is at most one reading behind the archive. A push that changes the dashboard publishes it
-# too. The data files are only in the Pages deployment, never committed, so the repository does not
+# too. The data files and feeds are only in the Pages deployment, never committed, so the repository does not
 # grow with every reading.
 on:
   workflow_call:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["dashboard/**", "ika_archive/stats.py", ".github/workflows/pages.yml"]
+    paths: ["dashboard/**", "ika_archive/stats.py", "ika_archive/feeds.py", ".github/workflows/pages.yml"]
 
 permissions:
   contents: read
