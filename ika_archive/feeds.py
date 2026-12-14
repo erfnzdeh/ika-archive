@@ -1,10 +1,13 @@
 """RSS feeds of what happened to flights, computed from the history in the day files.
 
 A flight changes about six times on the board, and most of those changes are routine, so a feed of
-everything would be a few hundred items a day that nobody reads. There are two kinds of feed:
+everything would be a few hundred items a day that nobody reads. There are three kinds of feed:
 
 ``feed.xml``, ``feeds/airlines/{code}.xml``, ``feeds/airports/{slug}.xml``
     Disruptions only: delays, earlier times, reschedulings, cancellations and diversions.
+``feeds/listed.xml``
+    Every flight once, when it first appears on the board. The airport lists a day's flights in the
+    evening before, so this feed gets about 65 items a day, most of them within an hour or two.
 ``feeds/flights/{flight number}.xml``
     One flight number, for somebody who is on it or meeting it: the disruptions plus its milestones
     (listed on the board, check-in open, boarding, departed or landed) and gate changes.
@@ -389,16 +392,21 @@ def write_feeds(archive: Archive, out: Path, now: datetime | None = None, site: 
     names = {code: entry["name"] or code for code, entry in airline_names(facts).items()}
 
     disruptions: list[Item] = []
+    listed: list[Item] = []
     flights: dict[str, list[Item]] = defaultdict(list)
     airlines: dict[str, list[Item]] = defaultdict(list)
     airports: dict[str, list[Item]] = defaultdict(list)
     airport_names: dict[str, Counter[str]] = defaultdict(Counter)
     ticket_codes: dict[str, str] = {}
     for fact in facts:
-        for event in flight_events(fact.direction, fact.record):
+        for number, event in enumerate(flight_events(fact.direction, fact.record)):
             item = Item(event, fact.direction, fact.flight_id)
             if not item.flight_number:
                 continue
+            # The first event is always the flight's first reading. Its kind is not "listed" if the
+            # flight appeared already delayed or cancelled, and then the item says that instead.
+            if number == 0:
+                listed.append(item)
             key = slug(item.flight_number).upper()
             flights[key].append(item)
             ticket_codes[key] = item.ticket_code
@@ -426,6 +434,13 @@ def write_feeds(archive: Archive, out: Path, now: datetime | None = None, site: 
         f"{what} at Imam Khomeini International Airport (IKA), Tehran, {source}",
         f"{site}/",
         disruptions,
+    )
+    write(
+        "feeds/listed.xml",
+        "IKA newly listed flights",
+        f"Every flight when it first appears on the board of Imam Khomeini International Airport (IKA), Tehran, {source}",
+        f"{site}/#live",
+        listed,
     )
     for key, items in sorted(airlines.items()):
         path, name = f"feeds/airlines/{key}.xml", names.get(key, key)

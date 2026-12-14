@@ -16,6 +16,13 @@ export default function feeds(main, ctx) {
         html: `<p><a href="feed.xml"><b>feed.xml</b></a>: every delay, earlier time, rescheduling, cancellation and diversion at the airport. A new item is made when the expected time of a flight moves by 15 minutes or more, so small revisions are left out.</p>`,
       }),
     ),
+    panel(
+      "Newly listed flights",
+      el("div", {
+        class: "prose",
+        html: `<p><a href="feeds/listed.xml"><b>feeds/listed.xml</b></a>: every flight once, when it first appears on the board. The airport usually lists the next day's flights in the evening, so about 65 items a day arrive close together.</p>`,
+      }),
+    ),
   );
   const rest = el("div", {}, el("p", { class: "loading" }, "Loading the list of feeds&hellip;"));
   main.append(rest);
