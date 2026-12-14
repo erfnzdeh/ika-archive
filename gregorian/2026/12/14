@@ -2320,8 +2320,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2373,6 +2373,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T07:40:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -2485,7 +2500,7 @@
       },
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "9",
+      "gate": "7",
       "check_in_text": "101-105",
       "chute_text": "01",
       "check_in_start": "2026-12-14T05:00:00",
@@ -2528,6 +2543,15 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T07:40:57+03:30",
+          "changes": {
+            "gate": [
+              "9",
+              "7"
             ]
           }
         }
