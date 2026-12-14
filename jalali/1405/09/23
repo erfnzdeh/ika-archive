@@ -1348,8 +1348,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-14T13:20:58+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-14T16:50:58+03:30",
+      "gone_at": "2026-12-14T17:00:58+03:30",
       "history": [
         {
           "at": "2026-12-14T14:50:56+03:30",
@@ -1567,8 +1567,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-13T18:50:55+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-14T16:50:58+03:30",
+      "gone_at": "2026-12-14T17:00:58+03:30",
       "history": [
         {
           "at": "2026-12-14T14:30:58+03:30",
@@ -1887,14 +1887,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-13T18:50:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T17:00:58+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27740": {
       "flight_number": "CPN7952",
@@ -2066,14 +2082,14 @@
       },
       "scheduled": "2026-12-14T17:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-14T16:56:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2090,6 +2106,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T17:00:58+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-14T16:56:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -2112,20 +2157,50 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-14T18:00:00",
-      "estimated": null,
+      "estimated": "2026-12-14T17:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Early",
+        "fa": "زودتر"
       },
-      "remark": null,
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-13T18:50:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T17:00:58+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-14T17:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27753": {
       "flight_number": "CPN7919",
@@ -5547,8 +5622,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5584,6 +5659,21 @@
             "gate": [
               "7",
               "9"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T17:00:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
