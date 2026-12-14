@@ -611,11 +611,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-14T09:45:00",
-      "estimated": null,
+      "estimated": "2026-12-14T11:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -624,7 +624,27 @@
       "first_seen": "2026-12-13T18:50:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T09:40:57+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-14T11:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27730": {
       "flight_number": "CPN7950",
@@ -2757,15 +2777,12 @@
       },
       "scheduled": "2026-12-14T09:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-14T09:33:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -2840,6 +2857,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T09:40:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-14T09:33:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
