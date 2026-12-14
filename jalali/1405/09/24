@@ -464,7 +464,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "2",
+      "belt": "3",
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -485,6 +485,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T03:00:57+03:30",
+          "changes": {
+            "belt": [
+              "2",
+              "3"
             ]
           }
         }
@@ -1002,11 +1011,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "2",
+      "belt": "3",
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T03:00:57+03:30",
+          "changes": {
+            "belt": [
+              "2",
+              "3"
+            ]
+          }
+        }
+      ]
     },
     "27770": {
       "flight_number": "IRB9779",
@@ -1529,11 +1548,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "2",
+      "belt": "3",
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T03:00:57+03:30",
+          "changes": {
+            "belt": [
+              "2",
+              "3"
+            ]
+          }
+        }
+      ]
     },
     "27781": {
       "flight_number": "IRB9701",
