@@ -8,8 +8,17 @@ import pytest
 
 from ika_archive import source
 from ika_archive.build import aggregate, artifacts, changes_csv, flights_csv
+from ika_archive.cli import main
 from ika_archive.flight import make_record
-from ika_archive.source import FetchError, LayoutError, fetch_board, js_to_json, parse_response, parse_script
+from ika_archive.source import (
+    FetchError,
+    LayoutError,
+    NoRecordsError,
+    fetch_board,
+    js_to_json,
+    parse_response,
+    parse_script,
+)
 from ika_archive.store import Archive, date_key, observe, parse_key
 from ika_archive.verify import verify
 
@@ -69,24 +78,32 @@ class Response(io.BytesIO):
     status = 200
 
 
+asked = []  # what the requests to the `site` were for
+
+
 @pytest.fixture
 def site(monkeypatch):
     """Answer requests for the board from a list, and collect the waits between them."""
     answers, waits = [], []
 
-    def urlopen(request, timeout):
+    def open_(request, timeout):
+        asked.append("page" if request.full_url == source.PAGE_URL else "board")
         answer = answers.pop(0)
         if isinstance(answer, Exception):
             raise answer
         return Response(answer.encode())
 
-    monkeypatch.setattr(source.urllib.request, "urlopen", urlopen)
+    asked.clear()
+    monkeypatch.setattr(source, "_open", open_)
     monkeypatch.setattr(source.time, "sleep", waits.append)
     return answers, waits
 
 
 GOOD = json.dumps({"data": "<script>window.flightsJSON = { arrivals: [], departures: [] }</script>"})
 EMPTY = json.dumps({"data": "", "itemsCount": 1})
+# What ikac.ir answers in its bad spells, shortened.
+NO_RECORDS = json.dumps({"data": "<div class='uk-alert'>\r\n <h2>هیچ رکوردی یافت نشد</h2></div>", "itemsCount": 1})
+PAGE = "<html><script>window.flightsJSON = { arrivals: [ { id: '7' }, ], departures: [] }</script></html>"
 
 
 def test_a_response_without_flights_is_asked_for_again(site, capsys):
@@ -113,6 +130,55 @@ def test_network_trouble_is_still_a_fetch_error(site):
     answers += [EMPTY, urllib.error.URLError("down"), urllib.error.URLError("down")]
     with pytest.raises(FetchError, match="down"):
         fetch_board("en")
+
+
+def test_no_records_is_not_a_layout_error():
+    with pytest.raises(NoRecordsError):
+        parse_response(NO_RECORDS)
+
+
+def test_the_page_is_read_after_no_records(site, capsys):
+    answers, _ = site
+    answers += [NO_RECORDS, PAGE]
+    assert fetch_board("en") == {"arrivals": [{"id": "7"}], "departures": []}
+    assert asked == ["board", "page"]
+    assert "read the en board from the page instead" in capsys.readouterr().err
+
+
+def test_an_empty_page_after_no_records_is_not_an_empty_board(site):
+    answers, _ = site
+    answers += [NO_RECORDS, "<script>window.flightsJSON = { arrivals: [], departures: [] }</script>", NO_RECORDS]
+    with pytest.raises(NoRecordsError):
+        fetch_board("en")
+    assert asked == ["board", "page", "board"]
+
+
+def test_the_page_is_not_read_for_the_persian_board(site):
+    answers, _ = site
+    answers += [NO_RECORDS] * 3
+    with pytest.raises(NoRecordsError):
+        fetch_board("fa")
+    assert asked == ["board"] * 3
+
+
+def test_a_redirect_to_another_port_is_refused_and_named():
+    request = source.urllib.request.Request("https://www.ikac.ir/a?b=c")
+    redirect = source._SameSiteRedirects().redirect_request
+    assert redirect(request, None, 302, "Found", {}, "https://www.ikac.ir/b").full_url == "https://www.ikac.ir/b"
+    with pytest.raises(urllib.error.URLError, match=r"302 redirect to https://www\.ikac\.ir:8443/b>"):
+        redirect(request, None, 302, "Found", {}, "https://www.ikac.ir:8443/b?token=secret")
+
+
+@pytest.mark.parametrize("persian", [NoRecordsError(), LayoutError("changed")])
+def test_poll_only_fails_for_the_persian_board_if_its_layout_changed(tmp_path, monkeypatch, persian):
+    def fetch(lang, timeout):
+        if lang == "fa":
+            raise persian
+        return board("en")
+
+    monkeypatch.setattr(source, "fetch_board", fetch)
+    assert main(["--root", str(tmp_path), "poll"]) == (1 if isinstance(persian, LayoutError) else 0)
+    assert Archive(tmp_path).last_reading()["persian"] is False
 
 
 def test_the_logged_response_is_short_and_has_no_addresses(site, capsys):

@@ -338,8 +338,10 @@ uv run pytest
 The board is read from the endpoint the ikac.ir page itself uses
 (`/fa-IR/airport.ikac/5257/16027/Modules/ModuleViewer/Render?lang={en|fa}`). It answers with JSON whose `data` field
 is a `<script>` holding a JavaScript object literal; `ika_archive/source.py` converts it to JSON. If the
-flights are missing from the answer, `poll` logs the start of it and asks again, up to three times in all. If they are
-still missing, or the layout changed, it exits with an error instead of storing bad data.
+flights are missing from the answer, `poll` logs the start of it and asks again, up to three times in all. ikac.ir has
+spells of answering "no records found" while the board is full; the second attempt then reads the English board from the
+HTML of the page itself. If the flights are still missing, or the layout changed, `poll` exits with an error instead of
+storing bad data. A reading without the Persian board keeps the Persian names stored before.
 
 Set `IKA_ARCHIVE_USER_AGENT` to change the User-Agent sent to ikac.ir.
 

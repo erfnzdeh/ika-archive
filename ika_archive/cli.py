@@ -104,7 +104,7 @@ def _poll(archive: Archive, args: argparse.Namespace) -> int:
             print(f"{timestamp(moment)} {summary}", flush=True)
             succeeded += 1
         except BoardError as error:
-            print(f"{timestamp(moment)} reading failed: {error}", file=sys.stderr, flush=True)
+            print(f"::error::{timestamp(moment)} reading failed: {error}", file=sys.stderr, flush=True)
             layout_broken |= isinstance(error, LayoutError)
         if reading + 1 < args.count:
             time.sleep(max(0.0, args.interval - (time.monotonic() - started)))

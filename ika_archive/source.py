@@ -10,8 +10,13 @@ literal (unquoted keys, single-quoted strings, trailing commas) to ``window.flig
 ``itemsCount`` is always 1, whatever the board holds. The endpoint only serves the current day:
 flights leave the board once they are done, and the ``date`` parameter returns empty lists for
 every other day. A board with no flights still has both lists, so a response without them is
-reported as a ``LayoutError``. Either the site changed, or it is in one of its spells of answering
-without the flights, so such a response is logged and asked for again first.
+reported as a ``LayoutError``.
+
+The site has spells of answering "no records found" while the board is full of flights, which is a
+``NoRecordsError``. They often outlast the retries, so the English board is then also looked for in the
+board page, which has the same ``window.flightsJSON`` in its HTML (in English, also on the Persian page).
+The ``date`` parameter is not used for this: it may leave out delayed flights of the day before,
+which would then look as if they had left the board.
 """
 
 from __future__ import annotations
@@ -51,58 +56,97 @@ class LayoutError(BoardError):
     """The response no longer has the layout this module expects."""
 
 
+class NoRecordsError(BoardError):
+    """The site answered "no records found" instead of the flights, which is trouble on its side."""
+
+    def __init__(self) -> None:
+        super().__init__("ikac.ir answered 'no records found' instead of the flights")
+
+
 def fetch_board(lang: str, *, timeout: float = 30.0, retries: int = 3, backoff: float = 5.0) -> Board:
-    """Download and parse the board in one language (``en`` or ``fa``)."""
+    """Download and parse the board in one language (``en`` or ``fa``).
+
+    Every attempt that fails is logged. After a "no records found", the English board is looked for in
+    the page at the next attempt.
+    """
     if lang not in LANGUAGES:
         raise ValueError(f"unknown language {lang!r}")
     query = urllib.parse.urlencode({"lang": lang, "terminal": "", "date": ""})
-    request = urllib.request.Request(
-        f"{BOARD_URL}?{query}",
-        headers={
-            "User-Agent": os.environ.get("IKA_ARCHIVE_USER_AGENT") or DEFAULT_USER_AGENT,
-            "Accept": "application/json",
-            "Referer": PAGE_URL,
-        },
-    )
     error: Exception | None = None
+    from_page = False
     for attempt in range(retries):
         if attempt:
             time.sleep(backoff * 2 ** (attempt - 1))
+        from_page = lang == "en" and not from_page and isinstance(error, NoRecordsError)
+        answer = ""
         try:
-            with urllib.request.urlopen(request, timeout=timeout) as response:
+            with _open(_request(PAGE_URL if from_page else f"{BOARD_URL}?{query}", html=from_page), timeout) as response:
                 body = response.read().decode("utf-8")
-            try:
-                return parse_response(body)
-            except LayoutError as layout_error:
-                error = layout_error
-                print(
-                    f"attempt {attempt + 1} of {retries}, {lang} board: {layout_error}; "
-                    f"HTTP {response.status}, {len(body)} characters: {_excerpt(body)}",
-                    file=sys.stderr,
-                    flush=True,
-                )
-        except urllib.error.HTTPError as http_error:
-            error = http_error
-            # A 4xx other than 429 will not get better by asking again.
-            if 400 <= http_error.code < 500 and http_error.code != 429:
-                break
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as network_error:
-            error = network_error
-    if isinstance(error, LayoutError):
+                answer = f"; HTTP {response.status}, {len(body)} characters: {_excerpt(body)}"
+            board = parse_page(body) if from_page else parse_response(body)
+            if from_page:
+                print(f"read the {lang} board from the page instead", file=sys.stderr, flush=True)
+            return board
+        except (BoardError, urllib.error.URLError, TimeoutError, ConnectionError) as failure:
+            error = failure
+        place = "page" if from_page else "board"
+        print(
+            f"attempt {attempt + 1} of {retries}, {lang} {place}: {_without_addresses(str(error))}{answer}",
+            file=sys.stderr,
+            flush=True,
+        )
+        # A 4xx other than 429 will not get better by asking again.
+        if isinstance(error, urllib.error.HTTPError) and 400 <= error.code < 500 and error.code != 429:
+            break
+    if isinstance(error, BoardError):
         raise error
-    raise FetchError(f"could not fetch the {lang} board: {error}")
+    raise FetchError(f"could not fetch the {lang} board: {_without_addresses(str(error))}")
+
+
+def _request(url: str, *, html: bool) -> urllib.request.Request:
+    return urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": os.environ.get("IKA_ARCHIVE_USER_AGENT") or DEFAULT_USER_AGENT,
+            "Accept": "text/html" if html else "application/json",
+            "Referer": PAGE_URL,
+        },
+    )
+
+
+class _SameSiteRedirects(urllib.request.HTTPRedirectHandler):
+    """Refuses redirects to another host or port, and says where they lead.
+
+    The proxy only opens tunnels to www.ikac.ir on the usual port, so following one fails with an
+    error about the proxy that hides what the site did.
+    """
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # type: ignore[no-untyped-def]
+        old, new = urllib.parse.urlsplit(req.full_url), urllib.parse.urlsplit(newurl)
+        if (old.scheme, old.netloc) != (new.scheme, new.netloc):
+            raise urllib.error.URLError(f"HTTP {code} redirect to {new.scheme}://{new.netloc}{new.path}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def _open(request: urllib.request.Request, timeout: float):  # type: ignore[no-untyped-def]
+    return urllib.request.build_opener(_SameSiteRedirects).open(request, timeout=timeout)
 
 
 _IP_ADDRESS = re.compile(r"\b\d{1,3}(?:\.\d{1,3}){3}\b|(?<![\w:])(?:[0-9a-f]{0,4}:){3,7}[0-9a-f]{0,4}(?![\w:])", re.I)
 
 
-def _excerpt(body: str, limit: int = 500) -> str:
-    """The start of a response on one line, for the log.
+def _without_addresses(text: str) -> str:
+    """A text on one line without IP addresses, for the log.
 
     The logs of the workflows are public and an error page may name the address that asked, which is
-    the proxy's, so IP addresses are left out.
+    the proxy's.
     """
-    return ascii(_IP_ADDRESS.sub("[IP]", " ".join(body.split()))[:limit])
+    return _IP_ADDRESS.sub("[IP]", " ".join(text.split()))
+
+
+def _excerpt(body: str, limit: int = 500) -> str:
+    """The start of a response, for the log."""
+    return ascii(_without_addresses(body)[:limit])
 
 
 def parse_response(body: str) -> Board:
@@ -117,13 +161,28 @@ def parse_response(body: str) -> Board:
     return parse_script(script)
 
 
+def parse_page(html: str) -> Board:
+    """Parse the board in the HTML of the board page, which is only read after a "no records found".
+
+    Empty lists are then taken for the same trouble: stored as a reading, they would make every
+    flight look gone.
+    """
+    board = parse_script(html)
+    if not any(board.values()):
+        raise NoRecordsError
+    return board
+
+
 _ASSIGNMENT = re.compile(r"flightsJSON\s*=\s*")
+_NO_RECORDS = "رکوردی یافت نشد"
 
 
 def parse_script(script: str) -> Board:
     """Parse the ``<script>`` that assigns ``window.flightsJSON``."""
     match = _ASSIGNMENT.search(script)
     if not match:
+        if _NO_RECORDS in script:
+            raise NoRecordsError
         raise LayoutError("the response has no flightsJSON")
     try:
         value = json.loads(js_to_json(_object_literal(script, match.end())))
