@@ -2929,15 +2929,12 @@
       },
       "scheduled": "2026-12-14T09:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-14T10:20:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -3027,6 +3024,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T10:21:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-14T10:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -3748,7 +3771,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "11",
+      "gate": "26",
       "check_in_text": "41-43",
       "chute_text": "20",
       "check_in_start": "2026-12-14T13:05:00",
@@ -3757,7 +3780,17 @@
       "first_seen": "2026-12-13T18:10:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T10:21:02+03:30",
+          "changes": {
+            "gate": [
+              "11",
+              "26"
+            ]
+          }
+        }
+      ]
     },
     "29241": {
       "flight_number": "SHR5291",
