@@ -1229,8 +1229,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-13T18:50:55+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-14T14:50:56+03:30",
+      "gone_at": "2026-12-14T15:01:01+03:30",
       "history": [
         {
           "at": "2026-12-14T13:11:02+03:30",
@@ -1394,10 +1394,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -1458,6 +1455,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T15:01:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1541,8 +1550,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-13T18:50:55+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-14T14:50:56+03:30",
+      "gone_at": "2026-12-14T15:01:01+03:30",
       "history": [
         {
           "at": "2026-12-14T13:20:58+03:30",
@@ -5055,11 +5064,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "7",
-      "check_in_text": "113-115",
+      "check_in_text": "111-115",
       "chute_text": "01",
       "check_in_start": "2026-12-14T15:00:00",
       "check_in_end": "2026-12-14T17:00:00",
@@ -5067,7 +5079,24 @@
       "first_seen": "2026-12-13T18:10:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T15:01:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "113-115",
+              "111-115"
+            ]
+          }
+        }
+      ]
     },
     "29242": {
       "flight_number": "IRA769",
