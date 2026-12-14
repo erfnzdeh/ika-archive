@@ -2124,8 +2124,8 @@
       "check_in_end": "2026-12-14T06:25:00",
       "gate_end": null,
       "first_seen": "2026-12-13T18:10:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-14T08:00:58+03:30",
+      "gone_at": "2026-12-14T08:30:56+03:30",
       "history": [
         {
           "at": "2026-12-14T04:00:57+03:30",
@@ -2238,8 +2238,8 @@
       "check_in_end": "2026-12-14T06:35:00",
       "gate_end": null,
       "first_seen": "2026-12-13T18:10:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-14T08:00:58+03:30",
+      "gone_at": "2026-12-14T08:30:56+03:30",
       "history": [
         {
           "at": "2026-12-14T04:21:05+03:30",
@@ -2314,15 +2314,12 @@
       },
       "scheduled": "2026-12-14T07:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-14T08:05:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
@@ -2391,6 +2388,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-14T08:30:56+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-14T08:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -2412,15 +2435,12 @@
       },
       "scheduled": "2026-12-14T08:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-14T08:13:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -2466,6 +2486,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T08:30:56+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-14T08:13:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -2664,8 +2710,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2696,6 +2742,21 @@
             "chute_text": [
               "25",
               "24-25"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T08:30:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
