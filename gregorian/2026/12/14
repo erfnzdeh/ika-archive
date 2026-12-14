@@ -6703,8 +6703,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6782,6 +6782,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T20:20:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
