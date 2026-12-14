@@ -3207,11 +3207,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-14T22:30:00",
-      "estimated": null,
+      "estimated": "2026-12-14T23:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3220,7 +3220,27 @@
       "first_seen": "2026-12-13T18:50:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T22:40:57+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-14T23:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27748": {
       "flight_number": "TBN7274",
