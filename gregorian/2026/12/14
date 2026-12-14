@@ -617,10 +617,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -702,6 +699,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-14T12:11:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -727,10 +736,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -808,6 +814,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-14T12:11:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -828,14 +846,14 @@
       },
       "scheduled": "2026-12-14T11:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-14T12:01:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -861,6 +879,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T12:11:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-14T12:01:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -3959,7 +4006,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "1",
+      "gate": "7",
       "check_in_text": "127-129",
       "chute_text": "14",
       "check_in_start": "2026-12-14T12:15:00",
@@ -3968,7 +4015,17 @@
       "first_seen": "2026-12-13T18:10:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T12:11:01+03:30",
+          "changes": {
+            "gate": [
+              "1",
+              "7"
+            ]
+          }
+        }
+      ]
     },
     "29238": {
       "flight_number": "QSM2251",
