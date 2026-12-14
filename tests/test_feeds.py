@@ -202,7 +202,9 @@ def test_files(archive, tmp_path):
     written = write_feeds(archive, out, now)
     index = json.loads((out / "feeds" / "index.json").read_text(encoding="utf-8"))
     listed = [entry["path"] for entries in index.values() for entry in entries]
-    assert {path.relative_to(out).as_posix() for path in written} == {"feed.xml", "feeds/index.json", *listed}
+    assert {path.relative_to(out).as_posix() for path in written} == {
+        "feed.xml", "feeds/listed.xml", "feeds/index.json", *listed,
+    }  # fmt: skip
     assert (out / "feeds/airports/mazar-i-sharif.xml").is_file()
 
     assert {"key": "IRB9700", "code": "B99700", "path": "feeds/flights/IRB9700.xml"} in index["flights"]
@@ -216,6 +218,28 @@ def test_files(archive, tmp_path):
         assert item.findtext("link") == "https://airpor.ir/?item=departures-1-20261209T090000#flights?fn=IRB9700"
         assert [node.text for node in item.findall("category")] == ["delayed", "departures", "Iran Airtour", "Najaf"]
         assert "Now expected 18:00, 2h late" in item.findtext("description")
+
+
+def test_listed_feed_has_the_first_reading_of_every_flight(archive, tmp_path):
+    late = {"estimated": "2026-12-10T18:00:00", "dispatch_status": status("Delayed")}
+    archive.write_day(
+        date(2026, 12, 10),
+        {
+            "arrivals": {},
+            "departures": {
+                "3": flight(("09:00", {"gate": "5"}), scheduled="2026-12-10T16:00:00", **late),
+                "4": flight(scheduled="2026-12-10T17:00:00", dispatch_status=status("Cancelled")),
+            },
+        },
+    )
+    write_feeds(archive, tmp_path / "_site", datetime(2026, 12, 9, 15, 0))
+    found = {item.findtext("guid"): item.findtext("title") for item in items(tmp_path / "_site/feeds/listed.xml")}
+    assert found == {
+        "arrivals/2/2026-12-09T08:00:00": "QSM1 & <2> (IRB9700) from Mazar-i-Sharif scheduled for 23:00",
+        "departures/1/2026-12-09T08:00:00": "IRB9700 (B99700) to Najaf scheduled for 16:00",
+        "departures/3/2026-12-09T08:00:00": "IRB9700 to Najaf delayed 2h, now Thu 10 Dec 18:00",
+        "departures/4/2026-12-09T08:00:00": "IRB9700 to Najaf cancelled, was due Thu 10 Dec 17:00",
+    }
 
 
 def test_old_items_go_but_the_feed_stays(archive, tmp_path):

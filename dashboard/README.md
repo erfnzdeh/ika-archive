@@ -22,7 +22,7 @@ of the airport's flight board. It is published on GitHub Pages at
   ends up from the first one shown, and how accurate the last estimate is.
 - **Live Board**: the board at the last reading, with every change the archive saw for each flight.
 - **Day View**: a timeline of every flight on one day.
-- **RSS Feeds**: the feed of all disruptions, and the feeds of each flight number, airline and airport.
+- **RSS Feeds**: the feed of all disruptions, the feed of newly listed flights, and the feeds of each flight number, airline and airport.
 - **Data Quality**: readings per day, gaps, how each delay was measured, and the status values the board uses.
 - **Methodology**: definitions, statistical methods and caveats.
 
@@ -37,6 +37,7 @@ can be linked to.
 | Feed | Items |
 |---|---|
 | `feed.xml` | disruptions at the airport: delays, earlier times, reschedulings, cancellations, diversions |
+| `feeds/listed.xml` | every flight once, when it first appears on the board (about 65 a day, mostly in the evening) |
 | `feeds/airlines/{code}.xml` | the disruptions of one airline, by ICAO code (`IRB`) |
 | `feeds/airports/{name}.xml` | the disruptions of flights to and from one airport (`istanbul`, `mazar-i-sharif`) |
 | `feeds/flights/{flight number}.xml` | one flight number (`IRB9700`): its disruptions, plus listed, check-in open, boarding, gate changes, departed or landed |
@@ -58,8 +59,8 @@ can be linked to.
 - **Short stages are left out.** "Ready to Land", "Passport Inspection" and the like last 10 to 30 minutes. The board is
   read every 10 minutes, GitHub Pages caches files for another 10, and readers poll on their own schedule.
 - **Leaving the board is not an item**, since a gap between readings looks the same.
-- Feeds go back 14 days, up to 200 items. A flight number, airline or airport with nothing recent keeps an empty feed, so
-  its address keeps working.
+- Feeds go back 14 days, up to 200 items, which is about three days of `feeds/listed.xml`. A flight number, airline or
+  airport with nothing recent keeps an empty feed, so its address keeps working.
 
 ## How it is built
 

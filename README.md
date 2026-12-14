@@ -12,7 +12,8 @@ has left or its passengers are out, and there is no way to ask for an earlier da
 [airpor.ir](https://airpor.ir/) and updated after every reading. See
 [`dashboard/`](dashboard).
 
-**RSS:** [airpor.ir/feed.xml](https://airpor.ir/feed.xml) has every delay, cancellation and time change. There is also a
+**RSS:** [airpor.ir/feed.xml](https://airpor.ir/feed.xml) has every delay, cancellation and time change, and
+[airpor.ir/feeds/listed.xml](https://airpor.ir/feeds/listed.xml) has every newly listed flight. There is also a
 feed for each flight number (`https://airpor.ir/feeds/flights/IRB9700.xml`), airline and airport; find them on the
 [RSS Feeds page](https://airpor.ir/#feeds).
 
