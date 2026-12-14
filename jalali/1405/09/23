@@ -307,7 +307,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-14T03:40:00",
-      "estimated": "2026-12-14T05:00:00",
+      "estimated": "2026-12-14T05:35:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -337,6 +337,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T04:21:05+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-14T05:00:00",
+              "2026-12-14T05:35:00"
             ]
           }
         }
@@ -1199,15 +1208,12 @@
       },
       "scheduled": "2026-12-14T04:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-14T04:19:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
@@ -1259,6 +1265,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T04:21:05+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-14T04:19:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -1706,7 +1738,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
@@ -1718,7 +1753,20 @@
       "first_seen": "2026-12-13T18:10:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T04:21:05+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29245": {
       "flight_number": "CPN7918",
