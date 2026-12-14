@@ -1090,10 +1090,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -1188,6 +1185,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T14:50:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1328,11 +1337,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-14T13:45:00",
-      "estimated": null,
+      "estimated": "2026-12-14T15:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1341,7 +1350,27 @@
       "first_seen": "2026-12-14T13:20:58+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T14:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-14T15:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27752": {
       "flight_number": "SHI7387",
@@ -1747,11 +1776,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "1",
+      "belt": "6",
       "first_seen": "2026-12-13T18:50:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T14:50:56+03:30",
+          "changes": {
+            "belt": [
+              "1",
+              "6"
+            ]
+          }
+        }
+      ]
     },
     "27741": {
       "flight_number": "QSM2212",
@@ -4384,8 +4423,8 @@
       "check_in_end": "2026-12-14T12:45:00",
       "gate_end": null,
       "first_seen": "2026-12-13T18:10:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-14T14:40:58+03:30",
+      "gone_at": "2026-12-14T14:50:56+03:30",
       "history": [
         {
           "at": "2026-12-13T22:50:55+03:30",
@@ -4494,8 +4533,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4532,6 +4571,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T14:50:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -4725,8 +4779,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4763,6 +4817,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T14:50:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
