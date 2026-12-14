@@ -4786,8 +4786,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4860,6 +4860,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-14T16:20:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4896,8 +4911,8 @@
       "check_in_end": "2026-12-14T14:30:00",
       "gate_end": null,
       "first_seen": "2026-12-13T18:10:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-14T16:10:56+03:30",
+      "gone_at": "2026-12-14T16:20:56+03:30",
       "history": [
         {
           "at": "2026-12-14T12:11:01+03:30",
@@ -5117,15 +5132,12 @@
       },
       "scheduled": "2026-12-14T16:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-14T16:20:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
@@ -5190,6 +5202,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T16:20:56+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-14T16:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -5433,7 +5471,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
@@ -5445,7 +5486,20 @@
       "first_seen": "2026-12-13T18:10:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T16:20:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29243": {
       "flight_number": "IRM091",
