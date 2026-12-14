@@ -702,11 +702,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "4",
       "first_seen": "2026-12-13T18:50:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T10:30:58+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              "4"
+            ]
+          }
+        }
+      ]
     },
     "27751": {
       "flight_number": "IRA5328",
@@ -3532,7 +3542,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -3555,6 +3568,18 @@
             "check_in_end": [
               "2026-12-13T16:15:00",
               "2026-12-14T12:45:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-14T10:30:58+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
