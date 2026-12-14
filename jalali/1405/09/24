@@ -1720,7 +1720,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "3",
+      "gate": "2",
       "check_in_text": "118-120",
       "chute_text": "03",
       "check_in_start": "2026-12-15T04:00:00",
@@ -1729,7 +1729,17 @@
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T23:10:57+03:30",
+          "changes": {
+            "gate": [
+              "3",
+              "2"
+            ]
+          }
+        }
+      ]
     },
     "29278": {
       "flight_number": "IRA5329",
