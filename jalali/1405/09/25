@@ -1509,7 +1509,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "23",
+      "gate": "12",
       "check_in_text": "71-74",
       "chute_text": "03",
       "check_in_start": "2026-12-16T04:00:00",
@@ -1518,7 +1518,17 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T22:40:56+03:30",
+          "changes": {
+            "gate": [
+              "23",
+              "12"
+            ]
+          }
+        }
+      ]
     },
     "29313": {
       "flight_number": "QSM2237",
