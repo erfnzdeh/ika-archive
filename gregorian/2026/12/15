@@ -1575,11 +1575,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-15T11:50:00",
-      "estimated": null,
+      "estimated": "2026-12-15T14:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1588,7 +1588,27 @@
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T11:40:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-15T14:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27784": {
       "flight_number": "AXV9217",
@@ -4884,8 +4904,8 @@
       "check_in_end": "2026-12-15T09:30:00",
       "gate_end": null,
       "first_seen": "2026-12-14T20:10:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-15T11:30:57+03:30",
+      "gone_at": "2026-12-15T11:40:55+03:30",
       "history": [
         {
           "at": "2026-12-15T07:31:07+03:30",
