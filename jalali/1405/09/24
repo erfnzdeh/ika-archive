@@ -2717,8 +2717,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2801,6 +2801,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-15T18:40:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2831,8 +2846,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-14T20:10:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-15T18:30:57+03:30",
+      "gone_at": "2026-12-15T18:40:56+03:30",
       "history": [
         {
           "at": "2026-12-15T17:10:56+03:30",
@@ -3193,14 +3208,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Wait for Announce",
+        "fa": "در انتظار اعلام"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T18:40:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Wait for Announce",
+                "fa": "در انتظار اعلام"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27787": {
       "flight_number": "SHI7303",
@@ -6766,15 +6797,12 @@
       },
       "scheduled": "2026-12-15T16:00:00",
       "estimated": "2026-12-15T17:45:00",
-      "actual": null,
+      "actual": "2026-12-15T18:33:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -6891,6 +6919,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-15T18:40:56+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-15T18:33:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -6927,8 +6981,8 @@
       "check_in_end": "2026-12-15T16:30:00",
       "gate_end": null,
       "first_seen": "2026-12-14T20:10:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-15T18:30:57+03:30",
+      "gone_at": "2026-12-15T18:40:56+03:30",
       "history": [
         {
           "at": "2026-12-15T14:30:57+03:30",
@@ -7039,8 +7093,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7077,6 +7131,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T18:40:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
