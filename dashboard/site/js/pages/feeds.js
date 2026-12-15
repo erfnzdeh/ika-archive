@@ -23,6 +23,13 @@ export default function feeds(main, ctx) {
         html: `<p><a href="feeds/listed.xml"><b>feeds/listed.xml</b></a>: every flight once, when it first appears on the board. The airport usually lists the next day's flights in the evening, so about 65 items a day arrive close together.</p>`,
       }),
     ),
+    panel(
+      "Live flight cards",
+      el("div", {
+        class: "prose",
+        html: `<p><a href="feeds/live.xml"><b>feeds/live.xml</b></a>: one item for each disrupted flight, which changes with the flight until it departs or lands: its status, its times and a short history. It is made for bots that edit their posts, such as the Telegram channel <a href="https://t.me/IKA_Board">@IKA_Board</a>. A feed reader shows each item only once, so use feed.xml there.</p>`,
+      }),
+    ),
   );
   const rest = el("div", {}, el("p", { class: "loading" }, "Loading the list of feeds&hellip;"));
   main.append(rest);
