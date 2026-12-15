@@ -1767,8 +1767,8 @@
       "gate": "25",
       "check_in_text": "31-34",
       "chute_text": "23",
-      "check_in_start": "2026-12-16T05:00:00",
-      "check_in_end": "2026-12-16T07:10:00",
+      "check_in_start": "2026-12-16T05:40:00",
+      "check_in_end": "2026-12-16T07:50:00",
       "gate_end": null,
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
@@ -1780,6 +1780,19 @@
             "estimated": [
               "2026-12-16T10:00:00",
               "2026-12-16T08:40:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T00:41:01+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-16T05:00:00",
+              "2026-12-16T05:40:00"
+            ],
+            "check_in_end": [
+              "2026-12-16T07:10:00",
+              "2026-12-16T07:50:00"
             ]
           }
         }
@@ -2071,15 +2084,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
-      "check_in_text": "31-34",
-      "chute_text": "23",
+      "check_in_text": "41-44",
+      "chute_text": "20",
       "check_in_start": "2026-12-16T07:30:00",
       "check_in_end": "2026-12-16T09:30:00",
       "gate_end": null,
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T00:41:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "31-34",
+              "41-44"
+            ],
+            "chute_text": [
+              "23",
+              "20"
+            ]
+          }
+        }
+      ]
     },
     "29300": {
       "flight_number": "VRH6817",
