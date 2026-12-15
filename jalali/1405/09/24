@@ -1047,22 +1047,22 @@
       "iata_code": "HH7212",
       "airline": {
         "en": "TABAN AIRLINES",
-        "fa": "تابان"
+        "fa": null
       },
       "airport": {
         "en": "Karachi",
-        "fa": "کراچي"
+        "fa": null
       },
       "terminal": {
         "en": "One",
-        "fa": "یک"
+        "fa": null
       },
       "scheduled": "2026-12-15T06:30:00",
       "estimated": "2026-12-15T08:30:00",
       "actual": "2026-12-15T09:01:00",
       "dispatch_status": {
         "en": "Arrived",
-        "fa": "وارد شد"
+        "fa": null
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1171,6 +1171,51 @@
                 "fa": "بازرسی گمرک"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T10:30:59+03:30",
+          "changes": {
+            "airline": [
+              {
+                "en": "TABAN AIRLINES",
+                "fa": "تابان"
+              },
+              {
+                "en": "TABAN AIRLINES",
+                "fa": null
+              }
+            ],
+            "airport": [
+              {
+                "en": "Karachi",
+                "fa": "کراچي"
+              },
+              {
+                "en": "Karachi",
+                "fa": null
+              }
+            ],
+            "terminal": [
+              {
+                "en": "One",
+                "fa": "یک"
+              },
+              {
+                "en": "One",
+                "fa": null
+              }
+            ],
+            "dispatch_status": [
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              },
+              {
+                "en": "Arrived",
+                "fa": null
+              }
             ]
           }
         }
@@ -4656,15 +4701,12 @@
       },
       "scheduled": "2026-12-15T10:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-15T10:28:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -4731,6 +4773,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T10:30:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-15T10:28:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
