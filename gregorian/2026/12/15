@@ -455,7 +455,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-15T01:30:00",
-      "estimated": "2026-12-15T04:35:00",
+      "estimated": "2026-12-15T05:05:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -494,6 +494,15 @@
             "belt": [
               "2",
               "3"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T04:30:59+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-15T04:35:00",
+              "2026-12-15T05:05:00"
             ]
           }
         }
@@ -1564,6 +1573,37 @@
         }
       ]
     },
+    "27792": {
+      "flight_number": "IZG3021",
+      "iata_code": "ZV3021",
+      "airline": {
+        "en": "ZAGROS AIRLINES",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-15T23:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-15T04:30:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "27781": {
       "flight_number": "IRB9701",
       "iata_code": "B99701",
@@ -2130,12 +2170,15 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "21-24",
-      "chute_text": "26",
+      "check_in_text": "21-25",
+      "chute_text": "26-27",
       "check_in_start": "2026-12-15T04:30:00",
       "check_in_end": "2026-12-15T07:15:00",
       "gate_end": null,
@@ -2172,6 +2215,26 @@
             "check_in_end": [
               "2026-12-15T05:45:00",
               "2026-12-15T07:15:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T04:30:59+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "21-24",
+              "21-25"
+            ],
+            "chute_text": [
+              "26",
+              "26-27"
             ]
           }
         }
