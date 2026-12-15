@@ -1,13 +1,17 @@
 """RSS feeds of what happened to flights, computed from the history in the day files.
 
 A flight changes about six times on the board, and most of those changes are routine, so a feed of
-everything would be a few hundred items a day that nobody reads. There are three kinds of feed:
+everything would be a few hundred items a day that nobody reads. There are four kinds of feed:
 
 ``feed.xml``, ``feeds/airlines/{code}.xml``, ``feeds/airports/{slug}.xml``
     Disruptions only: delays, earlier times, reschedulings, cancellations and diversions.
 ``feeds/listed.xml``
     Every flight once, when it first appears on the board. The airport lists a day's flights in the
     evening before, so this feed gets about 65 items a day, most of them within an hour or two.
+``feeds/live.xml``
+    One item for each disrupted flight, which changes with the flight until it departs or lands: its
+    status, its times and a short history. It is made for bots that edit a post when its item
+    changes, such as a Telegram channel's, and breaks the rule below on purpose.
 ``feeds/flights/{flight number}.xml``
     One flight number, for somebody who is on it or meeting it: the disruptions plus its milestones
     (listed on the board, check-in open, boarding, departed or landed) and gate changes.
@@ -25,6 +29,7 @@ departed or landed, and a gap between readings looks the same.
 
 from __future__ import annotations
 
+import html
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -322,6 +327,154 @@ def description(item: Item) -> str:
     return ". ".join(parts) + "."
 
 
+# --- live cards ----------------------------------------------------------------------------------
+
+# The colour of a flight's condition, and the sign of a flight that is over.
+STATUS_SIGNS = {
+    "delayed": "🟠", "early": "🔵", "rescheduled": "🟡", "on-time": "🟢",
+    "cancelled": "🔴", "diverted": "🟣", "departed": "🛫", "landed": "🛬",
+}  # fmt: skip
+
+
+@dataclass(frozen=True)
+class Card:
+    """A disrupted flight: every event it had so far, as one item that changes with the flight."""
+
+    direction: str
+    flight_id: str
+    events: tuple[Event, ...]
+
+    @property
+    def item(self) -> Item:
+        """The latest event, which has the flight as the board shows it now."""
+        return Item(self.events[-1], self.direction, self.flight_id)
+
+    @property
+    def condition(self) -> str:
+        """``delayed``, ``early``, ``rescheduled``, ``on-time``, ``cancelled``, ``diverted``,
+        ``departed`` or ``landed``."""
+        last = self.events[-1]
+        if last.kind in ("departed", "landed"):
+            return last.kind
+        stopped = [event.kind for event in self.events if event.kind in ("cancelled", "diverted", "reinstated")]
+        if stopped and stopped[-1] != "reinstated":
+            return stopped[-1]
+        if last.expected is None:
+            return "delayed"
+        late = minutes_between(last.scheduled, last.expected)
+        if late >= NOTABLE_MINUTES:
+            return "delayed"
+        if late <= -NOTABLE_MINUTES:
+            return "early"
+        if last.scheduled != self.events[0].scheduled:
+            return "rescheduled"
+        return "on-time"
+
+
+def _short(moment: datetime, reference: datetime) -> str:
+    """``06:13``, or ``Mon 06:13`` when that is not the day of ``reference``. A card shows its date once."""
+    return f"{moment:%H:%M}" if moment.date() == reference.date() else f"{moment:%a %H:%M}"
+
+
+def _late_words(event: Event) -> str:
+    """``1h 10m late``, ``20m early`` or ``on time``."""
+    late = minutes_between(event.scheduled, event.expected) if event.expected else 0
+    if abs(late) < NOTABLE_MINUTES:
+        return "on time"
+    return f"{_length(late)} {'late' if late > 0 else 'early'}"
+
+
+def card_title(card: Card) -> str:
+    """``🟠 W5092 Guangzhou → IKA · delayed 1h 10m``"""
+    item, last, condition = card.item, card.events[-1], card.condition
+    route = f"{item.airport} → IKA" if card.direction == "arrivals" else f"IKA → {item.airport}"
+    if condition in ("departed", "landed"):
+        words = condition
+        if last.expected:
+            words += f" {_short(last.expected, last.scheduled)}, {_late_words(last)}"
+    elif condition == "delayed":
+        late = minutes_between(last.scheduled, last.expected) if last.expected else None
+        words = f"delayed {_length(late)}" if late is not None else "delayed, no new time yet"
+    elif condition == "early":
+        words = f"{_length(minutes_between(last.scheduled, last.expected))} earlier"
+    elif condition == "rescheduled":
+        words = f"rescheduled to {_short(last.expected or last.scheduled, card.events[0].scheduled)}"
+    elif condition == "on-time":
+        words = "back on schedule"
+    else:
+        words = condition
+    if condition not in ("departed", "landed", "cancelled", "diverted"):
+        reached = [event.kind for event in card.events] + [event.milestone for event in card.events]
+        if "boarding" in reached:
+            words += ", boarding"
+        elif "check-in" in reached:
+            words += ", check-in open"
+    return f"{STATUS_SIGNS[condition]} {item.ticket_code} {route} · {words}"
+
+
+def _step(event: Event) -> str:
+    """One line of a card's history, as HTML."""
+    moment = _short(event.expected, event.scheduled) if event.expected else None
+    kind = event.kind
+    if kind == "listed":
+        text = f"Listed for {event.scheduled:%H:%M}"
+    elif kind == "delayed":
+        text = f"{STATUS_SIGNS['delayed']} " + (f"Delayed to {moment}" if moment else "Delayed, no new time")
+    elif kind == "early":
+        text = f"{STATUS_SIGNS['early']} Moved earlier to {moment}"
+    elif kind == "back-on-time":
+        text = f"{STATUS_SIGNS['on-time']} Back on schedule, {moment}"
+    elif kind == "rescheduled":
+        text = f"{STATUS_SIGNS['rescheduled']} Rescheduled to {moment}"
+    elif kind in ("cancelled", "diverted"):
+        text = f"{STATUS_SIGNS[kind]} {kind.capitalize()}"
+    elif kind == "reinstated":
+        text = f"{STATUS_SIGNS['on-time']} No longer cancelled" + (f", {moment}" if moment else "")
+    elif kind == "gate":
+        text = f"Gate {event.state['gate']}" + (f", was {event.previous_gate}" if event.previous_gate else "")
+    elif kind == "check-in":
+        text = "Check-in open"
+    elif kind == "boarding":
+        text = "Boarding"
+    elif kind in ("departed", "landed"):
+        text = f"{STATUS_SIGNS[kind]} {kind.capitalize()}" + (f" {moment}, {_late_words(event)}" if moment else "")
+    else:
+        text = kind
+    if event.milestone:
+        text += f", {MILESTONE_TEXT[event.milestone].lower()}"
+    return f"<code>{_short(event.at, event.scheduled)}</code> {html.escape(text)}"
+
+
+def card_description(card: Card) -> str:
+    """The flight's times, airline, terminal and gate, then its history, as HTML."""
+    item, first, last = card.item, card.events[0], card.events[-1]
+    condition = card.condition
+    was = f"{first.scheduled:%H:%M}"
+    if condition in ("cancelled", "diverted"):
+        times = f"<s>{was}</s> {condition}"
+    elif last.expected is None:
+        times = f"<s>{was}</s> → no new time yet"
+    else:
+        now = _short(last.expected, first.scheduled)
+        times = f"<b>{now}</b>" if now == was else f"<s>{was}</s> → <b>{now}</b>"
+        if condition in ("departed", "landed"):
+            times += f" {condition}"
+    way = "Arrival" if card.direction == "arrivals" else "Departure"
+    terminal = (last.state.get("terminal") or {}).get("en")
+    gate = last.state.get("gate")
+    about = [item.airline_name] + ([f"Terminal {terminal}"] if terminal else []) + ([f"Gate {gate}"] if gate else [])
+    steps = "<br>".join(_step(event) for event in card.events)
+    return (
+        f"<p>{way} {_day(first.scheduled)} · {times}<br>{html.escape(' · '.join(about))}</p>"
+        f"<blockquote>{steps}</blockquote>"
+    )
+
+
+def card_link(card: Card, site: str) -> str:
+    unique = f"{card.direction}-{card.flight_id}"
+    return f"{site}/?item={quote(unique)}#flights?fn={quote(slug(card.item.flight_number).upper())}"
+
+
 # --- the files -----------------------------------------------------------------------------------
 
 
@@ -349,7 +502,42 @@ def _rss_date(moment: datetime) -> str:
     return format_datetime(moment.replace(tzinfo=TEHRAN))
 
 
-def render(name: str, about: str, path: str, link: str, items: Iterable[Item], now: datetime, site: str) -> str:
+@dataclass(frozen=True)
+class Entry:
+    """One ``<item>`` of a feed."""
+
+    title: str
+    link: str
+    description: str
+    categories: tuple[str, ...]
+    at: datetime
+    guid: str
+
+
+def item_entry(item: Item, site: str) -> Entry:
+    return Entry(
+        title=title(item),
+        link=item_link(item, site),
+        description=description(item),
+        categories=(item.event.kind, item.direction, item.airline_name, item.airport),
+        at=item.event.at,
+        guid=f"{item.direction}/{item.flight_id}/{item.event.at.isoformat()}",
+    )
+
+
+def card_entry(card: Card, site: str) -> Entry:
+    item = card.item
+    return Entry(
+        title=card_title(card),
+        link=card_link(card, site),
+        description=card_description(card),
+        categories=(card.condition, card.direction, item.airline_name, item.airport),
+        at=item.event.at,
+        guid=f"{card.direction}/{card.flight_id}",
+    )
+
+
+def render(name: str, about: str, path: str, link: str, entries: Iterable[Entry], now: datetime, site: str) -> str:
     """An RSS 2.0 document with the newest items first."""
     rss = ET.Element("rss", {"version": "2.0"})
     channel = ET.SubElement(rss, "channel")
@@ -366,17 +554,17 @@ def render(name: str, about: str, path: str, link: str, items: Iterable[Item], n
     ET.SubElement(
         channel, f"{{{ATOM}}}link", {"href": f"{site}/{path}", "rel": "self", "type": "application/rss+xml"}
     )  # fmt: skip
-    recent = [item for item in items if item.event.at >= now - MAX_AGE]
-    recent.sort(key=lambda item: (item.event.at, item.direction, item.flight_id), reverse=True)
-    for item in recent[:MAX_ITEMS]:
+    recent = [entry for entry in entries if entry.at >= now - MAX_AGE]
+    recent.sort(key=lambda entry: (entry.at, entry.guid), reverse=True)
+    for entry in recent[:MAX_ITEMS]:
         node = ET.SubElement(channel, "item")
-        add(node, "title", title(item))
-        add(node, "link", item_link(item, site))
-        add(node, "description", description(item))
-        for category in (item.event.kind, item.direction, item.airline_name, item.airport):
+        add(node, "title", entry.title)
+        add(node, "link", entry.link)
+        add(node, "description", entry.description)
+        for category in entry.categories:
             add(node, "category", category)
-        add(node, "pubDate", _rss_date(item.event.at))
-        add(node, "guid", f"{item.direction}/{item.flight_id}/{item.event.at.isoformat()}", isPermaLink="false")
+        add(node, "pubDate", _rss_date(entry.at))
+        add(node, "guid", entry.guid, isPermaLink="false")
     ET.indent(rss)
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="unicode") + "\n"
 
@@ -393,13 +581,17 @@ def write_feeds(archive: Archive, out: Path, now: datetime | None = None, site: 
 
     disruptions: list[Item] = []
     listed: list[Item] = []
+    cards: list[Card] = []
     flights: dict[str, list[Item]] = defaultdict(list)
     airlines: dict[str, list[Item]] = defaultdict(list)
     airports: dict[str, list[Item]] = defaultdict(list)
     airport_names: dict[str, Counter[str]] = defaultdict(Counter)
     ticket_codes: dict[str, str] = {}
     for fact in facts:
-        for number, event in enumerate(flight_events(fact.direction, fact.record)):
+        events = flight_events(fact.direction, fact.record)
+        if events and flight_key(events[-1].state) and any(event.kind in DISRUPTIONS for event in events):
+            cards.append(Card(fact.direction, fact.flight_id, tuple(events)))
+        for number, event in enumerate(events):
             item = Item(event, fact.direction, fact.flight_id)
             if not item.flight_number:
                 continue
@@ -420,10 +612,11 @@ def write_feeds(archive: Archive, out: Path, now: datetime | None = None, site: 
     written: list[Path] = []
     index: dict[str, list[dict[str, str]]] = {"flights": [], "airlines": [], "airports": []}
 
-    def write(path: str, name: str, about: str, link: str, items: list[Item]) -> None:
+    def write(path: str, name: str, about: str, link: str, items: list[Item] | list[Card]) -> None:
         target = out / path
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(render(name, about, path, link, items, now, site), encoding="utf-8", newline="\n")
+        entries = [card_entry(i, site) if isinstance(i, Card) else item_entry(i, site) for i in items]
+        target.write_text(render(name, about, path, link, entries, now, site), encoding="utf-8", newline="\n")
         written.append(target)
 
     what = "Delays, cancellations and time changes"
@@ -441,6 +634,15 @@ def write_feeds(archive: Archive, out: Path, now: datetime | None = None, site: 
         f"Every flight when it first appears on the board of Imam Khomeini International Airport (IKA), Tehran, {source}",
         f"{site}/#live",
         listed,
+    )
+    write(
+        "feeds/live.xml",
+        "IKA flight disruptions, live",
+        f"One item for each disrupted flight at Imam Khomeini International Airport (IKA), Tehran, updated as the "
+        f"flight changes until it departs or lands, {source} The items change: this feed is for bots that edit "
+        f"their posts, such as a Telegram channel's. Feed readers should use feed.xml.",
+        f"{site}/",
+        cards,
     )
     for key, items in sorted(airlines.items()):
         path, name = f"feeds/airlines/{key}.xml", names.get(key, key)

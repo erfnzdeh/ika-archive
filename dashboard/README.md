@@ -38,6 +38,7 @@ can be linked to.
 |---|---|
 | `feed.xml` | disruptions at the airport: delays, earlier times, reschedulings, cancellations, diversions |
 | `feeds/listed.xml` | every flight once, when it first appears on the board (about 65 a day, mostly in the evening) |
+| `feeds/live.xml` | one item for each disrupted flight, changed as the flight changes until it departs or lands: its status, times and history, in HTML. For bots that edit their posts, such as a Telegram channel's; a feed reader shows each item once |
 | `feeds/airlines/{code}.xml` | the disruptions of one airline, by ICAO code (`IRB`) |
 | `feeds/airports/{name}.xml` | the disruptions of flights to and from one airport (`istanbul`, `mazar-i-sharif`) |
 | `feeds/flights/{flight number}.xml` | one flight number (`IRB9700`): its disruptions, plus listed, check-in open, boarding, gate changes, departed or landed |

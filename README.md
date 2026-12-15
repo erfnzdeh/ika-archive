@@ -13,7 +13,10 @@ has left or its passengers are out, and there is no way to ask for an earlier da
 [`dashboard/`](dashboard).
 
 **RSS:** [airpor.ir/feed.xml](https://airpor.ir/feed.xml) has every delay, cancellation and time change, and
-[airpor.ir/feeds/listed.xml](https://airpor.ir/feeds/listed.xml) has every newly listed flight. There is also a
+[airpor.ir/feeds/listed.xml](https://airpor.ir/feeds/listed.xml) has every newly listed flight.
+[airpor.ir/feeds/live.xml](https://airpor.ir/feeds/live.xml) has one item for each disrupted flight that changes
+with the flight, for bots that edit their posts (it runs the Telegram channel
+[@IKA_Board](https://t.me/IKA_Board)). There is also a
 feed for each flight number (`https://airpor.ir/feeds/flights/IRB9700.xml`), airline and airport; find them on the
 [RSS Feeds page](https://airpor.ir/#feeds).
 

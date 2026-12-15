@@ -5,7 +5,17 @@ from email.utils import parsedate_to_datetime
 
 import pytest
 
-from ika_archive.feeds import Item, description, flight_events, item_link, title, write_feeds
+from ika_archive.feeds import (
+    Card,
+    Item,
+    card_description,
+    card_title,
+    description,
+    flight_events,
+    item_link,
+    title,
+    write_feeds,
+)
 from ika_archive.store import Archive
 
 SCHEDULED = "2026-12-09T16:00:00"
@@ -203,7 +213,7 @@ def test_files(archive, tmp_path):
     index = json.loads((out / "feeds" / "index.json").read_text(encoding="utf-8"))
     listed = [entry["path"] for entries in index.values() for entry in entries]
     assert {path.relative_to(out).as_posix() for path in written} == {
-        "feed.xml", "feeds/listed.xml", "feeds/index.json", *listed,
+        "feed.xml", "feeds/listed.xml", "feeds/live.xml", "feeds/index.json", *listed,
     }  # fmt: skip
     assert (out / "feeds/airports/mazar-i-sharif.xml").is_file()
 
@@ -290,3 +300,52 @@ def test_milestone_in_the_same_reading_as_a_delay_is_in_the_text():
     event = flight_events("departures", record)[-1]
     assert event.kind == "delayed"
     assert "Check-in is open." in description(Item(event, "departures", "1"))
+
+
+# --- live cards ----------------------------------------------------------------------------------
+
+
+def card(*steps, direction="departures", **fields):
+    return Card(direction, "1", tuple(flight_events(direction, flight(*steps, **fields))))
+
+
+def test_card_title_follows_the_flight():
+    steps = [("09:00", delayed("18:00")), ("13:00", {"remark": status("Check-in Now")})]
+    assert card_title(card(*steps[:1], iata="B99700")) == "🟠 B99700 IKA → Najaf · delayed 2h"
+    assert card_title(card(*steps, iata="B99700")) == "🟠 B99700 IKA → Najaf · delayed 2h, check-in open"
+    departed = ("18:10", {"actual": "2026-12-09T18:05:00", "dispatch_status": status("Departed"), "remark": None})
+    assert card_title(card(*steps, departed)) == "🛫 IRB9700 IKA → Najaf · departed 18:05, 2h 5m late"
+    assert card_title(card(("09:00", {"dispatch_status": status("Delayed")}), direction="arrivals")) == (
+        "🟠 IRB9700 Najaf → IKA · delayed, no new time yet"
+    )
+    assert card_title(card(("09:00", delayed("15:30")))) == "🔵 IRB9700 IKA → Najaf · 30m earlier"
+    back = ("10:00", {"estimated": "2026-12-09T16:00:00", "dispatch_status": status("On Time")})
+    assert card_title(card(("09:00", delayed("18:00")), back)) == "🟢 IRB9700 IKA → Najaf · back on schedule"
+    cancelled = ("10:00", {"dispatch_status": status("Cancelled")})
+    assert card_title(card(("09:00", delayed("18:00")), cancelled)) == "🔴 IRB9700 IKA → Najaf · cancelled"
+
+
+def test_card_description_strikes_the_old_time_and_lists_the_history():
+    text = card_description(card(("09:00", delayed("17:00")), ("10:00", {"gate": "5"}), ("11:00", delayed("01:30"))))
+    assert text == (
+        "<p>Departure Wed 9 Dec · <s>16:00</s> → <b>Thu 01:30</b><br>Iran Airtour · Terminal Salam · Gate 5</p>"
+        "<blockquote><code>08:00</code> Listed for 16:00<br><code>09:00</code> 🟠 Delayed to 17:00<br>"
+        "<code>10:00</code> Gate 5, was 2<br><code>11:00</code> 🟠 Delayed to Thu 01:30</blockquote>"
+    )
+
+
+def test_card_escapes_what_the_board_says():
+    text = card_description(card(("09:00", delayed("17:00")), airline=status("A & <B>")))
+    assert "A &amp; &lt;B&gt;" in text and "<B>" not in text
+
+
+def test_live_feed_has_one_item_for_each_disrupted_flight(archive, tmp_path):
+    out = tmp_path / "_site"
+    write_feeds(archive, out, datetime(2026, 12, 9, 15, 0))
+    (item,) = items(out / "feeds/live.xml")
+    assert item.findtext("guid") == "departures/1"
+    assert item.findtext("title") == "🟠 B99700 IKA → Najaf · delayed 2h, check-in open"
+    assert parsedate_to_datetime(item.findtext("pubDate")) == datetime.fromisoformat("2026-12-09T13:00:00+03:30")
+    assert item.findtext("link") == "https://airpor.ir/?item=departures-1#flights?fn=IRB9700"
+    assert [node.text for node in item.findall("category")] == ["delayed", "departures", "Iran Airtour", "Najaf"]
+    assert "<s>16:00</s> → <b>18:00</b>" in item.findtext("description")
