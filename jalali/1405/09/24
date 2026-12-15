@@ -2232,8 +2232,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2264,6 +2264,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T14:10:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -2298,7 +2313,7 @@
       },
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "5",
+      "belt": "4",
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -2355,6 +2370,15 @@
                 "en": "Landed",
                 "fa": "فرود آمد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T14:10:57+03:30",
+          "changes": {
+            "belt": [
+              "5",
+              "4"
             ]
           }
         }
@@ -5759,10 +5783,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
-      "check_in_text": "127-129",
+      "check_in_text": "128",
       "chute_text": "16",
       "check_in_start": "2026-12-15T12:00:00",
-      "check_in_end": "2026-12-15T14:00:00",
+      "check_in_end": "2026-12-15T14:20:00",
       "gate_end": null,
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
@@ -5792,6 +5816,19 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T14:10:57+03:30",
+          "changes": {
+            "check_in_text": [
+              "127-129",
+              "128"
+            ],
+            "check_in_end": [
+              "2026-12-15T14:00:00",
+              "2026-12-15T14:20:00"
             ]
           }
         }
@@ -6132,11 +6169,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-15T19:30:00",
-      "estimated": null,
+      "estimated": "2026-12-15T21:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -6150,7 +6187,27 @@
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T14:10:57+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-15T21:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29285": {
       "flight_number": "IZG3020",
