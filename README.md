@@ -1,5 +1,7 @@
 # IKA Flight Board Archive
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=tehran-airport-flights)
+
 This repository archives the flight board of Imam Khomeini International Airport (IKA, OIIE) in Tehran, as published
 on the [ikac.ir flight list](https://www.ikac.ir/fa-IR/airport.ikac/5257/page/%D9%84%DB%8C%D8%B3%D8%AA-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D9%87%D8%A7).
 A GitHub Actions workflow reads the board every 10 minutes and commits every change.
