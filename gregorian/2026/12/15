@@ -3908,8 +3908,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3959,6 +3959,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T23:10:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -4033,12 +4048,15 @@
       },
       "scheduled": "2026-12-15T23:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-15T23:02:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -4052,6 +4070,32 @@
             "belt": [
               "2",
               "3"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T23:10:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-15T23:02:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
             ]
           }
         }
@@ -8031,7 +8075,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-15T20:00:00",
-      "estimated": "2026-12-15T23:00:00",
+      "estimated": null,
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -8133,6 +8177,15 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               },
+              null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T23:10:59+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-15T23:00:00",
               null
             ]
           }
