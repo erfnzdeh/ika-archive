@@ -461,10 +461,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -564,6 +561,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-15T06:10:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -584,14 +593,14 @@
       },
       "scheduled": "2026-12-15T03:40:00",
       "estimated": "2026-12-15T06:00:00",
-      "actual": null,
+      "actual": "2026-12-15T06:04:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -636,6 +645,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T06:10:55+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-15T06:04:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -2048,8 +2086,8 @@
       "check_in_end": "2026-12-15T04:05:00",
       "gate_end": null,
       "first_seen": "2026-12-14T20:10:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-15T06:00:56+03:30",
+      "gone_at": "2026-12-15T06:10:55+03:30",
       "history": [
         {
           "at": "2026-12-15T01:50:57+03:30",
@@ -3057,8 +3095,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "45-48",
-      "chute_text": "22",
+      "check_in_text": "44-48",
+      "chute_text": "21-22",
       "check_in_start": "2026-12-15T06:15:00",
       "check_in_end": "2026-12-15T08:25:00",
       "gate_end": null,
@@ -3076,6 +3114,19 @@
             "chute_text": [
               "26",
               "22"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T06:10:55+03:30",
+          "changes": {
+            "check_in_text": [
+              "45-48",
+              "44-48"
+            ],
+            "chute_text": [
+              "22",
+              "21-22"
             ]
           }
         }
