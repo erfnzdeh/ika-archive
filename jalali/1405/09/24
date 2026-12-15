@@ -3877,11 +3877,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-15T22:15:00",
-      "estimated": null,
+      "estimated": "2026-12-15T22:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3890,7 +3890,27 @@
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T22:30:58+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-15T22:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27790": {
       "flight_number": "IRZ8245",
