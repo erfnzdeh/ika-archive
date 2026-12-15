@@ -3337,8 +3337,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3391,6 +3391,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-15T19:21:12+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3411,12 +3426,15 @@
       },
       "scheduled": "2026-12-15T19:00:00",
       "estimated": "2026-12-15T19:15:00",
-      "actual": null,
+      "actual": "2026-12-15T19:19:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -3439,6 +3457,32 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T19:21:12+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-15T19:19:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -7484,12 +7528,15 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "21-24",
-      "chute_text": "26",
+      "check_in_text": "21-26",
+      "chute_text": "26-27",
       "check_in_start": "2026-12-15T20:30:00",
       "check_in_end": "2026-12-14T23:00:00",
       "gate_end": null,
@@ -7532,6 +7579,26 @@
               "2026-12-14T23:00:00"
             ]
           }
+        },
+        {
+          "at": "2026-12-15T19:21:12+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "21-24",
+              "21-26"
+            ],
+            "chute_text": [
+              "26",
+              "26-27"
+            ]
+          }
         }
       ]
     },
@@ -7559,8 +7626,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7568,7 +7635,7 @@
       "check_in_text": "112-115",
       "chute_text": "05",
       "check_in_start": "2026-12-15T17:00:00",
-      "check_in_end": "2026-12-15T19:00:00",
+      "check_in_end": "2026-12-15T19:30:00",
       "gate_end": null,
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
@@ -7598,6 +7665,25 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T19:21:12+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_end": [
+              "2026-12-15T19:00:00",
+              "2026-12-15T19:30:00"
             ]
           }
         }
