@@ -341,6 +341,37 @@
       "gone_at": null,
       "history": []
     },
+    "27804": {
+      "flight_number": "OMS1035",
+      "iata_code": "OV1035",
+      "airline": {
+        "en": "Salam Air",
+        "fa": "سلام ایر"
+      },
+      "airport": {
+        "en": "Muscat",
+        "fa": "مسقط"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-16T12:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "5",
+      "first_seen": "2026-12-15T21:20:58+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "27805": {
       "flight_number": "TBN7282",
       "iata_code": "HH7282",
@@ -1993,6 +2024,43 @@
       "check_in_end": "2026-12-16T12:30:00",
       "gate_end": null,
       "first_seen": "2026-12-15T21:11:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29318": {
+      "flight_number": "TBN7265",
+      "iata_code": "HH7265",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-16T14:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "7",
+      "check_in_text": "101-104",
+      "chute_text": "01",
+      "check_in_start": "2026-12-16T11:45:00",
+      "check_in_end": "2026-12-16T14:00:00",
+      "gate_end": null,
+      "first_seen": "2026-12-15T21:20:58+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
