@@ -3093,8 +3093,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3183,6 +3183,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-15T18:50:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3202,15 +3217,15 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-15T18:15:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2026-12-15T18:50:00",
+      "actual": "2026-12-15T18:46:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Wait for Announce",
-        "fa": "در انتظار اعلام"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3227,6 +3242,39 @@
               {
                 "en": "Wait for Announce",
                 "fa": "در انتظار اعلام"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T18:50:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-15T18:50:00"
+            ],
+            "actual": [
+              null,
+              "2026-12-15T18:46:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Wait for Announce",
+                "fa": "در انتظار اعلام"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -3249,11 +3297,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-15T18:50:00",
-      "estimated": null,
+      "estimated": "2026-12-15T19:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3262,7 +3310,27 @@
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T18:50:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-15T19:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27788": {
       "flight_number": "MRJ4802",
@@ -3280,11 +3348,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-15T19:00:00",
-      "estimated": null,
+      "estimated": "2026-12-15T19:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3293,7 +3361,27 @@
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T18:50:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-15T19:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27789": {
       "flight_number": "CPN7901",
@@ -7176,8 +7264,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7229,6 +7317,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T18:50:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
