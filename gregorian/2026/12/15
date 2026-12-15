@@ -6257,15 +6257,12 @@
       },
       "scheduled": "2026-12-15T15:55:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-15T16:09:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
@@ -6330,6 +6327,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T16:10:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-15T16:09:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -6612,7 +6635,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-15T19:30:00",
-      "estimated": "2026-12-15T21:30:00",
+      "estimated": "2026-12-15T23:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -6624,8 +6647,8 @@
       "gate": "14",
       "check_in_text": "21-24",
       "chute_text": "26",
-      "check_in_start": "2026-12-15T17:20:00",
-      "check_in_end": "2026-12-14T19:50:00",
+      "check_in_start": "2026-12-15T20:30:00",
+      "check_in_end": "2026-12-14T23:00:00",
       "gate_end": null,
       "first_seen": "2026-12-14T20:10:56+03:30",
       "last_seen": null,
@@ -6647,6 +6670,23 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T16:10:59+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-15T21:30:00",
+              "2026-12-15T23:30:00"
+            ],
+            "check_in_start": [
+              "2026-12-15T17:20:00",
+              "2026-12-15T20:30:00"
+            ],
+            "check_in_end": [
+              "2026-12-14T19:50:00",
+              "2026-12-14T23:00:00"
             ]
           }
         }
