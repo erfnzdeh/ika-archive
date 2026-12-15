@@ -2641,7 +2641,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-15T14:35:00",
-      "estimated": "2026-12-15T21:30:00",
+      "estimated": "2026-12-15T21:50:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -2689,6 +2689,15 @@
             "estimated": [
               "2026-12-15T20:00:00",
               "2026-12-15T21:30:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T19:51:02+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-15T21:30:00",
+              "2026-12-15T21:50:00"
             ]
           }
         }
@@ -3051,8 +3060,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3102,6 +3111,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T19:51:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -3270,10 +3294,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
@@ -3353,6 +3374,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-15T19:51:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
