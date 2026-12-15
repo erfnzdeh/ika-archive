@@ -4,3 +4,4 @@
 {"at": "2026-12-15T05:11:00+03:30", "seen": [{"flight_number": "IRA768", "registration": "EP-IJC", "type": "A332", "icao24": "732543", "at": "2026-12-15T05:10:35+03:30"}]}
 {"at": "2026-12-15T05:21:02+03:30", "seen": [{"flight_number": "IRA768", "registration": "EP-IJC", "type": "A332", "icao24": "732543", "at": "2026-12-15T05:19:42+03:30"}]}
 {"at": "2026-12-15T06:31:04+03:30", "seen": [{"flight_number": "IRB9703", "registration": "EP-MDT", "type": "A320", "icao24": "733494", "at": "2026-12-15T06:30:55+03:30"}]}
+{"at": "2026-12-15T06:40:59+03:30", "seen": [{"flight_number": "IRB9703", "registration": "EP-MDT", "type": "A320", "icao24": "733494", "at": "2026-12-15T06:36:09+03:30"}]}
