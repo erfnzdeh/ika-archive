@@ -1611,7 +1611,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-16T08:00:00",
-      "estimated": "2026-12-16T10:00:00",
+      "estimated": "2026-12-16T08:40:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1629,7 +1629,17 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-15T21:40:57+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-16T10:00:00",
+              "2026-12-16T08:40:00"
+            ]
+          }
+        }
+      ]
     },
     "29296": {
       "flight_number": "TBN7231",
