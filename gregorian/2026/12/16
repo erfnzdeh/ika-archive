@@ -401,7 +401,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-16T03:40:00",
-      "estimated": "2026-12-16T07:30:00",
+      "estimated": "2026-12-16T09:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -433,6 +433,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-16T05:01:03+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-16T07:30:00",
+              "2026-12-16T09:30:00"
+            ]
+          }
         }
       ]
     },
@@ -458,17 +467,27 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-16T04:40:55+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T05:01:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
+        }
+      ]
     },
     "27798": {
       "flight_number": "IRM090",
@@ -1833,7 +1852,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-16T06:30:00",
-      "estimated": "2026-12-16T09:30:00",
+      "estimated": "2026-12-16T11:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1881,6 +1900,15 @@
             "check_in_end": [
               "2026-12-16T05:45:00",
               "2026-12-16T08:45:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T05:01:03+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-16T09:30:00",
+              "2026-12-16T11:30:00"
             ]
           }
         }
@@ -2201,7 +2229,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -2213,7 +2244,20 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T05:01:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29295": {
       "flight_number": "IRB9790",
@@ -2335,7 +2379,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -2347,7 +2394,20 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T05:01:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29297": {
       "flight_number": "QSM2213",
