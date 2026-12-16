@@ -408,8 +408,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -477,6 +477,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T10:51:06+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -4031,8 +4046,8 @@
       "check_in_end": "2026-12-16T09:10:00",
       "gate_end": null,
       "first_seen": "2026-12-15T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-16T10:40:55+03:30",
+      "gone_at": "2026-12-16T10:51:06+03:30",
       "history": [
         {
           "at": "2026-12-16T04:00:55+03:30",
@@ -4407,15 +4422,12 @@
       },
       "scheduled": "2026-12-16T10:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-16T10:47:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -4467,6 +4479,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T10:51:06+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-16T10:47:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
