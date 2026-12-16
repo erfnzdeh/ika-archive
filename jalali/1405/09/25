@@ -2531,10 +2531,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -2631,6 +2628,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-16T19:00:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -2650,11 +2659,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-16T18:00:00",
-      "estimated": null,
+      "estimated": "2026-12-16T20:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2663,7 +2672,27 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T19:00:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-16T20:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27814": {
       "flight_number": "QSM2212",
@@ -6733,15 +6762,12 @@
       },
       "scheduled": "2026-12-16T15:50:00",
       "estimated": "2026-12-16T17:45:00",
-      "actual": null,
+      "actual": "2026-12-16T19:00:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
@@ -6825,6 +6851,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T19:00:56+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-16T19:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -6945,8 +6997,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7046,6 +7098,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-16T19:00:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7082,8 +7149,8 @@
       "check_in_end": "2026-12-16T16:45:00",
       "gate_end": null,
       "first_seen": "2026-12-15T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-16T18:50:55+03:30",
+      "gone_at": "2026-12-16T19:00:56+03:30",
       "history": [
         {
           "at": "2026-12-16T14:31:01+03:30",
