@@ -4083,7 +4083,7 @@
       },
       "remark": {
         "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
+        "fa": null
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4188,6 +4188,21 @@
               {
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T01:40:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": null
               }
             ]
           }
