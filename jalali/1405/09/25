@@ -436,6 +436,40 @@
         }
       ]
     },
+    "27833": {
+      "flight_number": "IZG3020",
+      "iata_code": "ZV3020",
+      "airline": {
+        "en": "ZAGROS AIRLINES",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-16T03:50:00",
+      "estimated": null,
+      "actual": "2026-12-16T03:54:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "وارد شد"
+      },
+      "remark": {
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
+      },
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-16T04:40:55+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "27798": {
       "flight_number": "IRM090",
       "iata_code": "W5090",

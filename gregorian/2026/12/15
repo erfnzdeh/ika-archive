@@ -4340,7 +4340,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": null,
       "first_seen": "2026-12-15T04:30:59+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -4379,6 +4379,15 @@
             "estimated": [
               "2026-12-16T04:30:00",
               "2026-12-16T06:30:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T04:40:55+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              null
             ]
           }
         }
