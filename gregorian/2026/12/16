@@ -2554,16 +2554,16 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
       },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "7",
-      "check_in_text": "118-121",
+      "check_in_text": "119-120",
       "chute_text": "05",
       "check_in_start": "2026-12-16T04:45:00",
-      "check_in_end": "2026-12-16T06:45:00",
+      "check_in_end": "2026-12-16T07:05:00",
       "gate_end": null,
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
@@ -2593,6 +2593,29 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T07:00:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "118-121",
+              "119-120"
+            ],
+            "check_in_end": [
+              "2026-12-16T06:45:00",
+              "2026-12-16T07:05:00"
             ]
           }
         }
@@ -3098,7 +3121,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -3110,7 +3136,20 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T07:00:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29299": {
       "flight_number": "IZG3070",
