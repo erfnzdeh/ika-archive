@@ -472,8 +472,8 @@
       "type": "operational",
       "belt": null,
       "first_seen": "2026-12-16T04:40:55+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-16T06:00:54+03:30",
+      "gone_at": "2026-12-16T06:10:57+03:30",
       "history": [
         {
           "at": "2026-12-16T05:01:03+03:30",
@@ -2065,8 +2065,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2126,6 +2126,21 @@
             "check_in_end": [
               "2026-12-16T05:50:00",
               "2026-12-16T06:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T06:10:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
@@ -2778,7 +2793,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
@@ -2790,7 +2808,20 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T06:10:57+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29298": {
       "flight_number": "IRB9710",
