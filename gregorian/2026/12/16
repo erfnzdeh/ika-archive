@@ -1572,8 +1572,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1641,6 +1641,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-16T14:50:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1660,11 +1675,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-16T13:45:00",
-      "estimated": null,
+      "estimated": "2026-12-16T15:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1673,7 +1688,27 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T14:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-16T15:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27823": {
       "flight_number": "MRJ4812",
@@ -1697,10 +1732,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
@@ -1776,6 +1808,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T14:50:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -5775,8 +5819,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5798,6 +5842,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T14:50:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -6081,7 +6140,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "21",
+      "gate": "22",
       "check_in_text": "21-25",
       "chute_text": "26-27",
       "check_in_start": "2026-12-16T19:15:00",
@@ -6120,6 +6179,15 @@
             "check_in_end": [
               "2026-12-16T18:45:00",
               "2026-12-16T21:45:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T14:50:56+03:30",
+          "changes": {
+            "gate": [
+              "21",
+              "22"
             ]
           }
         }
