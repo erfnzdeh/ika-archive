@@ -2140,7 +2140,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "14",
+      "gate": "11",
       "check_in_text": "71-73",
       "chute_text": "03",
       "check_in_start": "2026-12-17T09:55:00",
@@ -2149,7 +2149,17 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T00:40:57+03:30",
+          "changes": {
+            "gate": [
+              "14",
+              "11"
+            ]
+          }
+        }
+      ]
     },
     "29387": {
       "flight_number": "CPN7900",
