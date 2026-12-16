@@ -464,13 +464,13 @@
       "estimated": null,
       "actual": "2026-12-16T03:54:00",
       "dispatch_status": {
-        "en": "Arrived",
-        "fa": "وارد شد"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": null,
       "first_seen": "2026-12-16T04:40:55+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -483,6 +483,25 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               },
+              null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T05:10:55+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "belt": [
+              "3",
               null
             ]
           }
@@ -1753,8 +1772,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1776,6 +1795,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T05:10:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }

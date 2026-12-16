@@ -4334,8 +4334,8 @@
       "estimated": "2026-12-16T06:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -4388,6 +4388,21 @@
             "belt": [
               "3",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T05:10:55+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
             ]
           }
         }
