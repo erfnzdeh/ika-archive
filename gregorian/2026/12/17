@@ -1,0 +1,45 @@
+{
+  "arrivals": {},
+  "departures": {
+    "29323": {
+      "flight_number": "QSM2287",
+      "iata_code": "QB2287",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Antalya",
+        "fa": "آنتاليا"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-17T01:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "22",
+      "check_in_text": "61-64",
+      "chute_text": "6",
+      "check_in_start": "2026-12-16T22:00:00",
+      "check_in_end": "2026-12-16T23:59:00",
+      "gate_end": null,
+      "first_seen": "2026-12-16T22:10:56+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}
