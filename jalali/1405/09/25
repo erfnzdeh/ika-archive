@@ -4237,7 +4237,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -4279,6 +4282,18 @@
               {
                 "en": "On Time",
                 "fa": "به‌ موقع"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T23:50:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
               }
             ]
           }

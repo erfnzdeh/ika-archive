@@ -1541,13 +1541,10 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Early",
-        "fa": "زودتر"
+        "en": "On Time",
+        "fa": "به‌ موقع"
       },
-      "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
@@ -1579,6 +1576,28 @@
                 "en": "New Time",
                 "fa": "زمان جدید"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T23:50:56+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              },
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              }
+            ],
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              null
             ]
           }
         }
