@@ -2048,8 +2048,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-15T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-16T16:20:58+03:30",
+      "gone_at": "2026-12-16T16:30:57+03:30",
       "history": [
         {
           "at": "2026-12-16T13:10:57+03:30",
@@ -2284,19 +2284,49 @@
       },
       "scheduled": "2026-12-16T16:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-16T16:25:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T16:30:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-16T16:25:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27812": {
       "flight_number": "IRB9711",
@@ -6423,15 +6453,12 @@
       },
       "scheduled": "2026-12-16T16:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-16T16:27:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -6468,6 +6495,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T16:30:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-16T16:27:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -6595,8 +6648,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6621,6 +6674,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-16T16:30:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6641,7 +6709,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-16T19:30:00",
-      "estimated": "2026-12-16T22:30:00",
+      "estimated": "2026-12-16T23:59:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -6707,6 +6775,15 @@
             "gate": [
               "22",
               "21"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T16:30:57+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-16T22:30:00",
+              "2026-12-16T23:59:00"
             ]
           }
         }
