@@ -2156,7 +2156,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-16T14:35:00",
-      "estimated": "2026-12-16T17:30:00",
+      "estimated": null,
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -2188,6 +2188,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-16T17:00:55+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-16T17:30:00",
+              null
+            ]
+          }
         }
       ]
     },
@@ -2213,10 +2222,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -2277,6 +2283,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T17:00:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -6330,8 +6348,8 @@
       "check_in_end": "2026-12-16T14:45:00",
       "gate_end": null,
       "first_seen": "2026-12-15T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-16T16:50:58+03:30",
+      "gone_at": "2026-12-16T17:00:55+03:30",
       "history": [
         {
           "at": "2026-12-16T12:30:57+03:30",
