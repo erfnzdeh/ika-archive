@@ -452,11 +452,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-16T04:40:00",
-      "estimated": null,
+      "estimated": "2026-12-16T05:20:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -465,7 +465,27 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T04:00:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-16T05:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27799": {
       "flight_number": "IRM076",
@@ -483,11 +503,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-16T05:30:00",
-      "estimated": null,
+      "estimated": "2026-12-16T07:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -496,7 +516,27 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T04:00:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-16T07:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27800": {
       "flight_number": "IRB9761",
@@ -555,11 +595,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-16T10:45:00",
-      "estimated": null,
+      "estimated": "2026-12-16T11:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -568,7 +608,27 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T04:00:55+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-16T11:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27802": {
       "flight_number": "TBN7232",
@@ -1868,7 +1928,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -1880,7 +1943,20 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T04:00:55+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29292": {
       "flight_number": "IRM098",
@@ -1905,7 +1981,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
@@ -1917,7 +1996,20 @@
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T04:00:55+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29293": {
       "flight_number": "SHI7340",
@@ -1942,7 +2034,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -1961,6 +2056,18 @@
             "gate": [
               "23",
               "12"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T04:00:55+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
@@ -2312,15 +2419,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "21-24",
-      "chute_text": "26",
+      "check_in_text": "51-54",
+      "chute_text": "08",
       "check_in_start": "2026-12-16T06:15:00",
       "check_in_end": "2026-12-16T08:25:00",
       "gate_end": null,
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T04:00:55+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-24",
+              "51-54"
+            ],
+            "chute_text": [
+              "26",
+              "08"
+            ]
+          }
+        }
+      ]
     },
     "29317": {
       "flight_number": "SHI7386",
