@@ -8227,16 +8227,16 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
       },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "21-28",
+      "check_in_text": "21",
       "chute_text": "26-28",
       "check_in_start": "2026-12-16T20:45:00",
-      "check_in_end": "2026-12-16T23:15:00",
+      "check_in_end": "2026-12-16T23:35:00",
       "gate_end": null,
       "first_seen": "2026-12-15T21:11:00+03:30",
       "last_seen": null,
@@ -8351,6 +8351,29 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-16T23:30:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "21-28",
+              "21"
+            ],
+            "check_in_end": [
+              "2026-12-16T23:15:00",
+              "2026-12-16T23:35:00"
             ]
           }
         }
