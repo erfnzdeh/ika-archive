@@ -31,6 +31,37 @@
       "gone_at": null,
       "history": []
     },
+    "27862": {
+      "flight_number": "TBN7266",
+      "iata_code": "HH7266",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-17T01:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-16T22:30:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "27834": {
       "flight_number": "SHR5290",
       "iata_code": "SR5290",
@@ -151,6 +182,37 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-16T22:20:56+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "27839": {
+      "flight_number": "QSM2286",
+      "iata_code": "QB2286",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Antalya",
+        "fa": "آنتاليا"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-17T07:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "5",
+      "first_seen": "2026-12-16T22:30:59+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -1087,14 +1149,24 @@
       "type": "operational",
       "gate": "22",
       "check_in_text": "61-64",
-      "chute_text": "6",
+      "chute_text": "06",
       "check_in_start": "2026-12-16T22:00:00",
       "check_in_end": "2026-12-16T23:59:00",
       "gate_end": null,
       "first_seen": "2026-12-16T22:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T22:30:59+03:30",
+          "changes": {
+            "chute_text": [
+              "6",
+              "06"
+            ]
+          }
+        }
+      ]
     },
     "29354": {
       "flight_number": "AXV9214",
