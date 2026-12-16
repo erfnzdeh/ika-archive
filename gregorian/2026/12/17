@@ -67,11 +67,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-17T01:00:00",
-      "estimated": null,
+      "estimated": "2026-12-17T03:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -80,7 +80,27 @@
       "first_seen": "2026-12-16T22:30:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T01:11:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-17T03:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27834": {
       "flight_number": "SHR5290",
@@ -104,14 +124,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T01:11:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27835": {
       "flight_number": "IRA768",
@@ -1156,15 +1192,12 @@
       },
       "scheduled": "2026-12-17T01:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-17T01:03:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -1213,6 +1246,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T01:11:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-17T01:03:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
