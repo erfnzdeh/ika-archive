@@ -16,11 +16,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-17T00:55:00",
-      "estimated": null,
+      "estimated": "2026-12-17T02:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -29,7 +29,27 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-16T23:20:58+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-17T02:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27862": {
       "flight_number": "TBN7266",
