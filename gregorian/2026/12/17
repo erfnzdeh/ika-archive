@@ -510,7 +510,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-17T07:05:00",
-      "estimated": "2026-12-17T08:40:00",
+      "estimated": "2026-12-17T08:10:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -523,7 +523,17 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T07:51:04+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-17T08:40:00",
+              "2026-12-17T08:10:00"
+            ]
+          }
+        }
+      ]
     },
     "27839": {
       "flight_number": "QSM2286",
@@ -2773,8 +2783,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2814,6 +2824,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-17T07:51:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2841,8 +2866,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2850,7 +2875,7 @@
       "check_in_text": "84-88",
       "chute_text": "01-02",
       "check_in_start": "2026-12-17T05:45:00",
-      "check_in_end": "2026-12-17T07:45:00",
+      "check_in_end": "2026-12-17T08:00:00",
       "gate_end": null,
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
@@ -2865,6 +2890,25 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T07:51:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
+            ],
+            "check_in_end": [
+              "2026-12-17T07:45:00",
+              "2026-12-17T08:00:00"
             ]
           }
         }
