@@ -1785,7 +1785,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
@@ -1804,6 +1807,18 @@
             "gate": [
               "26",
               "23"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T02:50:58+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
