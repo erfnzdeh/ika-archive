@@ -1959,7 +1959,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-17T14:35:00",
-      "estimated": "2026-12-17T20:35:00",
+      "estimated": "2026-12-17T22:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1989,6 +1989,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T19:00:56+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-17T20:35:00",
+              "2026-12-17T22:30:00"
             ]
           }
         }
@@ -2240,8 +2249,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-16T22:20:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-17T18:50:56+03:30",
+      "gone_at": "2026-12-17T19:00:56+03:30",
       "history": [
         {
           "at": "2026-12-17T17:20:58+03:30",
@@ -2702,8 +2711,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2749,6 +2758,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T19:00:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -2808,10 +2832,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -2872,6 +2893,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T19:00:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -2985,11 +3018,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-17T20:00:00",
-      "estimated": null,
+      "estimated": "2026-12-17T21:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2998,7 +3031,27 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T19:00:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-17T21:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27868": {
       "flight_number": "AXV9201",
@@ -7275,8 +7328,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7330,6 +7383,21 @@
             "check_in_end": [
               "2026-12-17T18:55:00",
               "2026-12-17T19:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T19:00:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
