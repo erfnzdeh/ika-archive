@@ -421,8 +421,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-16T22:20:56+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-17T06:40:57+03:30",
+      "gone_at": "2026-12-17T06:50:57+03:30",
       "history": [
         {
           "at": "2026-12-17T05:20:57+03:30",
@@ -2832,7 +2832,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "31-34",
+      "check_in_text": "31-35",
       "chute_text": "23",
       "check_in_start": "2026-12-17T06:20:00",
       "check_in_end": "2026-12-17T08:30:00",
@@ -2850,6 +2850,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T06:50:57+03:30",
+          "changes": {
+            "check_in_text": [
+              "31-34",
+              "31-35"
             ]
           }
         }
@@ -2956,7 +2965,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "35-38",
+      "check_in_text": "36-38",
       "chute_text": "25",
       "check_in_start": "2026-12-17T07:15:00",
       "check_in_end": "2026-12-17T09:25:00",
@@ -2964,7 +2973,17 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T06:50:57+03:30",
+          "changes": {
+            "check_in_text": [
+              "35-38",
+              "36-38"
+            ]
+          }
+        }
+      ]
     },
     "29370": {
       "flight_number": "IZG3070",
