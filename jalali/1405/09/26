@@ -3687,11 +3687,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-17T23:30:00",
-      "estimated": null,
+      "estimated": "2026-12-17T23:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3700,7 +3700,27 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T23:41:24+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-17T23:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27870": {
       "flight_number": "IZG3021",
