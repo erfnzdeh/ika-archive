@@ -17,14 +17,14 @@
       },
       "scheduled": "2026-12-18T00:05:00",
       "estimated": "2026-12-17T23:00:00",
-      "actual": null,
+      "actual": "2026-12-17T22:56:00",
       "dispatch_status": {
-        "en": "Early",
-        "fa": "زودتر"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -55,6 +55,35 @@
               {
                 "en": "New Time",
                 "fa": "زمان جدید"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T23:01:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-17T22:56:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
