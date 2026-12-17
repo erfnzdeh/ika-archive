@@ -4,3 +4,4 @@
 {"at": "2026-12-17T05:11:04+03:30", "seen": [{"flight_number": "IRM078", "registration": "EP-MMU", "type": "A346", "icao24": "7335b5", "at": "2026-12-17T05:09:02+03:30"}]}
 {"at": "2026-12-17T05:21:01+03:30", "seen": [{"flight_number": "IRM078", "registration": "EP-MMU", "type": "A346", "icao24": "7335b5", "at": "2026-12-17T05:07:11+03:30"}]}
 {"at": "2026-12-17T06:21:04+03:30", "seen": [{"flight_number": "QSM2286", "registration": "EP-FQP", "type": "A320", "icao24": "731a30", "at": "2026-12-17T06:19:37+03:30"}]}
+{"at": "2026-12-17T06:31:06+03:30", "seen": [{"flight_number": "QSM2286", "registration": "EP-FQP", "type": "A320", "icao24": "731a30", "at": "2026-12-17T06:29:26+03:30"}]}
