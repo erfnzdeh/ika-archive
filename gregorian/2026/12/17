@@ -3568,7 +3568,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-17T21:00:00",
-      "estimated": "2026-12-17T23:50:00",
+      "estimated": "2026-12-18T01:00:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -3598,6 +3598,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T22:30:59+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-17T23:50:00",
+              "2026-12-18T01:00:00"
             ]
           }
         }
@@ -8351,8 +8360,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -8431,6 +8440,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T22:30:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
