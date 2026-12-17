@@ -369,7 +369,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-17T03:40:00",
-      "estimated": "2026-12-17T08:00:00",
+      "estimated": "2026-12-17T10:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -382,7 +382,17 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T05:00:56+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-17T08:00:00",
+              "2026-12-17T10:30:00"
+            ]
+          }
+        }
+      ]
     },
     "27836": {
       "flight_number": "IRM080",
@@ -1505,8 +1515,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1543,6 +1553,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T05:00:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -1672,7 +1697,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-17T06:30:00",
-      "estimated": "2026-12-17T09:30:00",
+      "estimated": "2026-12-17T12:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1684,13 +1709,31 @@
       "gate": "14",
       "check_in_text": "21-25",
       "chute_text": "26-27",
-      "check_in_start": "2026-12-17T06:15:00",
-      "check_in_end": "2026-12-16T08:45:00",
+      "check_in_start": "2026-12-17T09:30:00",
+      "check_in_end": "2026-12-16T11:45:00",
       "gate_end": null,
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T05:00:56+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-17T09:30:00",
+              "2026-12-17T12:30:00"
+            ],
+            "check_in_start": [
+              "2026-12-17T06:15:00",
+              "2026-12-17T09:30:00"
+            ],
+            "check_in_end": [
+              "2026-12-16T08:45:00",
+              "2026-12-16T11:45:00"
+            ]
+          }
+        }
+      ]
     },
     "29358": {
       "flight_number": "IRM5119",
@@ -2086,7 +2129,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -2098,7 +2144,20 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T05:00:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29383": {
       "flight_number": "IRA5329",
@@ -2123,7 +2182,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -2135,7 +2197,20 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T05:00:56+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29364": {
       "flight_number": "QSM2213",
