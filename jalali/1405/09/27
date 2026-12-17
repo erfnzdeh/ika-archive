@@ -258,7 +258,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-18T03:40:00",
-      "estimated": null,
+      "estimated": "2026-12-18T06:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -284,6 +284,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T00:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-18T06:30:00"
             ]
           }
         }
@@ -1706,11 +1715,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-18T06:25:00",
-      "estimated": null,
+      "estimated": "2026-12-19T07:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1724,7 +1733,27 @@
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T00:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-19T07:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29398": {
       "flight_number": "IRA719",
@@ -2595,11 +2624,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-18T15:15:00",
-      "estimated": null,
+      "estimated": "2026-12-18T16:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2613,7 +2642,27 @@
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T00:50:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-18T16:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29415": {
       "flight_number": "MEH4186",
