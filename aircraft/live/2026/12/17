@@ -17,3 +17,4 @@
 {"at": "2026-12-17T09:11:01+03:30", "seen": [{"flight_number": "IRA768", "registration": "EP-IJC", "type": "A332", "icao24": "732543", "at": "2026-12-17T09:10:29+03:30"}]}
 {"at": "2026-12-17T09:21:03+03:30", "seen": [{"flight_number": "IRA768", "registration": "EP-IJC", "type": "A332", "icao24": "732543", "at": "2026-12-17T09:20:56+03:30"}]}
 {"at": "2026-12-17T09:31:02+03:30", "seen": [{"flight_number": "IRA768", "registration": "EP-IJC", "type": "A332", "icao24": "732543", "at": "2026-12-17T09:24:57+03:30"}]}
+{"at": "2026-12-17T09:40:59+03:30", "seen": [{"flight_number": "QSM2213", "registration": "EP-FQK", "type": "A306", "icao24": "731a2b", "at": "2026-12-17T09:40:55+03:30"}]}
