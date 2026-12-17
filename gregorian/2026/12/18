@@ -416,11 +416,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "4",
       "first_seen": "2026-12-17T19:20:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T22:40:57+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              "4"
+            ]
+          }
+        }
+      ]
     },
     "27882": {
       "flight_number": "TBN7282",
