@@ -655,11 +655,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-18T14:30:00",
-      "estimated": null,
+      "estimated": "2026-12-18T16:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -668,7 +668,27 @@
       "first_seen": "2026-12-17T19:20:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T22:01:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-18T16:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27888": {
       "flight_number": "IRA718",
@@ -2050,11 +2070,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-18T11:05:00",
-      "estimated": null,
+      "estimated": "2026-12-18T12:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2062,13 +2082,41 @@
       "gate": "14",
       "check_in_text": "66-68",
       "chute_text": "07",
-      "check_in_start": "2026-12-18T08:05:00",
-      "check_in_end": "2026-12-18T10:20:00",
+      "check_in_start": "2026-12-18T09:55:00",
+      "check_in_end": "2026-12-18T12:00:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T22:01:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-18T12:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "check_in_start": [
+              "2026-12-18T08:05:00",
+              "2026-12-18T09:55:00"
+            ],
+            "check_in_end": [
+              "2026-12-18T10:20:00",
+              "2026-12-18T12:00:00"
+            ]
+          }
+        }
+      ]
     },
     "29412": {
       "flight_number": "VRH6846",
