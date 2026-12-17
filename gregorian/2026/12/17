@@ -375,10 +375,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -448,6 +445,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T11:10:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -4842,6 +4851,43 @@
       "check_in_end": "2026-12-17T16:30:00",
       "gate_end": null,
       "first_seen": "2026-12-16T22:20:56+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29392": {
+      "flight_number": "IRZ8244",
+      "iata_code": "HZ8244",
+      "airline": {
+        "en": "SAHA AIRLINES",
+        "fa": "ساها"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-17T18:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "3",
+      "check_in_text": "113-115",
+      "chute_text": "01",
+      "check_in_start": "2026-12-17T15:30:00",
+      "check_in_end": "2026-12-17T17:30:00",
+      "gate_end": null,
+      "first_seen": "2026-12-17T11:10:56+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
