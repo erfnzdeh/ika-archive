@@ -2601,10 +2601,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -2665,6 +2662,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T18:50:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -7275,7 +7284,7 @@
       "check_in_text": "21-25,27-28",
       "chute_text": "26-28",
       "check_in_start": "2026-12-17T16:15:00",
-      "check_in_end": "2026-12-17T18:55:00",
+      "check_in_end": "2026-12-17T19:00:00",
       "gate_end": null,
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
@@ -7314,6 +7323,15 @@
               "2026-12-17T18:55:00"
             ]
           }
+        },
+        {
+          "at": "2026-12-17T18:50:56+03:30",
+          "changes": {
+            "check_in_end": [
+              "2026-12-17T18:55:00",
+              "2026-12-17T19:00:00"
+            ]
+          }
         }
       ]
     },
@@ -7350,7 +7368,7 @@
       "check_in_text": "41-44",
       "chute_text": "20",
       "check_in_start": "2026-12-17T16:30:00",
-      "check_in_end": "2026-12-17T18:50:00",
+      "check_in_end": "2026-12-17T19:00:00",
       "gate_end": null,
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
@@ -7389,6 +7407,15 @@
             "check_in_end": [
               "2026-12-17T18:30:00",
               "2026-12-17T18:50:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T18:50:56+03:30",
+          "changes": {
+            "check_in_end": [
+              "2026-12-17T18:50:00",
+              "2026-12-17T19:00:00"
             ]
           }
         }
