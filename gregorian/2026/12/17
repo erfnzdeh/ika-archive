@@ -1490,8 +1490,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1556,6 +1556,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T15:50:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -1710,8 +1725,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1775,6 +1790,21 @@
             "belt": [
               "2",
               "1"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T15:50:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
             ]
           }
         }
@@ -2385,11 +2415,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-17T20:15:00",
-      "estimated": null,
+      "estimated": "2026-12-17T21:05:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2398,7 +2428,27 @@
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T15:50:58+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-17T21:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27859": {
       "flight_number": "VRH6847",
@@ -5730,15 +5780,12 @@
       },
       "scheduled": "2026-12-17T14:55:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-17T15:44:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "2",
@@ -5807,6 +5854,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-17T15:50:58+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-17T15:44:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -5828,15 +5901,12 @@
       },
       "scheduled": "2026-12-17T15:25:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-17T15:50:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
@@ -5911,6 +5981,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-17T15:50:58+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-17T15:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -6484,11 +6580,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-17T21:15:00",
-      "estimated": null,
+      "estimated": "2026-12-17T22:05:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -6496,13 +6592,41 @@
       "gate": "9",
       "check_in_text": "112-115",
       "chute_text": "03",
-      "check_in_start": "2026-12-17T18:15:00",
-      "check_in_end": "2026-12-17T20:30:00",
+      "check_in_start": "2026-12-17T19:05:00",
+      "check_in_end": "2026-12-17T21:20:00",
       "gate_end": null,
       "first_seen": "2026-12-16T22:20:56+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-17T15:50:58+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-17T22:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "check_in_start": [
+              "2026-12-17T18:15:00",
+              "2026-12-17T19:05:00"
+            ],
+            "check_in_end": [
+              "2026-12-17T20:30:00",
+              "2026-12-17T21:20:00"
+            ]
+          }
+        }
+      ]
     }
   }
 }
