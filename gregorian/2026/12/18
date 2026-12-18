@@ -1807,8 +1807,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1882,6 +1882,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T18:31:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -2812,8 +2827,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-17T19:20:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T18:21:08+03:30",
+      "gone_at": "2026-12-18T18:31:03+03:30",
       "history": [
         {
           "at": "2026-12-18T17:01:00+03:30",
@@ -3056,8 +3071,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-17T19:20:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T18:21:08+03:30",
+      "gone_at": "2026-12-18T18:31:03+03:30",
       "history": [
         {
           "at": "2026-12-18T17:01:00+03:30",
@@ -7357,8 +7372,8 @@
       "check_in_end": "2026-12-18T16:45:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T18:21:08+03:30",
+      "gone_at": "2026-12-18T18:31:03+03:30",
       "history": [
         {
           "at": "2026-12-18T14:31:02+03:30",
