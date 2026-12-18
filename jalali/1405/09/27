@@ -1122,8 +1122,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1157,6 +1157,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-18T11:21:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1177,19 +1192,49 @@
       },
       "scheduled": "2026-12-18T11:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-18T11:18:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-17T19:20:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T11:21:03+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T11:18:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27881": {
       "flight_number": "TBN7232",
@@ -4182,8 +4227,8 @@
       "check_in_end": "2026-12-18T09:00:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T11:11:08+03:30",
+      "gone_at": "2026-12-18T11:21:03+03:30",
       "history": [
         {
           "at": "2026-12-18T06:50:57+03:30",
@@ -4303,8 +4348,8 @@
       "check_in_end": "2026-12-18T09:15:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T11:11:08+03:30",
+      "gone_at": "2026-12-18T11:21:03+03:30",
       "history": [
         {
           "at": "2026-12-18T07:01:00+03:30",
@@ -4716,8 +4761,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4739,6 +4784,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T11:21:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
