@@ -439,7 +439,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-18T03:40:00",
-      "estimated": "2026-12-18T06:30:00",
+      "estimated": "2026-12-18T06:50:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -474,6 +474,15 @@
             "estimated": [
               null,
               "2026-12-18T06:30:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T05:01:16+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-18T06:30:00",
+              "2026-12-18T06:50:00"
             ]
           }
         }
@@ -2545,7 +2554,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "14",
+      "gate": "21",
       "check_in_text": "21-25",
       "chute_text": "26-27",
       "check_in_start": "2026-12-18T06:15:00",
@@ -2554,7 +2563,17 @@
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T05:01:16+03:30",
+          "changes": {
+            "gate": [
+              "14",
+              "21"
+            ]
+          }
+        }
+      ]
     },
     "29425": {
       "flight_number": "CPN7918",
