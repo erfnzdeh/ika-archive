@@ -1219,7 +1219,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "21-24",
+      "check_in_text": "21-22",
       "chute_text": "26",
       "check_in_start": "2026-12-18T22:00:00",
       "check_in_end": "2026-12-19T00:10:00",
@@ -1227,7 +1227,17 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T21:31:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-24",
+              "21-22"
+            ]
+          }
+        }
+      ]
     },
     "29436": {
       "flight_number": "TBN7281",
@@ -1293,7 +1303,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "25-28",
+      "check_in_text": "26-28",
       "chute_text": "28",
       "check_in_start": "2026-12-19T02:55:00",
       "check_in_end": "2026-12-19T05:05:00",
@@ -1301,7 +1311,17 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T21:31:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "25-28",
+              "26-28"
+            ]
+          }
+        }
+      ]
     },
     "29438": {
       "flight_number": "SHR5293",
