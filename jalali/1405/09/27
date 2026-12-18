@@ -3426,19 +3426,49 @@
       },
       "scheduled": "2026-12-18T19:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-18T20:07:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-17T19:20:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T20:11:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T20:07:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27895": {
       "flight_number": "MEH4187",
@@ -3457,12 +3487,15 @@
       },
       "scheduled": "2026-12-18T20:10:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-18T20:02:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -3486,6 +3519,32 @@
               {
                 "en": "MEHR AIRWAYS",
                 "fa": "مهر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T20:11:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T20:02:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -7806,8 +7865,8 @@
       "check_in_end": "2026-12-18T18:05:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T20:01:01+03:30",
+      "gone_at": "2026-12-18T20:11:01+03:30",
       "history": [
         {
           "at": "2026-12-18T16:01:04+03:30",
