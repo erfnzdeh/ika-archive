@@ -145,7 +145,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-18T01:00:00",
-      "estimated": "2026-12-18T04:00:00",
+      "estimated": "2026-12-18T05:45:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -175,6 +175,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T04:10:59+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-18T04:00:00",
+              "2026-12-18T05:45:00"
             ]
           }
         }
@@ -1924,7 +1933,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -1984,6 +1996,18 @@
             "check_in_text": [
               "31-35",
               "32-35"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T04:10:59+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
@@ -2125,7 +2149,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "41-43",
+      "check_in_text": "41-44",
       "chute_text": "20",
       "check_in_start": "2026-12-18T04:00:00",
       "check_in_end": "2026-12-18T06:00:00",
@@ -2143,6 +2167,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T04:10:59+03:30",
+          "changes": {
+            "check_in_text": [
+              "41-43",
+              "41-44"
             ]
           }
         }
@@ -2231,7 +2264,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
-      "check_in_text": "71-73",
+      "check_in_text": "72-73",
       "chute_text": "03",
       "check_in_start": "2026-12-18T04:00:00",
       "check_in_end": "2026-12-18T06:00:00",
@@ -2249,6 +2282,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T04:10:59+03:30",
+          "changes": {
+            "check_in_text": [
+              "71-73",
+              "72-73"
             ]
           }
         }
