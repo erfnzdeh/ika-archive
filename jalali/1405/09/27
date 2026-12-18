@@ -2374,8 +2374,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2435,6 +2435,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T16:41:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -6104,8 +6119,8 @@
       "check_in_end": "2026-12-18T14:30:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T16:31:01+03:30",
+      "gone_at": "2026-12-18T16:41:00+03:30",
       "history": [
         {
           "at": "2026-12-18T12:20:58+03:30",
@@ -6665,16 +6680,16 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "61-64",
+      "check_in_text": "63",
       "chute_text": "06",
       "check_in_start": "2026-12-18T14:30:00",
-      "check_in_end": "2026-12-18T16:30:00",
+      "check_in_end": "2026-12-18T16:45:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
@@ -6704,6 +6719,29 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T16:41:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "check_in_text": [
+              "61-64",
+              "63"
+            ],
+            "check_in_end": [
+              "2026-12-18T16:30:00",
+              "2026-12-18T16:45:00"
             ]
           }
         }
