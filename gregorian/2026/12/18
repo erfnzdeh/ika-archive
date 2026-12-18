@@ -1587,10 +1587,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -1670,6 +1667,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T17:31:27+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -2256,7 +2265,7 @@
       },
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "6",
+      "belt": "5",
       "first_seen": "2026-12-17T19:20:57+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -2336,6 +2345,15 @@
                 "en": "Landed",
                 "fa": "فرود آمد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T17:31:27+03:30",
+          "changes": {
+            "belt": [
+              "6",
+              "5"
             ]
           }
         }
@@ -2705,8 +2723,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2756,6 +2774,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T17:31:27+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -6494,8 +6527,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6601,6 +6634,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T17:31:27+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
@@ -6982,15 +7030,12 @@
       },
       "scheduled": "2026-12-18T17:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-18T17:21:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -7065,6 +7110,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T17:31:27+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T17:21:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -7224,7 +7295,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "21-26",
+      "check_in_text": "21-27",
       "chute_text": "26-27",
       "check_in_start": "2026-12-18T17:15:00",
       "check_in_end": "2026-12-18T19:45:00",
@@ -7274,6 +7345,15 @@
             "check_in_text": [
               "21-25",
               "21-26"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T17:31:27+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-26",
+              "21-27"
             ]
           }
         }
