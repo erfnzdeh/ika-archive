@@ -146,12 +146,15 @@
       },
       "scheduled": "2026-12-18T01:00:00",
       "estimated": "2026-12-18T07:00:00",
-      "actual": null,
+      "actual": "2026-12-18T07:12:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
@@ -193,6 +196,32 @@
             "estimated": [
               "2026-12-18T05:45:00",
               "2026-12-18T07:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T07:21:19+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T07:12:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
             ]
           }
         }
@@ -742,12 +771,15 @@
       },
       "scheduled": "2026-12-18T06:30:00",
       "estimated": "2026-12-18T07:20:00",
-      "actual": null,
+      "actual": "2026-12-18T07:20:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -770,6 +802,32 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T07:21:19+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T07:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -2535,15 +2593,12 @@
       },
       "scheduled": "2026-12-18T07:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-18T07:17:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -2632,6 +2687,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T07:21:19+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T07:17:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -2868,8 +2949,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2921,6 +3002,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T07:21:19+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -3071,7 +3167,7 @@
       },
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "21",
+      "gate": "26",
       "check_in_text": "61-63",
       "chute_text": "06",
       "check_in_start": "2026-12-18T05:45:00",
@@ -3090,6 +3186,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T07:21:19+03:30",
+          "changes": {
+            "gate": [
+              "21",
+              "26"
             ]
           }
         }
