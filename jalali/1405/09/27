@@ -2149,8 +2149,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "41-44",
-      "chute_text": "20",
+      "check_in_text": "41-45",
+      "chute_text": "20-21",
       "check_in_start": "2026-12-18T04:00:00",
       "check_in_end": "2026-12-18T06:00:00",
       "gate_end": null,
@@ -2176,6 +2176,19 @@
             "check_in_text": [
               "41-43",
               "41-44"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T04:41:03+03:30",
+          "changes": {
+            "check_in_text": [
+              "41-44",
+              "41-45"
+            ],
+            "chute_text": [
+              "20",
+              "20-21"
             ]
           }
         }
@@ -2211,7 +2224,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
-      "check_in_text": "45-48",
+      "check_in_text": "46-48",
       "chute_text": "22",
       "check_in_start": "2026-12-18T04:00:00",
       "check_in_end": "2026-12-18T06:00:00",
@@ -2229,6 +2242,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T04:41:03+03:30",
+          "changes": {
+            "check_in_text": [
+              "45-48",
+              "46-48"
             ]
           }
         }
