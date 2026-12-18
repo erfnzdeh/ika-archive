@@ -127,8 +127,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-18T20:51:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-19T03:11:04+03:30",
+      "gone_at": "2026-12-19T03:13:48+03:30",
       "history": [
         {
           "at": "2026-12-19T01:21:01+03:30",
@@ -1938,7 +1938,7 @@
       "type": "operational",
       "gate": "14",
       "check_in_text": "21-25",
-      "chute_text": "26",
+      "chute_text": "26-27",
       "check_in_start": "2026-12-19T03:15:00",
       "check_in_end": "2026-12-19T05:45:00",
       "gate_end": null,
@@ -1959,6 +1959,15 @@
             "check_in_text": [
               "21-24",
               "21-25"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T03:13:48+03:30",
+          "changes": {
+            "chute_text": [
+              "26",
+              "26-27"
             ]
           }
         }
