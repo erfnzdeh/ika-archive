@@ -1794,8 +1794,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-17T19:20:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T16:01:04+03:30",
+      "gone_at": "2026-12-18T16:10:55+03:30",
       "history": [
         {
           "at": "2026-12-18T12:28:10+03:30",
@@ -5872,15 +5872,12 @@
       },
       "scheduled": "2026-12-18T15:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-18T15:49:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -5985,6 +5982,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T16:10:55+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T15:49:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -6221,15 +6244,12 @@
       },
       "scheduled": "2026-12-18T15:35:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-18T16:09:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
@@ -6296,6 +6316,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T16:10:55+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T16:09:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -6650,7 +6696,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
-      "check_in_text": "41-44",
+      "check_in_text": "41-42",
       "chute_text": "20",
       "check_in_start": "2026-12-18T16:00:00",
       "check_in_end": "2026-12-18T18:00:00",
@@ -6668,6 +6714,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T16:10:55+03:30",
+          "changes": {
+            "check_in_text": [
+              "41-44",
+              "41-42"
             ]
           }
         }
@@ -6803,15 +6858,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "7",
-      "check_in_text": "101-103",
-      "chute_text": "01",
+      "check_in_text": "107-109",
+      "chute_text": "04",
       "check_in_start": "2026-12-18T17:00:00",
       "check_in_end": "2026-12-18T19:15:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T16:10:55+03:30",
+          "changes": {
+            "check_in_text": [
+              "101-103",
+              "107-109"
+            ],
+            "chute_text": [
+              "01",
+              "04"
+            ]
+          }
+        }
+      ]
     },
     "29433": {
       "flight_number": "IZG3020",
