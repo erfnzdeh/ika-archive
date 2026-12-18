@@ -1930,11 +1930,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "21-24",
+      "check_in_text": "21-25",
       "chute_text": "26",
       "check_in_start": "2026-12-19T03:15:00",
       "check_in_end": "2026-12-19T05:45:00",
@@ -1942,7 +1945,24 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T03:11:04+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "21-24",
+              "21-25"
+            ]
+          }
+        }
+      ]
     },
     "29440": {
       "flight_number": "IRM1101",
