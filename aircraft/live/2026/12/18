@@ -23,3 +23,4 @@
 {"at": "2026-12-18T10:41:03+03:30", "seen": [{"flight_number": "IRB9710", "registration": "EP-MDM", "type": "A306", "icao24": "73348d", "at": "2026-12-18T10:40:50+03:30"}, {"flight_number": "SHI7340", "registration": "EP-FSV", "type": "B733", "icao24": "731a76", "at": "2026-12-18T10:33:38+03:30"}]}
 {"at": "2026-12-18T10:51:06+03:30", "seen": [{"flight_number": "IRB9710", "registration": "EP-MDM", "type": "A306", "icao24": "73348d", "at": "2026-12-18T10:43:53+03:30"}]}
 {"at": "2026-12-18T11:01:22+03:30", "seen": []}
+{"at": "2026-12-18T11:11:13+03:30", "seen": [{"flight_number": "QSM2213", "registration": "EP-FQK", "type": "A306", "icao24": "731a2b", "at": "2026-12-18T11:11:09+03:30"}]}
