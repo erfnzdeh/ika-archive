@@ -5781,8 +5781,8 @@
       "check_in_end": "2026-12-18T14:00:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T15:51:01+03:30",
+      "gone_at": "2026-12-18T16:01:04+03:30",
       "history": [
         {
           "at": "2026-12-18T11:51:00+03:30",
@@ -6111,10 +6111,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "2",
-      "check_in_text": "101-104",
+      "check_in_text": "101-105",
       "chute_text": "01",
       "check_in_start": "2026-12-18T13:15:00",
-      "check_in_end": "2026-12-18T15:45:00",
+      "check_in_end": "2026-12-18T17:30:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
@@ -6187,6 +6187,19 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-18T16:01:04+03:30",
+          "changes": {
+            "check_in_text": [
+              "101-104",
+              "101-105"
+            ],
+            "check_in_end": [
+              "2026-12-18T15:45:00",
+              "2026-12-18T17:30:00"
+            ]
+          }
         }
       ]
     },
@@ -6214,8 +6227,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6270,6 +6283,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-18T16:01:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6291,15 +6319,12 @@
       },
       "scheduled": "2026-12-18T15:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-18T15:56:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
@@ -6366,6 +6391,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T16:01:04+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-18T15:56:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -6592,7 +6643,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
@@ -6604,7 +6658,20 @@
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T16:01:04+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29421": {
       "flight_number": "IRA769",
