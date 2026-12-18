@@ -5427,7 +5427,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
@@ -5439,7 +5442,20 @@
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T12:41:02+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29416": {
       "flight_number": "TBN7273",
