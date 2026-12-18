@@ -202,7 +202,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-19T03:05:00",
-      "estimated": "2026-12-19T04:50:00",
+      "estimated": "2026-12-19T05:20:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -215,7 +215,17 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T23:21:00+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-19T04:50:00",
+              "2026-12-19T05:20:00"
+            ]
+          }
+        }
+      ]
     },
     "27912": {
       "flight_number": "IRM050",
@@ -233,7 +243,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-19T03:20:00",
-      "estimated": "2026-12-19T04:50:00",
+      "estimated": "2026-12-19T05:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -246,7 +256,17 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T23:21:00+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-19T04:50:00",
+              "2026-12-19T05:30:00"
+            ]
+          }
+        }
+      ]
     },
     "27913": {
       "flight_number": "IRA768",
@@ -295,11 +315,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-19T04:30:00",
-      "estimated": null,
+      "estimated": "2026-12-19T05:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -308,7 +328,27 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T23:21:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-19T05:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27915": {
       "flight_number": "IRM076",
@@ -326,11 +366,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-19T05:30:00",
-      "estimated": null,
+      "estimated": "2026-12-19T07:20:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -339,7 +379,27 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T23:21:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-19T07:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27916": {
       "flight_number": "IRB9703",
@@ -2034,22 +2094,50 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "9",
-      "check_in_text": "101-103",
-      "chute_text": "01",
+      "gate": null,
+      "check_in_text": null,
+      "chute_text": null,
       "check_in_start": "2026-12-19T11:45:00",
       "check_in_end": "2026-12-19T13:45:00",
       "gate_end": null,
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T23:21:00+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "gate": [
+              "9",
+              null
+            ],
+            "check_in_text": [
+              "101-103",
+              null
+            ],
+            "chute_text": [
+              "01",
+              null
+            ]
+          }
+        }
+      ]
     },
     "29466": {
       "flight_number": "TBN7265",
