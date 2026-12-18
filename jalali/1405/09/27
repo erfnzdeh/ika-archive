@@ -1928,7 +1928,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "31-35",
+      "check_in_text": "32-35",
       "chute_text": "23-24",
       "check_in_start": "2026-12-18T04:10:00",
       "check_in_end": "2026-12-18T06:40:00",
@@ -1975,6 +1975,15 @@
             "check_in_end": [
               "2026-12-18T05:40:00",
               "2026-12-18T06:40:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T04:01:05+03:30",
+          "changes": {
+            "check_in_text": [
+              "31-35",
+              "32-35"
             ]
           }
         }
@@ -2109,7 +2118,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -2121,7 +2133,20 @@
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T04:01:05+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29401": {
       "flight_number": "IRM1101",
@@ -2146,7 +2171,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
@@ -2158,7 +2186,20 @@
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T04:01:05+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29402": {
       "flight_number": "SHI7340",
@@ -2183,7 +2224,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -2195,7 +2239,20 @@
       "first_seen": "2026-12-17T19:31:09+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T04:01:05+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29403": {
       "flight_number": "IRM071",
