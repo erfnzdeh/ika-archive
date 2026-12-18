@@ -10,3 +10,4 @@
 {"at": "2026-12-18T07:41:05+03:30", "seen": [{"flight_number": "IRA719", "registration": "EP-IJC", "type": "A332", "icao24": "732543", "at": "2026-12-18T07:39:06+03:30"}, {"flight_number": "IRM098", "registration": "EP-MTA", "type": "B772", "icao24": "733681", "at": "2026-12-18T07:27:54+03:30"}]}
 {"at": "2026-12-18T07:51:10+03:30", "seen": []}
 {"at": "2026-12-18T08:31:14+03:30", "seen": [{"flight_number": "IRA719", "registration": "EP-IJC", "type": "A332", "icao24": "732543", "at": "2026-12-18T08:30:49+03:30"}, {"flight_number": "SHI7340", "registration": "EP-FSV", "type": "B733", "icao24": "731a76", "at": "2026-12-18T08:31:10+03:30"}]}
+{"at": "2026-12-18T08:41:04+03:30", "seen": [{"flight_number": "IRA719", "registration": "EP-IJC", "type": "A332", "icao24": "732543", "at": "2026-12-18T08:40:25+03:30"}, {"flight_number": "SHI7340", "registration": "EP-FSV", "type": "B733", "icao24": "731a76", "at": "2026-12-18T08:39:15+03:30"}]}

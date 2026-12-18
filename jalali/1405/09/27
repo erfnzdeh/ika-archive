@@ -527,8 +527,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-17T19:20:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T08:31:09+03:30",
+      "gone_at": "2026-12-18T08:41:00+03:30",
       "history": [
         {
           "at": "2026-12-17T23:11:03+03:30",
@@ -779,8 +779,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-17T19:20:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T08:31:09+03:30",
+      "gone_at": "2026-12-18T08:41:00+03:30",
       "history": [
         {
           "at": "2026-12-18T00:01:05+03:30",
@@ -3247,8 +3247,8 @@
       "check_in_end": "2026-12-18T06:30:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T08:31:09+03:30",
+      "gone_at": "2026-12-18T08:41:00+03:30",
       "history": [
         {
           "at": "2026-12-18T04:31:15+03:30",
