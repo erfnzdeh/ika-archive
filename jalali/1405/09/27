@@ -1464,7 +1464,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "6",
       "first_seen": "2026-12-17T19:20:57+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -1485,6 +1485,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-18T10:51:01+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              "6"
             ]
           }
         }
@@ -2540,8 +2549,8 @@
       "check_in_end": "2026-12-18T06:40:00",
       "gate_end": null,
       "first_seen": "2026-12-17T19:31:09+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-18T10:40:59+03:30",
+      "gone_at": "2026-12-18T10:51:01+03:30",
       "history": [
         {
           "at": "2026-12-18T00:50:56+03:30",
