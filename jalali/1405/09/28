@@ -1576,8 +1576,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1645,6 +1645,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-19T13:41:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1705,7 +1720,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-19T13:35:00",
-      "estimated": "2026-12-19T15:35:00",
+      "estimated": "2026-12-19T16:35:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1744,6 +1759,15 @@
             "estimated": [
               "2026-12-19T16:00:00",
               "2026-12-19T15:35:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T13:41:02+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-19T15:35:00",
+              "2026-12-19T16:35:00"
             ]
           }
         }
@@ -1802,14 +1826,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T13:41:02+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27922": {
       "flight_number": "CPN7950",
