@@ -1664,7 +1664,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-19T12:55:00",
-      "estimated": "2026-12-19T13:25:00",
+      "estimated": "2026-12-19T15:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1677,7 +1677,17 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T13:31:12+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-19T13:25:00",
+              "2026-12-19T15:30:00"
+            ]
+          }
+        }
+      ]
     },
     "27938": {
       "flight_number": "SHI7387",
