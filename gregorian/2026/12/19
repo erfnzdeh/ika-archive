@@ -1406,20 +1406,50 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-19T12:00:00",
-      "estimated": null,
+      "estimated": "2026-12-19T11:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Early",
+        "fa": "زودتر"
       },
-      "remark": null,
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T10:41:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-19T11:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27918": {
       "flight_number": "TBN7282",
@@ -3832,8 +3862,8 @@
       "check_in_end": "2026-12-19T08:25:00",
       "gate_end": null,
       "first_seen": "2026-12-18T20:51:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-19T10:31:03+03:30",
+      "gone_at": "2026-12-19T10:41:00+03:30",
       "history": [
         {
           "at": "2026-12-19T06:21:04+03:30",
@@ -4174,15 +4204,12 @@
       },
       "scheduled": "2026-12-19T10:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-19T10:37:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -4236,6 +4263,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-19T10:41:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-19T10:37:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -4257,15 +4310,12 @@
       },
       "scheduled": "2026-12-19T10:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-19T10:32:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -4302,6 +4352,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T10:41:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-19T10:32:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
