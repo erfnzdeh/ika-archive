@@ -1778,8 +1778,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1822,6 +1822,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-19T16:01:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1841,7 +1856,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-19T13:35:00",
-      "estimated": "2026-12-19T16:35:00",
+      "estimated": "2026-12-19T16:20:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1891,6 +1906,15 @@
               "2026-12-19T16:35:00"
             ]
           }
+        },
+        {
+          "at": "2026-12-19T16:01:02+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-19T16:35:00",
+              "2026-12-19T16:20:00"
+            ]
+          }
         }
       ]
     },
@@ -1921,8 +1945,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-18T20:51:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-19T15:51:00+03:30",
+      "gone_at": "2026-12-19T16:01:02+03:30",
       "history": [
         {
           "at": "2026-12-19T13:51:03+03:30",
@@ -2403,11 +2427,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-19T16:15:00",
-      "estimated": null,
+      "estimated": "2026-12-19T16:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2416,7 +2440,27 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T16:01:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-19T16:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27925": {
       "flight_number": "IRM099",
@@ -2492,20 +2536,50 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-19T17:00:00",
-      "estimated": null,
+      "estimated": "2026-12-19T16:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Early",
+        "fa": "زودتر"
       },
-      "remark": null,
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T16:01:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-19T16:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27927": {
       "flight_number": "IRB9711",
@@ -5886,15 +5960,12 @@
       },
       "scheduled": "2026-12-19T15:55:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-19T15:53:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -5972,6 +6043,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-19T16:01:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-19T15:53:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -5999,8 +6096,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6040,6 +6137,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-19T16:01:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6064,7 +6176,7 @@
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
-        "fa": "به‌ موقع"
+        "fa": "تاخیر دارد"
       },
       "remark": {
         "en": "Check-in Gate",
@@ -6119,6 +6231,21 @@
             "check_in_end": [
               "2026-12-19T15:20:00",
               "2026-12-19T15:40:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T16:01:02+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "On Time",
+                "fa": "تاخیر دارد"
+              }
             ]
           }
         }
