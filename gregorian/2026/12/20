@@ -655,11 +655,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "4",
+      "belt": "2",
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T21:51:02+03:30",
+          "changes": {
+            "belt": [
+              "4",
+              "2"
+            ]
+          }
+        }
+      ]
     },
     "27965": {
       "flight_number": "SHI7341",
