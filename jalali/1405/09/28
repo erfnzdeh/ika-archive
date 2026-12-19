@@ -335,7 +335,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-19T01:15:00",
-      "estimated": "2026-12-19T05:00:00",
+      "estimated": "2026-12-19T06:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -348,7 +348,17 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T05:01:00+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-19T05:00:00",
+              "2026-12-19T06:30:00"
+            ]
+          }
+        }
+      ]
     },
     "27909": {
       "flight_number": "SHR5290",
@@ -764,14 +774,14 @@
       },
       "scheduled": "2026-12-19T04:30:00",
       "estimated": "2026-12-19T05:00:00",
-      "actual": null,
+      "actual": "2026-12-19T04:53:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -807,6 +817,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T05:01:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-19T04:53:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -2288,7 +2327,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
@@ -2300,7 +2342,20 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T05:01:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29461": {
       "flight_number": "IRA5329",
@@ -2325,7 +2380,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -2337,7 +2395,20 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T05:01:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29442": {
       "flight_number": "QSM2213",
