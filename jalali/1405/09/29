@@ -27,8 +27,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T02:31:01+03:30",
+      "gone_at": "2026-12-20T02:41:00+03:30",
       "history": [
         {
           "at": "2026-12-20T01:10:59+03:30",
@@ -178,8 +178,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T02:31:01+03:30",
+      "gone_at": "2026-12-20T02:41:00+03:30",
       "history": [
         {
           "at": "2026-12-20T00:01:00+03:30",
@@ -1441,7 +1441,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "11-14",
+      "check_in_text": "11,13-14",
       "chute_text": "29",
       "check_in_start": "2026-12-20T02:15:00",
       "check_in_end": "2026-12-20T04:45:00",
@@ -1494,6 +1494,15 @@
             "check_in_text": [
               "11-13",
               "11-14"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T02:41:00+03:30",
+          "changes": {
+            "check_in_text": [
+              "11-14",
+              "11,13-14"
             ]
           }
         }
