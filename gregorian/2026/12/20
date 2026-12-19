@@ -1286,15 +1286,37 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "41-44",
-      "chute_text": "20",
-      "check_in_start": "2026-12-19T07:30:00",
-      "check_in_end": "2026-12-19T09:45:00",
+      "check_in_text": "65-68",
+      "chute_text": "07",
+      "check_in_start": "2026-12-20T03:45:00",
+      "check_in_end": "2026-12-20T06:00:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T19:50:59+03:30",
+          "changes": {
+            "check_in_text": [
+              "41-44",
+              "65-68"
+            ],
+            "chute_text": [
+              "20",
+              "07"
+            ],
+            "check_in_start": [
+              "2026-12-19T07:30:00",
+              "2026-12-20T03:45:00"
+            ],
+            "check_in_end": [
+              "2026-12-19T09:45:00",
+              "2026-12-20T06:00:00"
+            ]
+          }
+        }
+      ]
     },
     "29475": {
       "flight_number": "IRM1101",
