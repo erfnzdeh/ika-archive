@@ -3968,10 +3968,10 @@
       },
       "scheduled": "2026-12-19T09:45:00",
       "estimated": null,
-      "actual": "2026-12-19T10:15:00",
+      "actual": null,
       "dispatch_status": {
-        "en": "Departed",
-        "fa": "پرواز کرد"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -4077,6 +4077,25 @@
               null
             ]
           }
+        },
+        {
+          "at": "2026-12-19T11:21:01+03:30",
+          "changes": {
+            "actual": [
+              "2026-12-19T10:15:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4113,8 +4132,8 @@
       "check_in_end": "2026-12-19T09:15:00",
       "gate_end": null,
       "first_seen": "2026-12-18T20:51:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-19T11:11:01+03:30",
+      "gone_at": "2026-12-19T11:21:01+03:30",
       "history": [
         {
           "at": "2026-12-19T07:11:01+03:30",
