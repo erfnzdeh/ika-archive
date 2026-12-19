@@ -1891,8 +1891,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-18T20:51:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-19T17:51:18+03:30",
+      "gone_at": "2026-12-19T18:01:02+03:30",
       "history": [
         {
           "at": "2026-12-19T11:51:01+03:30",
@@ -2525,10 +2525,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -2623,6 +2620,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T18:01:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -2926,10 +2935,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -2990,6 +2996,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T18:01:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -3132,11 +3150,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-19T18:00:00",
-      "estimated": null,
+      "estimated": "2026-12-19T18:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3145,7 +3163,27 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T18:01:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-19T18:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27941": {
       "flight_number": "QSM2236",
@@ -7169,7 +7207,7 @@
       "type": "operational",
       "gate": "26",
       "check_in_text": "34-38",
-      "chute_text": "25",
+      "chute_text": "24",
       "check_in_start": "2026-12-19T17:30:00",
       "check_in_end": "2026-12-19T19:40:00",
       "gate_end": null,
@@ -7195,6 +7233,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T18:01:02+03:30",
+          "changes": {
+            "chute_text": [
+              "25",
+              "24"
             ]
           }
         }
