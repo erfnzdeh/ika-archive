@@ -3892,8 +3892,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-18T20:51:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-19T23:21:00+03:30",
+      "gone_at": "2026-12-19T23:31:02+03:30",
       "history": [
         {
           "at": "2026-12-19T22:01:02+03:30",
@@ -4035,8 +4035,8 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -4045,7 +4045,23 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T23:31:02+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27945": {
       "flight_number": "IZG3021",
