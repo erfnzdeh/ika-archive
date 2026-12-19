@@ -1558,11 +1558,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-19T13:35:00",
-      "estimated": null,
+      "estimated": "2026-12-19T16:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1571,7 +1571,27 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T11:51:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-19T16:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27920": {
       "flight_number": "IRB9799",
