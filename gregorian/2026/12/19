@@ -2659,10 +2659,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -2766,6 +2763,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-19T18:11:13+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -2796,8 +2805,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-18T20:51:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-19T18:01:02+03:30",
+      "gone_at": "2026-12-19T18:11:13+03:30",
       "history": [
         {
           "at": "2026-12-19T16:01:02+03:30",
@@ -3087,8 +3096,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3128,6 +3137,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T18:11:13+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -3201,23 +3225,47 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-19T18:30:00",
-      "estimated": "2026-12-19T18:00:00",
+      "estimated": "2026-12-19T18:45:00",
       "actual": null,
       "dispatch_status": {
-        "en": "Early",
-        "fa": "زودتر"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
-      "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T18:11:13+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-19T18:00:00",
+              "2026-12-19T18:45:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              null
+            ]
+          }
+        }
+      ]
     },
     "27942": {
       "flight_number": "SHI7303",
@@ -7206,7 +7254,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "34-38",
+      "check_in_text": "33-38",
       "chute_text": "24",
       "check_in_start": "2026-12-19T17:30:00",
       "check_in_end": "2026-12-19T19:40:00",
@@ -7242,6 +7290,15 @@
             "chute_text": [
               "25",
               "24"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T18:11:13+03:30",
+          "changes": {
+            "check_in_text": [
+              "34-38",
+              "33-38"
             ]
           }
         }
