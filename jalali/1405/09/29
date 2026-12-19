@@ -1161,8 +1161,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "71-73",
-      "chute_text": "03",
+      "check_in_text": "11-13",
+      "chute_text": "29",
       "check_in_start": "2026-12-20T02:15:00",
       "check_in_end": "2026-12-20T04:45:00",
       "gate_end": null,
@@ -1180,6 +1180,19 @@
             "iata_code": [
               "IRI836",
               "IR836"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T20:31:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "71-73",
+              "11-13"
+            ],
+            "chute_text": [
+              "03",
+              "29"
             ]
           }
         }
@@ -1212,15 +1225,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
-      "check_in_text": "32-35",
-      "chute_text": "23",
+      "check_in_text": "55-58",
+      "chute_text": "10",
       "check_in_start": "2026-12-20T02:50:00",
       "check_in_end": "2026-12-20T05:05:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T20:31:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "32-35",
+              "55-58"
+            ],
+            "chute_text": [
+              "23",
+              "10"
+            ]
+          }
+        }
+      ]
     },
     "29473": {
       "flight_number": "IRA719",
@@ -1249,15 +1276,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "11-14",
-      "chute_text": "29",
+      "check_in_text": "32-35",
+      "chute_text": "23",
       "check_in_start": "2026-12-20T03:15:00",
       "check_in_end": "2026-12-20T05:45:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T20:31:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "11-14",
+              "32-35"
+            ],
+            "chute_text": [
+              "29",
+              "23"
+            ]
+          }
+        }
+      ]
     },
     "29474": {
       "flight_number": "VRH6817",
@@ -1286,8 +1327,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "65-68",
-      "chute_text": "07",
+      "check_in_text": "71-74",
+      "chute_text": "03",
       "check_in_start": "2026-12-20T03:45:00",
       "check_in_end": "2026-12-20T06:00:00",
       "gate_end": null,
@@ -1313,6 +1354,19 @@
             "check_in_end": [
               "2026-12-19T09:45:00",
               "2026-12-20T06:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T20:31:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "65-68",
+              "71-74"
+            ],
+            "chute_text": [
+              "07",
+              "03"
             ]
           }
         }
@@ -1567,15 +1621,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "32-35",
-      "chute_text": "23",
+      "check_in_text": "65-68",
+      "chute_text": "07",
       "check_in_start": "2026-12-20T05:45:00",
       "check_in_end": "2026-12-20T07:45:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T20:31:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "32-35",
+              "65-68"
+            ],
+            "chute_text": [
+              "23",
+              "07"
+            ]
+          }
+        }
+      ]
     },
     "29482": {
       "flight_number": "CPN7951",
@@ -1604,15 +1672,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
-      "check_in_text": "71-73",
-      "chute_text": "03",
+      "check_in_text": "11-13",
+      "chute_text": "29",
       "check_in_start": "2026-12-20T06:00:00",
       "check_in_end": "2026-12-20T08:15:00",
       "gate_end": null,
       "first_seen": "2026-12-19T19:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T20:31:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "71-73",
+              "11-13"
+            ],
+            "chute_text": [
+              "03",
+              "29"
+            ]
+          }
+        }
+      ]
     },
     "29483": {
       "flight_number": "IRB9710",
