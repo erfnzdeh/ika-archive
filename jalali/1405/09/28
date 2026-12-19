@@ -1930,7 +1930,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
-      "check_in_text": "71-74",
+      "check_in_text": "71-75",
       "chute_text": "03",
       "check_in_start": "2026-12-19T03:15:00",
       "check_in_end": "2026-12-19T05:15:00",
@@ -1948,6 +1948,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T04:01:03+03:30",
+          "changes": {
+            "check_in_text": [
+              "71-74",
+              "71-75"
             ]
           }
         }
@@ -2095,7 +2104,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
@@ -2107,7 +2119,20 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T04:01:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29459": {
       "flight_number": "QSM2237",
