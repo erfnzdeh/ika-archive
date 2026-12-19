@@ -1772,12 +1772,15 @@
       },
       "scheduled": "2026-12-19T12:55:00",
       "estimated": "2026-12-19T15:30:00",
-      "actual": null,
+      "actual": "2026-12-19T15:40:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -1791,6 +1794,32 @@
             "estimated": [
               "2026-12-19T13:25:00",
               "2026-12-19T15:30:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T15:41:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-19T15:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
             ]
           }
         }
