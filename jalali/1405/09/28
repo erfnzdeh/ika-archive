@@ -1378,8 +1378,8 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1388,7 +1388,23 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T12:11:18+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27937": {
       "flight_number": "AXV9201",
@@ -1573,7 +1589,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-19T13:35:00",
-      "estimated": "2026-12-19T16:00:00",
+      "estimated": "2026-12-19T15:35:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1603,6 +1619,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T12:11:18+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-19T16:00:00",
+              "2026-12-19T15:35:00"
             ]
           }
         }
@@ -4499,8 +4524,8 @@
       "check_in_end": "2026-12-19T10:20:00",
       "gate_end": null,
       "first_seen": "2026-12-18T20:51:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-19T12:00:59+03:30",
+      "gone_at": "2026-12-19T12:11:18+03:30",
       "history": [
         {
           "at": "2026-12-19T08:11:01+03:30",
