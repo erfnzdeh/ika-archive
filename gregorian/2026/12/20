@@ -373,7 +373,7 @@
       "history": []
     },
     "27957": {
-      "flight_number": "IRI837",
+      "flight_number": "IRA837",
       "iata_code": "IR837",
       "airline": {
         "en": "IRAN AIR",
@@ -401,7 +401,17 @@
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T19:01:02+03:30",
+          "changes": {
+            "flight_number": [
+              "IRI837",
+              "IRA837"
+            ]
+          }
+        }
+      ]
     },
     "27958": {
       "flight_number": "IRB9741",
@@ -1032,8 +1042,8 @@
       "history": []
     },
     "29471": {
-      "flight_number": "IR836",
-      "iata_code": "IRI836",
+      "flight_number": "IRA836",
+      "iata_code": "IR836",
       "airline": {
         "en": "IRAN AIR",
         "fa": "ایران ایر"
@@ -1066,7 +1076,21 @@
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T19:01:02+03:30",
+          "changes": {
+            "flight_number": [
+              "IR836",
+              "IRA836"
+            ],
+            "iata_code": [
+              "IRI836",
+              "IR836"
+            ]
+          }
+        }
+      ]
     },
     "29472": {
       "flight_number": "TBN7281",
