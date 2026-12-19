@@ -444,6 +444,37 @@
       "gone_at": null,
       "history": []
     },
+    "27959": {
+      "flight_number": "CPN7950",
+      "iata_code": "CPN7950",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-20T13:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-19T19:31:02+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "27960": {
       "flight_number": "TBN7282",
       "iata_code": "HH7282",
@@ -816,6 +847,37 @@
       "gone_at": null,
       "history": []
     },
+    "27982": {
+      "flight_number": "CPN7919",
+      "iata_code": "CPN7919",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-20T20:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-19T19:31:02+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "27983": {
       "flight_number": "MRJ4802",
       "iata_code": "JI4802",
@@ -905,6 +967,37 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-19T18:51:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "27972": {
+      "flight_number": "CPN7952",
+      "iata_code": "CPN7952",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-20T22:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "5",
+      "first_seen": "2026-12-19T19:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -1462,6 +1555,43 @@
       "gone_at": null,
       "history": []
     },
+    "29482": {
+      "flight_number": "CPN7951",
+      "iata_code": "CPN7951",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-20T09:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "24",
+      "check_in_text": "71-73",
+      "chute_text": "03",
+      "check_in_start": "2026-12-20T06:00:00",
+      "check_in_end": "2026-12-20T08:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-19T19:31:02+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "29483": {
       "flight_number": "IRB9710",
       "iata_code": "B99710",
@@ -1532,6 +1662,43 @@
       "check_in_end": "2026-12-20T08:25:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29499": {
+      "flight_number": "CPN7918",
+      "iata_code": "CPN7918",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-20T10:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "2",
+      "check_in_text": "127-129",
+      "chute_text": "11",
+      "check_in_start": "2026-12-20T07:00:00",
+      "check_in_end": "2026-12-20T09:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-19T19:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -1717,6 +1884,43 @@
       "check_in_end": "2026-12-20T13:30:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29502": {
+      "flight_number": "CPN7900",
+      "iata_code": "CPN7900",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-20T14:45:00",
+      "estimated": "2026-12-20T15:15:00",
+      "actual": null,
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "3",
+      "check_in_text": "127-129",
+      "chute_text": "12",
+      "check_in_start": "2026-12-20T11:45:00",
+      "check_in_end": "2026-12-20T14:00:00",
+      "gate_end": null,
+      "first_seen": "2026-12-19T19:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -2013,6 +2217,43 @@
       "check_in_end": "2026-12-20T18:00:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29492": {
+      "flight_number": "CPN7953",
+      "iata_code": "CPN7953",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-20T19:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "22",
+      "check_in_text": "71-73",
+      "chute_text": "03",
+      "check_in_start": "2026-12-20T16:05:00",
+      "check_in_end": "2026-12-20T18:20:00",
+      "gate_end": null,
+      "first_seen": "2026-12-19T19:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
