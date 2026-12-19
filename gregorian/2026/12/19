@@ -3039,12 +3039,15 @@
       },
       "scheduled": "2026-12-19T17:45:00",
       "estimated": "2026-12-19T18:10:00",
-      "actual": null,
+      "actual": "2026-12-19T18:20:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -3067,6 +3070,32 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-19T18:21:10+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-19T18:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -7327,11 +7356,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "46-48",
+      "check_in_text": "44-48",
       "chute_text": "22",
       "check_in_start": "2026-12-19T18:20:00",
       "check_in_end": "2026-12-19T20:20:00",
@@ -7339,7 +7371,24 @@
       "first_seen": "2026-12-18T20:51:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-19T18:21:10+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "46-48",
+              "44-48"
+            ]
+          }
+        }
+      ]
     }
   }
 }
