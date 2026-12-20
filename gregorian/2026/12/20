@@ -117,14 +117,14 @@
       },
       "scheduled": "2026-12-20T01:10:00",
       "estimated": "2026-12-20T04:15:00",
-      "actual": null,
+      "actual": "2026-12-20T04:22:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -169,6 +169,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T04:31:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-20T04:22:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -1119,6 +1148,37 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-19T18:51:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "27980": {
+      "flight_number": "QSM2236",
+      "iata_code": "QB2236",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-20T18:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "2",
+      "first_seen": "2026-12-20T04:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -2118,6 +2178,43 @@
           }
         }
       ]
+    },
+    "29497": {
+      "flight_number": "QSM2237",
+      "iata_code": "QB2237",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-20T07:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "1",
+      "check_in_text": "101-104",
+      "chute_text": "01",
+      "check_in_start": "2026-12-20T04:45:00",
+      "check_in_end": "2026-12-20T06:45:00",
+      "gate_end": null,
+      "first_seen": "2026-12-20T04:31:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     },
     "29479": {
       "flight_number": "TBN7231",
