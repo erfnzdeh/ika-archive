@@ -414,8 +414,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T06:51:01+03:30",
+      "gone_at": "2026-12-20T07:01:02+03:30",
       "history": [
         {
           "at": "2026-12-19T22:31:01+03:30",
@@ -2762,10 +2762,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
-      "check_in_text": "75-78",
+      "check_in_text": "76",
       "chute_text": "05",
       "check_in_start": "2026-12-20T04:15:00",
-      "check_in_end": "2026-12-20T06:30:00",
+      "check_in_end": "2026-12-20T07:00:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
@@ -2819,6 +2819,19 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T07:01:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "75-78",
+              "76"
+            ],
+            "check_in_end": [
+              "2026-12-20T06:30:00",
+              "2026-12-20T07:00:00"
             ]
           }
         }
@@ -3290,7 +3303,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "2",
@@ -3302,7 +3318,20 @@
       "first_seen": "2026-12-19T19:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T07:01:02+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29484": {
       "flight_number": "VRH6846",
