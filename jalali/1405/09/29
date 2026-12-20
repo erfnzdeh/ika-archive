@@ -3211,8 +3211,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T23:11:23+03:30",
+      "gone_at": "2026-12-20T23:21:03+03:30",
       "history": [
         {
           "at": "2026-12-20T20:01:01+03:30",
@@ -3706,7 +3706,7 @@
       },
       "remark": {
         "en": "Landed",
-        "fa": "فرود آمد"
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3755,6 +3755,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-20T23:21:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Landed",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3780,14 +3795,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T23:21:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27984": {
       "flight_number": "VRH6814",
