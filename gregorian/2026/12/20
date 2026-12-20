@@ -122,7 +122,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -155,6 +158,18 @@
             "estimated": [
               "2026-12-20T04:00:00",
               "2026-12-20T04:15:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T04:21:12+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
             ]
           }
         }
@@ -320,7 +335,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-20T01:30:00",
-      "estimated": "2026-12-20T05:00:00",
+      "estimated": "2026-12-20T05:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -352,6 +367,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-20T04:21:12+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-20T05:00:00",
+              "2026-12-20T05:30:00"
+            ]
+          }
         }
       ]
     },
@@ -378,8 +402,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -432,6 +456,21 @@
               "5"
             ]
           }
+        },
+        {
+          "at": "2026-12-20T04:21:12+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -482,11 +521,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-20T05:30:00",
-      "estimated": null,
+      "estimated": "2026-12-20T07:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -495,7 +534,27 @@
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T04:21:12+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-20T07:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27951": {
       "flight_number": "IRM078",
@@ -513,11 +572,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-20T07:05:00",
-      "estimated": null,
+      "estimated": "2026-12-20T07:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -526,7 +585,27 @@
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T04:21:12+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-20T07:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27953": {
       "flight_number": "VRH6818",
@@ -1431,8 +1510,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1478,6 +1557,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T04:21:12+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -1995,7 +2089,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
@@ -2007,7 +2104,20 @@
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T04:21:12+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29479": {
       "flight_number": "TBN7231",
