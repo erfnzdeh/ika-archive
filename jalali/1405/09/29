@@ -1029,8 +1029,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T12:41:02+03:30",
+      "gone_at": "2026-12-20T12:51:04+03:30",
       "history": [
         {
           "at": "2026-12-20T11:11:00+03:30",
@@ -1144,8 +1144,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T12:41:02+03:30",
+      "gone_at": "2026-12-20T12:51:04+03:30",
       "history": [
         {
           "at": "2026-12-20T11:20:58+03:30",
@@ -1428,11 +1428,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-20T12:15:00",
-      "estimated": null,
+      "estimated": "2026-12-20T13:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1448,6 +1448,25 @@
             "flight_number": [
               "IRI837",
               "IRA837"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T12:51:04+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-20T13:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
             ]
           }
         }
@@ -1470,14 +1489,14 @@
       },
       "scheduled": "2026-12-20T12:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-20T12:45:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1494,6 +1513,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T12:51:04+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-20T12:45:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -4456,15 +4504,12 @@
       },
       "scheduled": "2026-12-20T11:50:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-20T12:46:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
@@ -4531,6 +4576,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T12:51:04+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-20T12:46:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -5028,7 +5099,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
@@ -5040,7 +5114,20 @@
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T12:51:04+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29504": {
       "flight_number": "MEH4180",
@@ -5065,7 +5152,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -5077,7 +5167,20 @@
       "first_seen": "2026-12-20T10:31:12+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T12:51:04+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29488": {
       "flight_number": "IRB9700",
@@ -5143,7 +5246,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
-      "check_in_text": "123-126",
+      "check_in_text": "123-125",
       "chute_text": "06",
       "check_in_start": "2026-12-20T13:00:00",
       "check_in_end": "2026-12-20T15:00:00",
@@ -5151,7 +5254,17 @@
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T12:51:04+03:30",
+          "changes": {
+            "check_in_text": [
+              "123-126",
+              "123-125"
+            ]
+          }
+        }
+      ]
     },
     "29489": {
       "flight_number": "IRB9724",
