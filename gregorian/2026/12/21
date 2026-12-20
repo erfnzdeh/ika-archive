@@ -202,11 +202,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-21T09:45:00",
-      "estimated": null,
+      "estimated": "2026-12-21T11:45:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -215,7 +215,27 @@
       "first_seen": "2026-12-20T21:51:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T22:01:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-21T11:45:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27992": {
       "flight_number": "CPN7950",
@@ -1011,11 +1031,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-21T04:15:00",
-      "estimated": null,
+      "estimated": "2026-12-21T06:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1029,7 +1049,27 @@
       "first_seen": "2026-12-20T21:51:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T22:01:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-21T06:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29509": {
       "flight_number": "MRJ4879",
