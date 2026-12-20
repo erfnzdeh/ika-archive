@@ -1019,14 +1019,14 @@
       },
       "scheduled": "2026-12-20T10:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-20T11:13:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1043,6 +1043,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T11:20:58+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-20T11:13:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -1066,19 +1095,49 @@
       },
       "scheduled": "2026-12-20T11:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-20T11:19:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T11:20:58+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-20T11:19:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27956": {
       "flight_number": "TBN7232",
@@ -4228,8 +4287,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4237,7 +4296,7 @@
       "check_in_text": "11-15",
       "chute_text": "29",
       "check_in_start": "2026-12-20T09:10:00",
-      "check_in_end": "2026-12-20T11:10:00",
+      "check_in_end": "2026-12-20T11:30:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
@@ -4276,6 +4335,25 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T11:20:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_end": [
+              "2026-12-20T11:10:00",
+              "2026-12-20T11:30:00"
             ]
           }
         }
