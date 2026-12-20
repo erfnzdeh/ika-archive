@@ -1025,8 +1025,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1090,6 +1090,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-20T12:01:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1116,8 +1131,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1166,6 +1181,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-20T12:01:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1185,11 +1215,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-20T11:45:00",
-      "estimated": null,
+      "estimated": "2026-12-20T12:20:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1198,7 +1228,27 @@
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T12:01:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-20T12:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27977": {
       "flight_number": "AXV9201",
