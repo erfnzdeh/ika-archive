@@ -1463,8 +1463,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T14:31:00+03:30",
+      "gone_at": "2026-12-20T14:41:00+03:30",
       "history": [
         {
           "at": "2026-12-19T19:01:02+03:30",
@@ -5260,7 +5260,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-20T14:15:00",
-      "estimated": null,
+      "estimated": "2026-12-20T16:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -5327,6 +5327,15 @@
               "2026-12-20T14:40:00"
             ]
           }
+        },
+        {
+          "at": "2026-12-20T14:41:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-20T16:30:00"
+            ]
+          }
         }
       ]
     },
@@ -5354,8 +5363,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5392,6 +5401,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T14:41:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
