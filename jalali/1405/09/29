@@ -2402,8 +2402,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T18:21:00+03:30",
+      "gone_at": "2026-12-20T18:30:58+03:30",
       "history": [
         {
           "at": "2026-12-19T21:51:02+03:30",
@@ -2806,19 +2806,49 @@
       },
       "scheduled": "2026-12-20T18:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-20T18:26:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-20T04:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T18:30:58+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-20T18:26:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27981": {
       "flight_number": "IRA5328",
@@ -6904,8 +6934,8 @@
       "check_in_end": "2026-12-20T16:30:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T18:21:00+03:30",
+      "gone_at": "2026-12-20T18:30:58+03:30",
       "history": [
         {
           "at": "2026-12-20T14:31:00+03:30",
@@ -7160,8 +7190,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7198,6 +7228,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T18:30:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
