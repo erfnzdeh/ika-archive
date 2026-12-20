@@ -1240,8 +1240,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1309,6 +1309,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-20T13:01:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1339,8 +1354,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-19T18:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T12:51:04+03:30",
+      "gone_at": "2026-12-20T13:01:03+03:30",
       "history": [
         {
           "at": "2026-12-20T11:31:00+03:30",
@@ -1684,8 +1699,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-20T10:31:12+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T12:51:04+03:30",
+      "gone_at": "2026-12-20T13:01:03+03:30",
       "history": []
     },
     "27962": {
@@ -4078,7 +4093,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
@@ -4163,6 +4181,18 @@
                 "fa": "پذیرش گیت خروج"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T13:01:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
@@ -4625,15 +4655,12 @@
       },
       "scheduled": "2026-12-20T12:25:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-20T12:51:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -4743,6 +4770,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T13:01:03+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-20T12:51:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -5025,7 +5078,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "7",
@@ -5071,6 +5127,18 @@
             "check_in_end": [
               "2026-12-20T14:00:00",
               "2026-12-20T15:15:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T13:01:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
@@ -5165,8 +5233,8 @@
       "check_in_end": "2026-12-20T14:50:00",
       "gate_end": null,
       "first_seen": "2026-12-20T10:31:12+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T12:51:04+03:30",
+      "gone_at": "2026-12-20T13:01:03+03:30",
       "history": [
         {
           "at": "2026-12-20T12:51:04+03:30",
@@ -5205,11 +5273,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "21-24",
+      "check_in_text": "21-23",
       "chute_text": "26",
       "check_in_start": "2026-12-20T13:00:00",
       "check_in_end": "2026-12-20T15:10:00",
@@ -5217,7 +5288,24 @@
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T13:01:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "21-24",
+              "21-23"
+            ]
+          }
+        }
+      ]
     },
     "29505": {
       "flight_number": "SHI7302",
@@ -5242,7 +5330,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -5261,6 +5352,18 @@
             "check_in_text": [
               "123-126",
               "123-125"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T13:01:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
