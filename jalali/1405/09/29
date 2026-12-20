@@ -4376,14 +4376,24 @@
       "type": "operational",
       "gate": "7",
       "check_in_text": "101-104",
-      "chute_text": "02",
+      "chute_text": "01",
       "check_in_start": "2026-12-20T11:45:00",
       "check_in_end": "2026-12-20T14:00:00",
       "gate_end": null,
       "first_seen": "2026-12-19T18:51:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T10:11:01+03:30",
+          "changes": {
+            "chute_text": [
+              "02",
+              "01"
+            ]
+          }
+        }
+      ]
     },
     "29487": {
       "flight_number": "TBN7273",
