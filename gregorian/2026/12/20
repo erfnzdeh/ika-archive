@@ -2713,7 +2713,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-20T17:45:00",
-      "estimated": "2026-12-20T20:00:00",
+      "estimated": "2026-12-20T20:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -2743,6 +2743,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T20:11:02+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-20T20:00:00",
+              "2026-12-20T20:30:00"
             ]
           }
         }
@@ -3040,7 +3049,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-20T19:30:00",
-      "estimated": "2026-12-20T21:00:00",
+      "estimated": "2026-12-20T21:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -3072,6 +3081,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-20T20:11:02+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-20T21:00:00",
+              "2026-12-20T21:30:00"
+            ]
+          }
         }
       ]
     },
@@ -3092,19 +3110,49 @@
       },
       "scheduled": "2026-12-20T20:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-20T20:04:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-19T19:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T20:11:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-20T20:04:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "27983": {
       "flight_number": "MRJ4802",
@@ -7460,8 +7508,8 @@
       "check_in_end": "2026-12-20T18:20:00",
       "gate_end": null,
       "first_seen": "2026-12-19T19:31:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-20T20:01:01+03:30",
+      "gone_at": "2026-12-20T20:11:02+03:30",
       "history": [
         {
           "at": "2026-12-20T16:10:59+03:30",
@@ -7768,8 +7816,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7806,6 +7854,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T20:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
