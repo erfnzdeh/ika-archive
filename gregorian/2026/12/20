@@ -1223,8 +1223,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1255,6 +1255,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T11:51:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -4659,7 +4674,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -4671,7 +4689,20 @@
       "first_seen": "2026-12-19T19:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-20T11:51:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29503": {
       "flight_number": "TBN7265",
