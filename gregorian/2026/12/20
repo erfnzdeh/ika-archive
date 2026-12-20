@@ -2025,8 +2025,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
-      "check_in_text": "11-13",
-      "chute_text": "29",
+      "check_in_text": "16-18",
+      "chute_text": "30",
       "check_in_start": "2026-12-20T06:00:00",
       "check_in_end": "2026-12-20T08:15:00",
       "gate_end": null,
@@ -2044,6 +2044,19 @@
             "chute_text": [
               "03",
               "29"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-20T03:30:58+03:30",
+          "changes": {
+            "check_in_text": [
+              "11-13",
+              "16-18"
+            ],
+            "chute_text": [
+              "29",
+              "30"
             ]
           }
         }
