@@ -3976,7 +3976,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "2",
-      "check_in_text": "101-104",
+      "check_in_text": "101-105",
       "chute_text": "02",
       "check_in_start": "2026-12-21T10:30:00",
       "check_in_end": "2026-12-21T12:30:00",
@@ -3994,6 +3994,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-21T10:41:00+03:30",
+          "changes": {
+            "check_in_text": [
+              "101-104",
+              "101-105"
             ]
           }
         }
