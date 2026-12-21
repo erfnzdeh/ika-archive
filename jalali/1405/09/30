@@ -3284,8 +3284,8 @@
       "check_in_end": "2026-12-21T09:15:00",
       "gate_end": null,
       "first_seen": "2026-12-20T21:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-21T11:21:02+03:30",
+      "gone_at": "2026-12-21T11:31:01+03:30",
       "history": [
         {
           "at": "2026-12-21T06:51:03+03:30",
@@ -3509,8 +3509,8 @@
       "check_in_end": "2026-12-21T09:15:00",
       "gate_end": null,
       "first_seen": "2026-12-20T21:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-21T11:21:02+03:30",
+      "gone_at": "2026-12-21T11:31:01+03:30",
       "history": [
         {
           "at": "2026-12-21T05:31:04+03:30",
@@ -3925,8 +3925,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3963,6 +3963,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-21T11:31:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
