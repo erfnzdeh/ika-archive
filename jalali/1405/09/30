@@ -3445,7 +3445,7 @@
       },
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "5",
+      "belt": "4",
       "first_seen": "2026-12-20T21:51:02+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -3503,6 +3503,15 @@
                 "en": "Landed",
                 "fa": "فرود آمد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T00:11:01+03:30",
+          "changes": {
+            "belt": [
+              "5",
+              "4"
             ]
           }
         }
