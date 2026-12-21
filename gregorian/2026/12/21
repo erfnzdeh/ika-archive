@@ -2176,7 +2176,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-21T06:50:00",
-      "estimated": null,
+      "estimated": "2026-12-21T08:40:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -2268,6 +2268,15 @@
               "11"
             ]
           }
+        },
+        {
+          "at": "2026-12-21T08:11:06+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-21T08:40:00"
+            ]
+          }
         }
       ]
     },
@@ -2304,8 +2313,8 @@
       "check_in_end": "2026-12-21T06:00:00",
       "gate_end": null,
       "first_seen": "2026-12-20T21:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-21T08:01:15+03:30",
+      "gone_at": "2026-12-21T08:11:06+03:30",
       "history": [
         {
           "at": "2026-12-21T03:30:10+03:30",
