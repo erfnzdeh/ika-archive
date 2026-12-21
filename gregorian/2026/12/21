@@ -457,8 +457,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -489,6 +489,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-21T05:31:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -2412,7 +2427,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "41-44",
+      "check_in_text": "41-43",
       "chute_text": "20",
       "check_in_start": "2026-12-21T07:15:00",
       "check_in_end": "2026-12-21T09:15:00",
@@ -2420,7 +2435,17 @@
       "first_seen": "2026-12-20T21:51:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-21T05:31:04+03:30",
+          "changes": {
+            "check_in_text": [
+              "41-44",
+              "41-43"
+            ]
+          }
+        }
+      ]
     },
     "29522": {
       "flight_number": "VRH6817",
