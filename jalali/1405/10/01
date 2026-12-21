@@ -180,11 +180,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "6",
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-21T23:01:00+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              "6"
+            ]
+          }
+        }
+      ]
     },
     "28034": {
       "flight_number": "IRA768",
