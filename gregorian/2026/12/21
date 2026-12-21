@@ -1780,8 +1780,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-20T21:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-21T18:31:03+03:30",
+      "gone_at": "2026-12-21T18:41:01+03:30",
       "history": [
         {
           "at": "2026-12-21T15:11:03+03:30",
@@ -1914,8 +1914,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-20T21:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-21T18:31:03+03:30",
+      "gone_at": "2026-12-21T18:41:01+03:30",
       "history": [
         {
           "at": "2026-12-21T06:21:00+03:30",
@@ -2557,8 +2557,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2604,6 +2604,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-21T18:41:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -2748,20 +2763,50 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-21T20:05:00",
-      "estimated": null,
+      "estimated": "2026-12-21T19:20:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Early",
+        "fa": "زودتر"
       },
-      "remark": null,
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-20T21:51:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-21T18:41:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-21T19:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28017": {
       "flight_number": "VRH6814",
@@ -6503,8 +6548,8 @@
       "check_in_end": "2026-12-21T16:30:00",
       "gate_end": null,
       "first_seen": "2026-12-20T21:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-21T18:31:03+03:30",
+      "gone_at": "2026-12-21T18:41:01+03:30",
       "history": [
         {
           "at": "2026-12-21T14:31:03+03:30",
@@ -6615,8 +6660,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6653,6 +6698,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-21T18:41:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
