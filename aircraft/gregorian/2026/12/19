@@ -746,7 +746,7 @@
       "type": "A310",
       "icao24": "73348c",
       "tracked_from": "2026-12-19T21:17:55+03:30",
-      "tracked_to": "2026-12-20T03:06:31+03:30",
+      "tracked_to": "2026-12-20T04:45:21+03:30",
       "sources": [
         "adsb.lol",
         "airlabs"
