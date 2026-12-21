@@ -461,8 +461,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-20T21:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-21T06:31:15+03:30",
+      "gone_at": "2026-12-21T06:41:02+03:30",
       "history": [
         {
           "at": "2026-12-21T05:10:59+03:30",
@@ -2393,8 +2393,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2426,6 +2426,21 @@
             "check_in_text": [
               "71-74",
               "71-73"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-21T06:41:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
