@@ -1448,7 +1448,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "11",
+      "gate": "22",
       "check_in_text": "51-54",
       "chute_text": "08",
       "check_in_start": "2026-12-23T04:00:00",
@@ -1457,7 +1457,17 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T22:21:08+03:30",
+          "changes": {
+            "gate": [
+              "11",
+              "22"
+            ]
+          }
+        }
+      ]
     },
     "29589": {
       "flight_number": "SHI7340",
