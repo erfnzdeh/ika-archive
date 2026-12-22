@@ -2527,14 +2527,14 @@
       },
       "scheduled": "2026-12-22T15:50:00",
       "estimated": "2026-12-22T16:05:00",
-      "actual": null,
+      "actual": "2026-12-22T15:53:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2570,6 +2570,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T16:01:03+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-22T15:53:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -6254,8 +6283,8 @@
       "check_in_end": "2026-12-22T14:00:00",
       "gate_end": null,
       "first_seen": "2026-12-21T20:21:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-22T15:51:10+03:30",
+      "gone_at": "2026-12-22T16:01:03+03:30",
       "history": [
         {
           "at": "2026-12-22T11:51:12+03:30",
@@ -6902,7 +6931,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -6914,7 +6946,20 @@
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T16:01:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29576": {
       "flight_number": "IRM079",
@@ -6946,7 +6991,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
-      "check_in_text": "44",
+      "check_in_text": "41-44",
       "chute_text": "20",
       "check_in_start": "2026-12-22T16:00:00",
       "check_in_end": "2026-12-22T18:00:00",
@@ -6968,6 +7013,15 @@
             "check_in_text": [
               "41-44",
               "44"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T16:01:03+03:30",
+          "changes": {
+            "check_in_text": [
+              "44",
+              "41-44"
             ]
           }
         }
@@ -7080,6 +7134,43 @@
       "check_in_end": "2026-12-22T19:00:00",
       "gate_end": null,
       "first_seen": "2026-12-21T20:21:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29582": {
+      "flight_number": "MEH4180",
+      "iata_code": "MEH4180",
+      "airline": {
+        "en": "MEHR AIRWAYS",
+        "fa": "مهر"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-22T21:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "7",
+      "check_in_text": "113-115",
+      "chute_text": null,
+      "check_in_start": "2026-12-22T18:10:00",
+      "check_in_end": "2026-12-22T20:10:00",
+      "gate_end": null,
+      "first_seen": "2026-12-22T16:01:03+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
