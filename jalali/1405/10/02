@@ -1093,17 +1093,37 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "2",
+      "belt": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T23:01:01+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "belt": [
+              "2",
+              null
+            ]
+          }
+        }
+      ]
     },
     "28087": {
       "flight_number": "IRB9701",
@@ -2497,22 +2517,50 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "2",
-      "check_in_text": "118-121",
-      "chute_text": "03",
+      "gate": null,
+      "check_in_text": null,
+      "chute_text": null,
       "check_in_start": "2026-12-23T17:05:00",
       "check_in_end": "2026-12-23T19:05:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T23:01:01+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "gate": [
+              "2",
+              null
+            ],
+            "check_in_text": [
+              "118-121",
+              null
+            ],
+            "chute_text": [
+              "03",
+              null
+            ]
+          }
+        }
+      ]
     },
     "29606": {
       "flight_number": "IRM091",
