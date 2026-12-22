@@ -1070,8 +1070,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-22T23:21:19+03:30",
+      "gone_at": "2026-12-22T23:31:01+03:30",
       "history": []
     },
     "28098": {
@@ -1152,8 +1152,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-22T23:21:19+03:30",
+      "gone_at": "2026-12-22T23:31:01+03:30",
       "history": []
     }
   },
