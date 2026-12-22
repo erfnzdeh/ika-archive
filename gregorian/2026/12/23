@@ -329,17 +329,37 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "4",
+      "belt": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T20:41:03+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "belt": [
+              "4",
+              null
+            ]
+          }
+        }
+      ]
     },
     "28070": {
       "flight_number": "TBN7232",
@@ -1915,22 +1935,50 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "23",
-      "check_in_text": "51-54",
-      "chute_text": "08",
+      "gate": null,
+      "check_in_text": null,
+      "chute_text": null,
       "check_in_start": "2026-12-23T09:25:00",
       "check_in_end": "2026-12-23T11:25:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T20:41:03+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "gate": [
+              "23",
+              null
+            ],
+            "check_in_text": [
+              "51-54",
+              null
+            ],
+            "chute_text": [
+              "08",
+              null
+            ]
+          }
+        }
+      ]
     },
     "29599": {
       "flight_number": "CPN7953",

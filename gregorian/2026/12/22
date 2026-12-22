@@ -3673,8 +3673,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3723,6 +3723,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-22T20:41:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3749,8 +3764,8 @@
         "fa": "زودتر"
       },
       "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3781,6 +3796,21 @@
               {
                 "en": "New Time",
                 "fa": "زمان جدید"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T20:41:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
               }
             ]
           }
