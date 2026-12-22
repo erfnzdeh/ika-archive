@@ -1331,14 +1331,14 @@
       },
       "scheduled": "2026-12-22T12:00:00",
       "estimated": "2026-12-22T13:20:00",
-      "actual": null,
+      "actual": "2026-12-22T13:11:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1377,6 +1377,35 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-22T13:21:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-22T13:11:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1402,7 +1431,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -1425,6 +1457,18 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T13:21:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
               }
             ]
           }
@@ -5552,7 +5596,7 @@
       },
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "11",
+      "gate": "25",
       "check_in_text": "21-25",
       "chute_text": "26",
       "check_in_start": "2026-12-22T13:00:00",
@@ -5582,6 +5626,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-22T13:21:01+03:30",
+          "changes": {
+            "gate": [
+              "11",
+              "25"
+            ]
+          }
         }
       ]
     },
@@ -5608,7 +5661,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -5620,7 +5676,20 @@
       "first_seen": "2026-12-21T22:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T13:21:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29573": {
       "flight_number": "SHR5291",
