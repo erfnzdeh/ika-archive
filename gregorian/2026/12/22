@@ -3965,8 +3965,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4015,6 +4015,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-22T22:41:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4034,11 +4049,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-22T22:15:00",
-      "estimated": null,
+      "estimated": "2026-12-22T22:45:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -4047,7 +4062,27 @@
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T22:41:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-22T22:45:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28057": {
       "flight_number": "MRJ4834",
@@ -4065,11 +4100,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-22T22:45:00",
-      "estimated": null,
+      "estimated": "2026-12-22T23:05:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -4078,7 +4113,27 @@
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T22:41:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-22T23:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28028": {
       "flight_number": "IRZ8245",
@@ -8897,8 +8952,8 @@
       "check_in_end": "2026-12-22T20:30:00",
       "gate_end": null,
       "first_seen": "2026-12-21T20:21:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-22T22:31:01+03:30",
+      "gone_at": "2026-12-22T22:41:01+03:30",
       "history": [
         {
           "at": "2026-12-22T17:51:01+03:30",
