@@ -22,14 +22,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T00:51:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28089": {
       "flight_number": "TBN7266",
@@ -1070,9 +1086,23 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": "2026-12-22T23:21:19+03:30",
-      "gone_at": "2026-12-22T23:31:01+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-23T00:51:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-22T23:21:19+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-22T23:31:01+03:30",
+              null
+            ]
+          }
+        }
+      ]
     },
     "28098": {
       "flight_number": "IZG3021",
@@ -1152,9 +1182,23 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": "2026-12-22T23:21:19+03:30",
-      "gone_at": "2026-12-22T23:31:01+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-23T00:51:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-22T23:21:19+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-22T23:31:01+03:30",
+              null
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
