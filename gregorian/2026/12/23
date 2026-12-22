@@ -138,8 +138,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -204,6 +204,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T03:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -1747,17 +1762,14 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
       "check_in_text": "118-121",
       "chute_text": "03",
-      "check_in_start": "2026-12-23T02:55:00",
-      "check_in_end": "2026-12-23T04:55:00",
+      "check_in_start": "2026-12-23T03:40:00",
+      "check_in_end": "2026-12-23T05:40:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
@@ -1772,6 +1784,26 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T03:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              null
+            ],
+            "check_in_start": [
+              "2026-12-23T02:55:00",
+              "2026-12-23T03:40:00"
+            ],
+            "check_in_end": [
+              "2026-12-23T04:55:00",
+              "2026-12-23T05:40:00"
             ]
           }
         }
