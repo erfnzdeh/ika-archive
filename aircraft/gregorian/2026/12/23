@@ -1,0 +1,27 @@
+{
+  "arrivals": {
+    "28065": {
+      "flight_number": "IRM090",
+      "registration": "EP-MTE",
+      "type": "B772",
+      "icao24": "733685",
+      "tracked_from": "2026-12-22T19:29:04+03:30",
+      "tracked_to": "2026-12-22T20:29:31+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28066": {
+      "flight_number": "IRM076",
+      "registration": "EP-MMU",
+      "type": "A346",
+      "icao24": "7335b5",
+      "tracked_from": "2026-12-22T19:29:04+03:30",
+      "tracked_to": "2026-12-22T20:10:05+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    }
+  },
+  "departures": {}
+}
