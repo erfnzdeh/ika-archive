@@ -2143,7 +2143,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "1",
+      "gate": "9",
       "check_in_text": "101-104",
       "chute_text": "01",
       "check_in_start": "2026-12-23T11:30:00",
@@ -2152,7 +2152,17 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T23:11:03+03:30",
+          "changes": {
+            "gate": [
+              "1",
+              "9"
+            ]
+          }
+        }
+      ]
     },
     "29615": {
       "flight_number": "TBN7265",
@@ -2449,7 +2459,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "9",
+      "gate": "1",
       "check_in_text": "127-130",
       "chute_text": "15",
       "check_in_start": "2026-12-23T15:00:00",
@@ -2458,7 +2468,17 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T23:11:03+03:30",
+          "changes": {
+            "gate": [
+              "9",
+              "1"
+            ]
+          }
+        }
+      ]
     },
     "29605": {
       "flight_number": "IRA769",
