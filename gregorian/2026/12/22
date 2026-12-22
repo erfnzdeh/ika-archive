@@ -770,8 +770,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-21T20:21:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-22T06:01:04+03:30",
+      "gone_at": "2026-12-22T06:11:02+03:30",
       "history": [
         {
           "at": "2026-12-22T04:41:03+03:30",
@@ -936,19 +936,49 @@
       },
       "scheduled": "2026-12-22T05:55:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-22T06:02:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T06:11:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-22T06:02:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28038": {
       "flight_number": "TBN7212",
@@ -2426,8 +2456,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2482,6 +2512,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-22T06:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2509,8 +2554,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2562,6 +2607,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T06:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -2675,7 +2735,7 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
+        "en": "Boarding",
         "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
@@ -2754,6 +2814,21 @@
               },
               {
                 "en": "Check-in Gate",
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T06:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
             ]
