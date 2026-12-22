@@ -1730,16 +1730,13 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-23T09:10:00",
-      "estimated": "2026-12-23T08:15:00",
+      "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Early",
-        "fa": "زودتر"
+        "en": "On Time",
+        "fa": "به‌ موقع"
       },
-      "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
@@ -1751,7 +1748,34 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T20:51:20+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-23T08:15:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              },
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              }
+            ],
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              null
+            ]
+          }
+        }
+      ]
     },
     "29594": {
       "flight_number": "IRB9710",
@@ -2118,7 +2142,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
-      "check_in_text": "75-78",
+      "check_in_text": "112-115",
       "chute_text": "04",
       "check_in_start": "2026-12-23T12:15:00",
       "check_in_end": "2026-12-23T14:30:00",
@@ -2126,7 +2150,17 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T20:51:20+03:30",
+          "changes": {
+            "check_in_text": [
+              "75-78",
+              "112-115"
+            ]
+          }
+        }
+      ]
     },
     "29600": {
       "flight_number": "TBN7273",
