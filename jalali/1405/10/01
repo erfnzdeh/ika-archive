@@ -1381,11 +1381,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-22T12:30:00",
-      "estimated": null,
+      "estimated": "2026-12-22T13:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1394,7 +1394,27 @@
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T12:21:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-22T13:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28042": {
       "flight_number": "AXV9215",
@@ -1505,11 +1525,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-22T13:25:00",
-      "estimated": null,
+      "estimated": "2026-12-22T14:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1518,7 +1538,27 @@
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T12:21:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-22T14:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28046": {
       "flight_number": "IRB9779",
@@ -1536,11 +1576,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-22T13:50:00",
-      "estimated": null,
+      "estimated": "2026-12-22T14:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1549,7 +1589,27 @@
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T12:21:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-22T14:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28047": {
       "flight_number": "SHR5292",
