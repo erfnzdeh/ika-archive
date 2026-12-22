@@ -2537,8 +2537,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-21T20:21:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-22T17:20:59+03:30",
+      "gone_at": "2026-12-22T17:31:03+03:30",
       "history": [
         {
           "at": "2026-12-22T14:51:03+03:30",
@@ -2771,12 +2771,15 @@
       },
       "scheduled": "2026-12-22T16:30:00",
       "estimated": "2026-12-22T17:20:00",
-      "actual": null,
+      "actual": "2026-12-22T17:22:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -2799,6 +2802,32 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T17:31:03+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-22T17:22:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -2828,8 +2857,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2879,6 +2908,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T17:31:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -3072,11 +3116,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-22T17:45:00",
-      "estimated": null,
+      "estimated": "2026-12-22T19:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3085,7 +3129,27 @@
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T17:31:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-22T19:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28055": {
       "flight_number": "IZG3071",
