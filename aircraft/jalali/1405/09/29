@@ -758,7 +758,7 @@
       "type": "A346",
       "icao24": "7335a7",
       "tracked_from": "2026-12-20T21:38:42+03:30",
-      "tracked_to": "2026-12-21T01:27:27+03:30",
+      "tracked_to": "2026-12-21T04:34:27+03:30",
       "sources": [
         "adsb.lol",
         "airlabs"
@@ -770,7 +770,7 @@
       "type": "B772",
       "icao24": "733682",
       "tracked_from": "2026-12-20T22:07:01+03:30",
-      "tracked_to": "2026-12-21T01:53:19+03:30",
+      "tracked_to": "2026-12-21T04:03:45+03:30",
       "sources": [
         "adsb.lol",
         "airlabs"
