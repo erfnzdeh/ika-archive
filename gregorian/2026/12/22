@@ -1059,7 +1059,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-22T06:30:00",
-      "estimated": null,
+      "estimated": "2026-12-22T09:50:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1087,6 +1087,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-22T08:21:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-22T09:50:00"
+            ]
+          }
         }
       ]
     },
@@ -1106,20 +1115,50 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-22T10:15:00",
-      "estimated": null,
+      "estimated": "2026-12-22T08:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Early",
+        "fa": "زودتر"
       },
-      "remark": null,
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-21T20:21:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-22T08:21:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-22T08:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28040": {
       "flight_number": "TBN7232",
@@ -2907,8 +2946,8 @@
       "check_in_end": "2026-12-22T05:50:00",
       "gate_end": null,
       "first_seen": "2026-12-21T20:21:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-22T08:11:02+03:30",
+      "gone_at": "2026-12-22T08:21:02+03:30",
       "history": [
         {
           "at": "2026-12-22T03:51:01+03:30",
@@ -3862,8 +3901,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3900,6 +3939,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T08:21:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -4007,8 +4061,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4042,6 +4096,21 @@
               "71,74"
             ]
           }
+        },
+        {
+          "at": "2026-12-22T08:21:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4069,8 +4138,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4092,6 +4161,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-22T08:21:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
