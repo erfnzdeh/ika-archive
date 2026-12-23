@@ -2693,10 +2693,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -2791,6 +2788,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T23:00:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -3272,10 +3281,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -3338,6 +3344,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-23T23:00:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -3357,7 +3375,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-23T21:40:00",
-      "estimated": "2026-12-23T23:10:00",
+      "estimated": "2026-12-23T23:55:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -3387,6 +3405,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T23:00:59+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-23T23:10:00",
+              "2026-12-23T23:55:00"
             ]
           }
         }
@@ -8062,8 +8089,8 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": {
         "en": "Wait for Announce",
@@ -8119,6 +8146,21 @@
               {
                 "en": "Wait for Announce",
                 "fa": "در انتظار اعلام"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T23:00:59+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
               }
             ]
           }
