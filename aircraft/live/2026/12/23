@@ -32,3 +32,4 @@
 {"at": "2026-12-23T16:31:04+03:30", "seen": [{"flight_number": "IRB9700", "registration": "EP-MDL", "type": "A310", "icao24": "73348c", "at": "2026-12-23T16:28:49+03:30"}, {"flight_number": "IRB9711", "registration": "EP-MDU", "type": "A306", "icao24": "733495", "at": "2026-12-23T16:25:39+03:30"}]}
 {"at": "2026-12-23T17:31:05+03:30", "seen": [{"flight_number": "IRB9700", "registration": "EP-MDL", "type": "A310", "icao24": "73348c", "at": "2026-12-23T17:29:21+03:30"}]}
 {"at": "2026-12-23T17:41:03+03:30", "seen": [{"flight_number": "IRB9700", "registration": "EP-MDL", "type": "A310", "icao24": "73348c", "at": "2026-12-23T17:40:45+03:30"}]}
+{"at": "2026-12-23T18:11:05+03:30", "seen": []}
