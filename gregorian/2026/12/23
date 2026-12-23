@@ -1085,8 +1085,8 @@
       "type": "operational",
       "belt": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-23T12:31:03+03:30",
+      "gone_at": "2026-12-23T12:40:58+03:30",
       "history": [
         {
           "at": "2026-12-22T20:41:03+03:30",
@@ -1363,11 +1363,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "1",
+      "belt": "6",
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T12:40:58+03:30",
+          "changes": {
+            "belt": [
+              "1",
+              "6"
+            ]
+          }
+        }
+      ]
     },
     "28074": {
       "flight_number": "IRB9791",
