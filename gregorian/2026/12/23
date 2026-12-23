@@ -2370,8 +2370,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-23T19:31:09+03:30",
+      "gone_at": "2026-12-23T19:41:16+03:30",
       "history": [
         {
           "at": "2026-12-23T16:31:01+03:30",
@@ -2965,11 +2965,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-23T20:15:00",
-      "estimated": null,
+      "estimated": "2026-12-23T21:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2978,7 +2978,27 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T19:41:16+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-23T21:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28084": {
       "flight_number": "IRB9725",
@@ -3058,11 +3078,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-23T21:40:00",
-      "estimated": null,
+      "estimated": "2026-12-23T23:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3071,7 +3091,27 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T19:41:16+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-23T23:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28097": {
       "flight_number": "SHI7303",
@@ -7373,8 +7413,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7414,6 +7454,21 @@
             "check_in_start": [
               "2026-12-23T17:40:00",
               "2026-12-23T17:10:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T19:41:16+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
