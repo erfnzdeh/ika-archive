@@ -1337,14 +1337,14 @@
       },
       "scheduled": "2026-12-23T12:50:00",
       "estimated": "2026-12-23T13:00:00",
-      "actual": null,
+      "actual": "2026-12-23T13:01:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1380,6 +1380,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T13:05:07+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-23T13:01:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -4994,7 +5023,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "35-38",
+      "check_in_text": "34-38",
       "chute_text": "24",
       "check_in_start": "2026-12-23T12:50:00",
       "check_in_end": "2026-12-23T15:05:00",
@@ -5012,6 +5041,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T13:05:07+03:30",
+          "changes": {
+            "check_in_text": [
+              "35-38",
+              "34-38"
             ]
           }
         }
