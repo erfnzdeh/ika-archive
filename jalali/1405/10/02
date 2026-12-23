@@ -7409,10 +7409,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "45-48",
+      "check_in_text": "47-48",
       "chute_text": "21",
       "check_in_start": "2026-12-23T17:20:00",
-      "check_in_end": "2026-12-23T19:30:00",
+      "check_in_end": "2026-12-23T20:10:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
@@ -7453,6 +7453,19 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-23T20:01:00+03:30",
+          "changes": {
+            "check_in_text": [
+              "45-48",
+              "47-48"
+            ],
+            "check_in_end": [
+              "2026-12-23T19:30:00",
+              "2026-12-23T20:10:00"
+            ]
+          }
         }
       ]
     },
@@ -7480,8 +7493,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7538,6 +7551,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-23T20:01:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7564,7 +7592,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -7610,6 +7641,18 @@
             "gate": [
               "11",
               "14"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T20:01:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
