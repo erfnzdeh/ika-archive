@@ -4239,8 +4239,8 @@
       "check_in_end": "2026-12-23T09:30:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-23T11:21:01+03:30",
+      "gone_at": "2026-12-23T11:31:21+03:30",
       "history": [
         {
           "at": "2026-12-23T07:30:57+03:30",
@@ -4559,7 +4559,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -4578,6 +4581,18 @@
             "gate": [
               "1",
               "9"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T11:31:21+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
