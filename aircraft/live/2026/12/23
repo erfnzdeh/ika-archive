@@ -2,3 +2,4 @@
 {"at": "2026-12-23T00:31:06+03:30", "seen": [{"flight_number": "IRM076", "registration": "EP-MMU", "type": "A346", "icao24": "7335b5", "at": "2026-12-23T00:29:54+03:30"}]}
 {"at": "2026-12-23T06:11:05+03:30", "seen": [{"flight_number": "IRM106", "registration": "EP-MMR", "type": "A346", "icao24": "7335b2", "at": "2026-12-23T06:11:03+03:30"}]}
 {"at": "2026-12-23T06:21:24+03:30", "seen": [{"flight_number": "IRM106", "registration": "EP-MMR", "type": "A346", "icao24": "7335b2", "at": "2026-12-23T06:21:19+03:30"}]}
+{"at": "2026-12-23T06:31:03+03:30", "seen": [{"flight_number": "IRM106", "registration": "EP-MMR", "type": "A346", "icao24": "7335b2", "at": "2026-12-23T06:30:53+03:30"}]}
