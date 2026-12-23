@@ -3684,10 +3684,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -3778,6 +3775,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-24T00:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -3808,8 +3817,8 @@
       "type": "operational",
       "belt": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-24T00:21:08+03:30",
+      "gone_at": "2026-12-24T00:31:02+03:30",
       "history": [
         {
           "at": "2026-12-22T23:01:01+03:30",
