@@ -8473,8 +8473,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Wait for Announce",
-        "fa": "در انتظار اعلام"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -8571,6 +8571,21 @@
               {
                 "en": "Wait for Announce",
                 "fa": "در انتظار اعلام"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T02:50:57+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Wait for Announce",
+                "fa": "در انتظار اعلام"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
