@@ -1125,7 +1125,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-23T11:40:00",
-      "estimated": null,
+      "estimated": "2026-12-23T14:00:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1153,6 +1153,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-23T13:01:06+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-23T14:00:00"
+            ]
+          }
         }
       ]
     },
@@ -1178,10 +1187,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": null
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -1299,6 +1305,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-23T13:01:06+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": null
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -1324,7 +1342,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -1347,6 +1368,18 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T13:01:06+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
               }
             ]
           }
@@ -5007,7 +5040,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -5019,7 +5055,20 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T13:01:06+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29602": {
       "flight_number": "IRB9724",
