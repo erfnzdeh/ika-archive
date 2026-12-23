@@ -1816,7 +1816,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -1858,6 +1861,18 @@
             "check_in_end": [
               "2026-12-23T04:55:00",
               "2026-12-23T05:40:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T03:41:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
