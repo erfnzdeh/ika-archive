@@ -1879,8 +1879,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1930,6 +1930,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T15:21:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -5568,10 +5583,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "34-38",
+      "check_in_text": "36",
       "chute_text": "24",
       "check_in_start": "2026-12-23T12:50:00",
-      "check_in_end": "2026-12-23T15:05:00",
+      "check_in_end": "2026-12-23T15:25:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
@@ -5610,6 +5625,19 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T15:21:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "34-38",
+              "36"
+            ],
+            "check_in_end": [
+              "2026-12-23T15:05:00",
+              "2026-12-23T15:25:00"
             ]
           }
         }
