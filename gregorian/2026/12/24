@@ -1968,15 +1968,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
-      "check_in_text": "31-34",
-      "chute_text": "23",
+      "check_in_text": "25-28",
+      "chute_text": "28",
       "check_in_start": "2026-12-24T07:15:00",
       "check_in_end": "2026-12-24T09:25:00",
       "gate_end": null,
       "first_seen": "2026-12-23T20:51:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T22:40:59+03:30",
+          "changes": {
+            "check_in_text": [
+              "31-34",
+              "25-28"
+            ],
+            "chute_text": [
+              "23",
+              "28"
+            ]
+          }
+        }
+      ]
     },
     "29637": {
       "flight_number": "IZG3070",
