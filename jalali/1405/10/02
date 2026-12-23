@@ -1157,13 +1157,13 @@
       },
       "scheduled": "2026-12-23T11:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-23T11:51:00",
       "dispatch_status": {
-        "en": "On Time",
+        "en": "Arrived",
         "fa": "وارد شد"
       },
       "remark": {
-        "en": null,
+        "en": "Landed",
         "fa": "فرود آمد"
       },
       "flight_status": "Operational",
@@ -1190,6 +1190,35 @@
               null,
               {
                 "en": null,
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T12:01:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-23T11:51:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "وارد شد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": null,
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Landed",
                 "fa": "فرود آمد"
               }
             ]
