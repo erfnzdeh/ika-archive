@@ -1179,7 +1179,7 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
+        "en": "Passport Inspection",
         "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
@@ -1250,6 +1250,21 @@
               },
               {
                 "en": "Landed",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T12:21:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
               }
             ]
@@ -4789,7 +4804,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
@@ -4826,6 +4844,18 @@
             "check_in_text": [
               "112-115",
               "113-115"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T12:21:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
@@ -5306,11 +5336,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-23T21:30:00",
-      "estimated": null,
+      "estimated": "2026-12-23T23:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -5318,13 +5348,41 @@
       "gate": "11",
       "check_in_text": "71-74",
       "chute_text": "3",
-      "check_in_start": "2026-12-23T18:30:00",
-      "check_in_end": "2026-12-23T20:30:00",
+      "check_in_start": "2026-12-23T20:00:00",
+      "check_in_end": "2026-12-23T22:00:00",
       "gate_end": null,
       "first_seen": "2026-12-23T11:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T12:21:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-23T23:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "check_in_start": [
+              "2026-12-23T18:30:00",
+              "2026-12-23T20:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-23T20:30:00",
+              "2026-12-23T22:00:00"
+            ]
+          }
+        }
+      ]
     },
     "29619": {
       "flight_number": "AXV9200",
