@@ -2141,8 +2141,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-23T17:11:04+03:30",
+      "gone_at": "2026-12-23T17:21:03+03:30",
       "history": [
         {
           "at": "2026-12-23T13:41:01+03:30",
@@ -2378,8 +2378,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2410,6 +2410,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T17:21:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -6030,8 +6045,8 @@
       "check_in_end": "2026-12-23T15:25:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-23T17:11:04+03:30",
+      "gone_at": "2026-12-23T17:21:03+03:30",
       "history": [
         {
           "at": "2026-12-23T12:50:59+03:30",
@@ -6173,8 +6188,8 @@
       "check_in_end": "2026-12-23T15:10:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-23T17:11:04+03:30",
+      "gone_at": "2026-12-23T17:21:03+03:30",
       "history": [
         {
           "at": "2026-12-23T13:01:06+03:30",
@@ -6751,7 +6766,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
@@ -6763,7 +6781,20 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T17:21:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29607": {
       "flight_number": "IRM077",
