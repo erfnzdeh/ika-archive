@@ -16,11 +16,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-24T00:55:00",
-      "estimated": null,
+      "estimated": "2026-12-24T01:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -29,7 +29,27 @@
       "first_seen": "2026-12-23T21:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T01:01:16+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-24T01:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28127": {
       "flight_number": "TBN7266",
@@ -47,11 +67,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-24T01:00:00",
-      "estimated": null,
+      "estimated": "2026-12-24T02:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -60,7 +80,27 @@
       "first_seen": "2026-12-23T21:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T01:01:16+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-24T02:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28099": {
       "flight_number": "SHR5290",
@@ -201,11 +241,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-24T04:30:00",
-      "estimated": null,
+      "estimated": "2026-12-24T05:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -214,7 +254,27 @@
       "first_seen": "2026-12-23T21:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T01:01:16+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-24T05:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28103": {
       "flight_number": "QSM2286",
