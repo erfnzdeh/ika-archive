@@ -2605,8 +2605,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "45-48",
-      "chute_text": "22",
+      "check_in_text": "41-43",
+      "chute_text": "20",
       "check_in_start": "2026-12-23T06:10:00",
       "check_in_end": "2026-12-23T08:25:00",
       "gate_end": null,
@@ -2637,6 +2637,19 @@
                 "fa": "زمان جدید"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T04:51:11+03:30",
+          "changes": {
+            "check_in_text": [
+              "45-48",
+              "41-43"
+            ],
+            "chute_text": [
+              "22",
+              "20"
             ]
           }
         }
