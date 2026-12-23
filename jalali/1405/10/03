@@ -1198,15 +1198,12 @@
       },
       "scheduled": "2026-12-24T00:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-24T00:39:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -1258,6 +1255,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T00:41:07+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-24T00:39:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -1961,7 +1984,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
-      "check_in_text": "118-121",
+      "check_in_text": "118-120",
       "chute_text": "03",
       "check_in_start": "2026-12-24T07:00:00",
       "check_in_end": "2026-12-24T09:00:00",
@@ -1969,7 +1992,17 @@
       "first_seen": "2026-12-23T20:51:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T00:41:07+03:30",
+          "changes": {
+            "check_in_text": [
+              "118-121",
+              "118-120"
+            ]
+          }
+        }
+      ]
     },
     "29636": {
       "flight_number": "IRB9740",
