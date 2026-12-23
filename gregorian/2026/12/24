@@ -1334,15 +1334,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "21-24",
-      "chute_text": "26",
+      "check_in_text": "21-27",
+      "chute_text": "26-27",
       "check_in_start": "2026-12-24T03:15:00",
       "check_in_end": "2026-12-24T05:45:00",
       "gate_end": null,
       "first_seen": "2026-12-23T20:51:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T22:31:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-24",
+              "21-27"
+            ],
+            "chute_text": [
+              "26",
+              "26-27"
+            ]
+          }
+        }
+      ]
     },
     "29625": {
       "flight_number": "IRM1101",
