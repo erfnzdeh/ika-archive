@@ -976,8 +976,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-23T12:01:02+03:30",
+      "gone_at": "2026-12-23T12:11:00+03:30",
       "history": [
         {
           "at": "2026-12-23T09:41:02+03:30",
@@ -1128,8 +1128,8 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1138,7 +1138,23 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T12:11:00+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28071": {
       "flight_number": "CPN7950",
@@ -1164,7 +1180,7 @@
       },
       "remark": {
         "en": "Landed",
-        "fa": "فرود آمد"
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1223,6 +1239,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-23T12:11:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Landed",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1242,11 +1273,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-23T12:50:00",
-      "estimated": null,
+      "estimated": "2026-12-23T13:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1255,7 +1286,27 @@
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T12:11:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-23T13:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28073": {
       "flight_number": "IRM1102",
@@ -4742,7 +4793,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
-      "check_in_text": "112-115",
+      "check_in_text": "113-115",
       "chute_text": "04",
       "check_in_start": "2026-12-23T12:15:00",
       "check_in_end": "2026-12-23T14:30:00",
@@ -4766,6 +4817,15 @@
             "gate": [
               "3",
               "1"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T12:11:00+03:30",
+          "changes": {
+            "check_in_text": [
+              "112-115",
+              "113-115"
             ]
           }
         }
