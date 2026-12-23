@@ -2760,8 +2760,8 @@
       "check_in_end": "2026-12-23T07:15:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-23T08:51:01+03:30",
+      "gone_at": "2026-12-23T09:01:00+03:30",
       "history": [
         {
           "at": "2026-12-22T22:21:08+03:30",
@@ -3270,15 +3270,12 @@
       },
       "scheduled": "2026-12-23T08:00:00",
       "estimated": "2026-12-23T08:40:00",
-      "actual": null,
+      "actual": "2026-12-23T08:54:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -3367,6 +3364,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-23T09:01:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-23T08:54:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -4693,15 +4716,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
-      "check_in_text": "41-44",
-      "chute_text": "20",
+      "check_in_text": "32-38",
+      "chute_text": "23-24",
       "check_in_start": "2026-12-23T17:40:00",
       "check_in_end": "2026-12-23T19:40:00",
       "gate_end": null,
       "first_seen": "2026-12-22T20:01:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-23T09:01:00+03:30",
+          "changes": {
+            "check_in_text": [
+              "41-44",
+              "32-38"
+            ],
+            "chute_text": [
+              "20",
+              "23-24"
+            ]
+          }
+        }
+      ]
     },
     "29619": {
       "flight_number": "AXV9200",
