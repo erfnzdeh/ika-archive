@@ -558,6 +558,37 @@
       "gone_at": null,
       "history": []
     },
+    "28153": {
+      "flight_number": "SHI8307",
+      "iata_code": "SI8307",
+      "airline": {
+        "en": "SEPEHRAN",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-25T15:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-24T21:41:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "28154": {
       "flight_number": "IRM099",
       "iata_code": "W5099",
