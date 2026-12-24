@@ -171,11 +171,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-25T04:40:00",
-      "estimated": null,
+      "estimated": "2026-12-25T04:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -184,7 +184,27 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T23:31:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-25T04:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28142": {
       "flight_number": "IRM076",
@@ -202,11 +222,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-25T05:20:00",
-      "estimated": null,
+      "estimated": "2026-12-25T06:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -215,7 +235,27 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T23:31:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-25T06:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28143": {
       "flight_number": "IRB9761",
