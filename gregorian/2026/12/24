@@ -4269,8 +4269,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4322,6 +4322,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T10:40:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -4497,7 +4512,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "14",
+      "gate": "11",
       "check_in_text": "51-54",
       "chute_text": "08",
       "check_in_start": "2026-12-24T12:25:00",
@@ -4506,7 +4521,17 @@
       "first_seen": "2026-12-23T20:51:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T10:40:58+03:30",
+          "changes": {
+            "gate": [
+              "14",
+              "11"
+            ]
+          }
+        }
+      ]
     },
     "29640": {
       "flight_number": "VRH6817",
