@@ -2198,10 +2198,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -2262,6 +2259,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T17:11:15+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -2341,8 +2350,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2373,6 +2382,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T17:11:15+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -2477,7 +2501,10 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -2520,6 +2547,18 @@
                 "fa": "فرود آمد"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T17:11:15+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
             ]
           }
         }
@@ -6742,7 +6781,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "7",
@@ -6754,7 +6796,20 @@
       "first_seen": "2026-12-23T20:51:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T17:11:15+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29658": {
       "flight_number": "AXV9200",
