@@ -3408,8 +3408,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-23T21:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-24T20:51:05+03:30",
+      "gone_at": "2026-12-24T21:01:00+03:30",
       "history": [
         {
           "at": "2026-12-24T19:20:57+03:30",
@@ -3523,8 +3523,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-23T21:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-24T20:51:05+03:30",
+      "gone_at": "2026-12-24T21:01:00+03:30",
       "history": [
         {
           "at": "2026-12-24T19:20:57+03:30",
@@ -7911,8 +7911,8 @@
       "check_in_end": "2026-12-24T19:00:00",
       "gate_end": null,
       "first_seen": "2026-12-23T20:51:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-24T20:51:05+03:30",
+      "gone_at": "2026-12-24T21:01:00+03:30",
       "history": [
         {
           "at": "2026-12-24T16:50:59+03:30",
@@ -8253,8 +8253,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -8315,6 +8315,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T21:01:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
