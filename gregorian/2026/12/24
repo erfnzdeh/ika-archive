@@ -7290,18 +7290,15 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
-      "remark": {
-        "en": "Wait for Announce",
-        "fa": "در انتظار اعلام"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "22",
-      "check_in_text": "11-15",
-      "chute_text": "29-30",
+      "gate": null,
+      "check_in_text": null,
+      "chute_text": null,
       "check_in_start": "2026-12-24T14:05:00",
       "check_in_end": "2026-12-24T16:20:00",
       "gate_end": null,
@@ -7451,6 +7448,40 @@
                 "en": "Wait for Announce",
                 "fa": "در انتظار اعلام"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T22:31:01+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Wait for Announce",
+                "fa": "در انتظار اعلام"
+              },
+              null
+            ],
+            "gate": [
+              "22",
+              null
+            ],
+            "check_in_text": [
+              "11-15",
+              null
+            ],
+            "chute_text": [
+              "29-30",
+              null
             ]
           }
         }
