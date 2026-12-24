@@ -1763,8 +1763,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-23T21:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-24T18:21:11+03:30",
+      "gone_at": "2026-12-24T18:31:15+03:30",
       "history": [
         {
           "at": "2026-12-24T17:00:59+03:30",
@@ -7045,8 +7045,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7092,6 +7092,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T18:31:15+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -7299,7 +7314,7 @@
       },
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "9",
+      "gate": "1",
       "check_in_text": "127-130",
       "chute_text": "15",
       "check_in_start": "2026-12-24T17:20:00",
@@ -7318,6 +7333,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T18:31:15+03:30",
+          "changes": {
+            "gate": [
+              "9",
+              "1"
             ]
           }
         }
