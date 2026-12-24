@@ -7272,13 +7272,16 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-24T17:05:00",
-      "estimated": "2026-12-24T20:30:00",
-      "actual": "2026-12-24T21:53:00",
+      "estimated": null,
+      "actual": null,
       "dispatch_status": {
-        "en": "Departed",
-        "fa": "پرواز کرد"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Wait for Announce",
+        "fa": "در انتظار اعلام"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -7403,6 +7406,36 @@
                 "fa": "آماده پرواز"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T22:11:00+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-24T20:30:00",
+              null
+            ],
+            "actual": [
+              "2026-12-24T21:53:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Wait for Announce",
+                "fa": "در انتظار اعلام"
+              }
             ]
           }
         }
