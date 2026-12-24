@@ -1330,8 +1330,8 @@
       "gate": "23",
       "check_in_text": "61-65",
       "chute_text": "06-07",
-      "check_in_start": "2026-12-25T02:50:00",
-      "check_in_end": "2026-12-25T05:05:00",
+      "check_in_start": "2026-12-25T05:00:00",
+      "check_in_end": "2026-12-25T07:15:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
@@ -1362,6 +1362,19 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T00:11:03+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-25T02:50:00",
+              "2026-12-25T05:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-25T05:05:00",
+              "2026-12-25T07:15:00"
             ]
           }
         }
@@ -1828,15 +1841,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "61-64",
-      "chute_text": "06",
+      "check_in_text": "31-34",
+      "chute_text": "23",
       "check_in_start": "2026-12-25T06:10:00",
       "check_in_end": "2026-12-25T08:25:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T00:11:03+03:30",
+          "changes": {
+            "check_in_text": [
+              "61-64",
+              "31-34"
+            ],
+            "chute_text": [
+              "06",
+              "23"
+            ]
+          }
+        }
+      ]
     },
     "29672": {
       "flight_number": "IRB9710",
