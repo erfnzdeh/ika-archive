@@ -5769,8 +5769,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5816,6 +5816,21 @@
             "check_in_end": [
               "2026-12-24T14:45:00",
               "2026-12-24T15:45:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T15:51:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
