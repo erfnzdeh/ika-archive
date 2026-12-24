@@ -1506,8 +1506,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1575,6 +1575,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-24T14:51:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1601,8 +1616,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1670,6 +1685,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-24T14:51:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1731,8 +1761,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-23T21:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-24T14:41:16+03:30",
+      "gone_at": "2026-12-24T14:51:03+03:30",
       "history": [
         {
           "at": "2026-12-24T13:21:02+03:30",
@@ -1826,10 +1856,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -1911,6 +1938,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-24T14:51:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -1937,8 +1976,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1979,6 +2018,21 @@
             "belt": [
               "6",
               "5"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T14:51:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
             ]
           }
         }
@@ -5428,8 +5482,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5487,6 +5541,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-24T14:51:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5507,11 +5576,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-24T15:30:00",
-      "estimated": null,
+      "estimated": "2026-12-24T16:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": {
         "en": "Check-in Now",
@@ -5523,7 +5592,7 @@
       "check_in_text": "71-74",
       "chute_text": "03",
       "check_in_start": "2026-12-24T12:30:00",
-      "check_in_end": "2026-12-24T14:45:00",
+      "check_in_end": "2026-12-24T15:45:00",
       "gate_end": null,
       "first_seen": "2026-12-23T20:51:03+03:30",
       "last_seen": null,
@@ -5538,6 +5607,29 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T14:51:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-24T16:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "check_in_end": [
+              "2026-12-24T14:45:00",
+              "2026-12-24T15:45:00"
             ]
           }
         }
@@ -5613,11 +5705,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-24T17:05:00",
-      "estimated": null,
+      "estimated": "2026-12-24T20:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": {
         "en": "Check-in Now",
@@ -5657,6 +5749,25 @@
             "chute_text": [
               "29",
               "29-30"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T14:51:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-24T20:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
             ]
           }
         }
