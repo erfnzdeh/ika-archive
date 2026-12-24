@@ -1,0 +1,42 @@
+{
+  "arrivals": {},
+  "departures": {
+    "29660": {
+      "flight_number": "IRB9760",
+      "iata_code": "B99760",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Antalya",
+        "fa": "آنتاليا"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-25T00:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "14",
+      "check_in_text": "21-23",
+      "chute_text": "26",
+      "check_in_start": "2026-12-24T21:05:00",
+      "check_in_end": "2026-12-24T23:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-24T20:31:12+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}
