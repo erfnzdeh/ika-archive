@@ -3868,8 +3868,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-24T22:41:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-24T23:31:01+03:30",
+      "gone_at": "2026-12-24T23:40:59+03:30",
       "history": [
         {
           "at": "2026-12-24T22:51:00+03:30",
@@ -4034,19 +4034,49 @@
       },
       "scheduled": "2026-12-24T23:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-24T23:36:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-23T21:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T23:40:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-24T23:36:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28125": {
       "flight_number": "IRB9701",
