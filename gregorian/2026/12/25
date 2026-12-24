@@ -1291,8 +1291,8 @@
       "check_in_end": "2026-12-24T23:15:00",
       "gate_end": null,
       "first_seen": "2026-12-24T20:31:12+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-25T01:31:01+03:30",
+      "gone_at": "2026-12-25T01:41:07+03:30",
       "history": [
         {
           "at": "2026-12-24T21:11:00+03:30",
@@ -1549,8 +1549,8 @@
       "gate": "12",
       "check_in_text": "21-24",
       "chute_text": "26",
-      "check_in_start": "2026-12-25T03:10:00",
-      "check_in_end": "2026-12-25T05:40:00",
+      "check_in_start": "2026-12-25T05:40:00",
+      "check_in_end": "2026-12-25T08:10:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
@@ -1572,6 +1572,19 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T01:41:07+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-25T03:10:00",
+              "2026-12-25T05:40:00"
+            ],
+            "check_in_end": [
+              "2026-12-25T05:40:00",
+              "2026-12-25T08:10:00"
             ]
           }
         }
@@ -2014,7 +2027,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "12",
+      "gate": "21",
       "check_in_text": "21-24",
       "chute_text": "26",
       "check_in_start": "2026-12-25T06:15:00",
@@ -2023,7 +2036,17 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T01:41:07+03:30",
+          "changes": {
+            "gate": [
+              "12",
+              "21"
+            ]
+          }
+        }
+      ]
     },
     "29673": {
       "flight_number": "TBZ6617",
