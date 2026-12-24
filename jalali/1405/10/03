@@ -476,8 +476,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -523,6 +523,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T04:01:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -636,11 +651,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "1",
+      "belt": "6",
       "first_seen": "2026-12-23T21:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T04:01:03+03:30",
+          "changes": {
+            "belt": [
+              "1",
+              "6"
+            ]
+          }
+        }
+      ]
     },
     "28105": {
       "flight_number": "TBN7246",
@@ -1869,23 +1894,20 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-24T06:50:00",
-      "estimated": null,
+      "estimated": "2026-12-24T08:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
-      "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
       "check_in_text": "55-58",
       "chute_text": "09",
-      "check_in_start": "2026-12-24T03:50:00",
-      "check_in_end": "2026-12-24T05:50:00",
+      "check_in_start": "2026-12-24T05:10:00",
+      "check_in_end": "2026-12-24T07:40:00",
       "gate_end": null,
       "first_seen": "2026-12-23T20:51:03+03:30",
       "last_seen": null,
@@ -1900,6 +1922,40 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T04:01:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-24T08:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              null
+            ],
+            "check_in_start": [
+              "2026-12-24T03:50:00",
+              "2026-12-24T05:10:00"
+            ],
+            "check_in_end": [
+              "2026-12-24T05:50:00",
+              "2026-12-24T07:40:00"
             ]
           }
         }
@@ -1935,7 +1991,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
-      "check_in_text": "41-44",
+      "check_in_text": "41-42",
       "chute_text": "20",
       "check_in_start": "2026-12-24T03:50:00",
       "check_in_end": "2026-12-24T05:50:00",
@@ -1953,6 +2009,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T04:01:03+03:30",
+          "changes": {
+            "check_in_text": [
+              "41-44",
+              "41-42"
             ]
           }
         }
@@ -1975,11 +2040,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-24T07:00:00",
-      "estimated": null,
+      "estimated": "2026-12-24T08:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1987,13 +2052,41 @@
       "gate": "14",
       "check_in_text": "31-34",
       "chute_text": "23",
-      "check_in_start": "2026-12-24T04:00:00",
-      "check_in_end": "2026-12-24T06:00:00",
+      "check_in_start": "2026-12-24T05:00:00",
+      "check_in_end": "2026-12-24T07:00:00",
       "gate_end": null,
       "first_seen": "2026-12-23T20:51:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T04:01:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-24T08:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "check_in_start": [
+              "2026-12-24T04:00:00",
+              "2026-12-24T05:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-24T06:00:00",
+              "2026-12-24T07:00:00"
+            ]
+          }
+        }
+      ]
     },
     "29628": {
       "flight_number": "VRH6805",
@@ -2018,7 +2111,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -2030,7 +2126,20 @@
       "first_seen": "2026-12-23T20:51:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-24T04:01:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29629": {
       "flight_number": "CPN7951",
