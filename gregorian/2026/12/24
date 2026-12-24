@@ -805,8 +805,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -879,6 +879,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-24T07:41:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -905,8 +920,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -937,6 +952,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T07:41:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -2588,8 +2618,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2671,6 +2701,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-24T07:41:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2692,15 +2737,12 @@
       },
       "scheduled": "2026-12-24T07:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-24T07:39:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -2752,6 +2794,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T07:41:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-24T07:39:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -3483,7 +3551,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
-      "check_in_text": "25,27-28",
+      "check_in_text": "27-28",
       "chute_text": "28",
       "check_in_start": "2026-12-24T07:15:00",
       "check_in_end": "2026-12-24T09:25:00",
@@ -3523,6 +3591,15 @@
             "check_in_text": [
               "25-28",
               "25,27-28"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-24T07:41:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "25,27-28",
+              "27-28"
             ]
           }
         }
