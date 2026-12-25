@@ -1126,7 +1126,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
-      "check_in_text": "21-24",
+      "check_in_text": "21-23",
       "chute_text": "26",
       "check_in_start": "2026-12-25T22:00:00",
       "check_in_end": "2026-12-26T00:10:00",
@@ -1144,6 +1144,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T22:11:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-24",
+              "21-23"
             ]
           }
         }
