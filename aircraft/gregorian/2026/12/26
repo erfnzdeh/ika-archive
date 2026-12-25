@@ -1,0 +1,38 @@
+{
+  "arrivals": {
+    "28177": {
+      "flight_number": "IRM130",
+      "registration": "EP-MTA",
+      "type": "B772",
+      "icao24": "733681",
+      "tracked_from": "2026-12-25T19:00:55+03:30",
+      "tracked_to": "2026-12-25T20:51:09+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28179": {
+      "flight_number": "IRM080",
+      "registration": "EP-MTB",
+      "type": "B772",
+      "icao24": "733682",
+      "tracked_from": "2026-12-25T19:08:22+03:30",
+      "tracked_to": "2026-12-25T19:18:57+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28180": {
+      "flight_number": "IRM076",
+      "registration": "EP-MMG",
+      "type": "A346",
+      "icao24": "7335a7",
+      "tracked_from": "2026-12-25T20:28:18+03:30",
+      "tracked_to": "2026-12-25T20:33:12+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    }
+  },
+  "departures": {}
+}
