@@ -621,8 +621,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-24T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-25T07:11:03+03:30",
+      "gone_at": "2026-12-25T07:20:59+03:30",
       "history": [
         {
           "at": "2026-12-24T23:31:01+03:30",
@@ -736,8 +736,8 @@
         "fa": "زودتر"
       },
       "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -768,6 +768,21 @@
               {
                 "en": "New Time",
                 "fa": "زمان جدید"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T07:20:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
               }
             ]
           }
@@ -1880,10 +1895,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "61-64",
+      "check_in_text": "64",
       "chute_text": "06",
       "check_in_start": "2026-12-25T05:00:00",
-      "check_in_end": "2026-12-25T07:15:00",
+      "check_in_end": "2026-12-25T07:30:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
@@ -1952,6 +1967,19 @@
             "chute_text": [
               "06-07",
               "06"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T07:20:59+03:30",
+          "changes": {
+            "check_in_text": [
+              "61-64",
+              "64"
+            ],
+            "check_in_end": [
+              "2026-12-25T07:15:00",
+              "2026-12-25T07:30:00"
             ]
           }
         }
@@ -2300,15 +2328,12 @@
       },
       "scheduled": "2026-12-25T07:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-25T07:17:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
@@ -2375,6 +2400,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T07:20:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-25T07:17:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -2610,8 +2661,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2688,6 +2739,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T07:20:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
