@@ -3276,8 +3276,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3345,6 +3345,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-25T23:01:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3375,8 +3390,8 @@
       "type": "operational",
       "belt": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-25T22:51:01+03:30",
+      "gone_at": "2026-12-25T23:01:00+03:30",
       "history": [
         {
           "at": "2026-12-25T15:30:59+03:30",
@@ -3422,8 +3437,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3457,6 +3472,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-25T23:01:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3476,11 +3506,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-25T23:00:00",
-      "estimated": null,
+      "estimated": "2026-12-25T23:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3489,7 +3519,27 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T23:01:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-25T23:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28171": {
       "flight_number": "VRH6814",
