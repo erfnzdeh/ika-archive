@@ -250,7 +250,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-25T01:30:00",
-      "estimated": "2026-12-25T07:00:00",
+      "estimated": "2026-12-25T08:00:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -263,7 +263,17 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T06:41:00+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-25T07:00:00",
+              "2026-12-25T08:00:00"
+            ]
+          }
+        }
+      ]
     },
     "28139": {
       "flight_number": "QSM2214",
@@ -710,20 +720,50 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-25T09:00:00",
-      "estimated": null,
+      "estimated": "2026-12-25T07:25:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Early",
+        "fa": "زودتر"
       },
-      "remark": null,
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T06:41:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-25T07:25:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28144": {
       "flight_number": "CPN7952",
@@ -2305,8 +2345,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2343,6 +2383,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T06:41:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
