@@ -1328,8 +1328,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1378,6 +1378,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-25T14:21:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1397,7 +1412,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-25T13:20:00",
-      "estimated": null,
+      "estimated": "2026-12-25T15:50:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1432,6 +1447,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T14:21:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-25T15:50:00"
             ]
           }
         }
@@ -5330,7 +5354,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "2",
@@ -5342,7 +5369,20 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T14:21:02+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29682": {
       "flight_number": "SHR5291",
