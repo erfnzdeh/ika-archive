@@ -1782,10 +1782,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -1876,6 +1873,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-25T16:01:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -1946,11 +1955,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-25T15:45:00",
-      "estimated": null,
+      "estimated": "2026-12-25T16:20:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1959,7 +1968,27 @@
       "first_seen": "2026-12-24T21:41:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T16:01:04+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-25T16:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28154": {
       "flight_number": "IRM099",
@@ -5395,8 +5424,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5472,6 +5501,21 @@
             "check_in_end": [
               "2026-12-25T14:30:00",
               "2026-12-25T16:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T16:01:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
@@ -5808,16 +5852,16 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
       },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "61-65",
+      "check_in_text": "62",
       "chute_text": "06-07",
       "check_in_start": "2026-12-25T13:00:00",
-      "check_in_end": "2026-12-25T15:15:00",
+      "check_in_end": "2026-12-25T16:05:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
@@ -5847,6 +5891,29 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T16:01:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "61-65",
+              "62"
+            ],
+            "check_in_end": [
+              "2026-12-25T15:15:00",
+              "2026-12-25T16:05:00"
             ]
           }
         }
@@ -6034,7 +6101,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
@@ -6046,7 +6116,20 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T16:01:04+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29696": {
       "flight_number": "VRH6813",
@@ -6071,7 +6154,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -6083,7 +6169,20 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T16:01:04+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29685": {
       "flight_number": "IRA769",
@@ -6112,15 +6211,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "21-24",
+      "check_in_text": "21-28",
       "chute_text": "26",
-      "check_in_start": "2026-12-25T17:15:00",
+      "check_in_start": "2026-12-25T16:10:00",
       "check_in_end": "2026-12-24T19:45:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T16:01:04+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-24",
+              "21-28"
+            ],
+            "check_in_start": [
+              "2026-12-25T17:15:00",
+              "2026-12-25T16:10:00"
+            ]
+          }
+        }
+      ]
     },
     "29697": {
       "flight_number": "IZG3020",
