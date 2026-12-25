@@ -4359,8 +4359,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4412,6 +4412,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T12:31:15+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -4724,7 +4739,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "31-35",
+      "check_in_text": "31-34",
       "chute_text": "23-24",
       "check_in_start": "2026-12-25T12:55:00",
       "check_in_end": "2026-12-25T15:05:00",
@@ -4732,7 +4747,17 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T12:31:15+03:30",
+          "changes": {
+            "check_in_text": [
+              "31-35",
+              "31-34"
+            ]
+          }
+        }
+      ]
     },
     "29680": {
       "flight_number": "IRB9724",
@@ -4761,7 +4786,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
-      "check_in_text": "21-24",
+      "check_in_text": "21-23",
       "chute_text": "26",
       "check_in_start": "2026-12-25T13:00:00",
       "check_in_end": "2026-12-25T15:10:00",
@@ -4769,7 +4794,17 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T12:31:15+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-24",
+              "21-23"
+            ]
+          }
+        }
+      ]
     },
     "29681": {
       "flight_number": "TBN7273",
