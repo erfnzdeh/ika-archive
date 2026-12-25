@@ -616,10 +616,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -699,6 +696,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T06:51:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -2437,7 +2446,7 @@
       "check_in_text": "41-43",
       "chute_text": "20",
       "check_in_start": "2026-12-25T04:50:00",
-      "check_in_end": "2026-12-25T06:50:00",
+      "check_in_end": "2026-12-25T07:00:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
@@ -2485,6 +2494,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-25T06:51:00+03:30",
+          "changes": {
+            "check_in_end": [
+              "2026-12-25T06:50:00",
+              "2026-12-25T07:00:00"
+            ]
+          }
         }
       ]
     },
@@ -2521,7 +2539,7 @@
       "check_in_text": "46-48",
       "chute_text": "22",
       "check_in_start": "2026-12-25T05:00:00",
-      "check_in_end": "2026-12-25T07:00:00",
+      "check_in_end": "2026-12-25T07:10:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
@@ -2567,6 +2585,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T06:51:00+03:30",
+          "changes": {
+            "check_in_end": [
+              "2026-12-25T07:00:00",
+              "2026-12-25T07:10:00"
             ]
           }
         }
