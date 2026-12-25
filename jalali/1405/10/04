@@ -22,7 +22,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -45,6 +48,18 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T03:30:59+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
               }
             ]
           }
@@ -204,10 +219,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -268,6 +280,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T03:30:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1755,7 +1779,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
-      "check_in_text": "31-35",
+      "check_in_text": "31-36",
       "chute_text": "23-24",
       "check_in_start": "2026-12-25T03:15:00",
       "check_in_end": "2026-12-25T05:45:00",
@@ -1773,6 +1797,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T03:30:59+03:30",
+          "changes": {
+            "check_in_text": [
+              "31-35",
+              "31-36"
             ]
           }
         }
