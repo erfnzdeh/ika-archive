@@ -941,11 +941,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-25T10:40:00",
-      "estimated": null,
+      "estimated": "2026-12-25T11:20:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -954,7 +954,27 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T11:00:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-25T11:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28145": {
       "flight_number": "OMS541",
@@ -3644,8 +3664,8 @@
       "check_in_end": "2026-12-25T08:25:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-25T10:51:01+03:30",
+      "gone_at": "2026-12-25T11:00:59+03:30",
       "history": [
         {
           "at": "2026-12-25T01:41:07+03:30",
@@ -4308,7 +4328,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -4320,7 +4343,20 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T11:00:59+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29693": {
       "flight_number": "TBN7265",
