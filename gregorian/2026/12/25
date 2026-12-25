@@ -1166,10 +1166,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -1249,6 +1246,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T14:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1544,8 +1553,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1591,6 +1600,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T14:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -4470,18 +4494,15 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
-      "remark": {
-        "en": "Wait for Announce",
-        "fa": "در انتظار اعلام"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "9",
-      "check_in_text": "107-110",
-      "chute_text": "03",
+      "gate": null,
+      "check_in_text": null,
+      "chute_text": null,
       "check_in_start": "2026-12-25T08:00:00",
       "check_in_end": "2026-12-25T10:00:00",
       "gate_end": null,
@@ -4607,6 +4628,40 @@
             ],
             "gone_at": [
               "2026-12-25T12:50:59+03:30",
+              null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T14:31:02+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Wait for Announce",
+                "fa": "در انتظار اعلام"
+              },
+              null
+            ],
+            "gate": [
+              "9",
+              null
+            ],
+            "check_in_text": [
+              "107-110",
+              null
+            ],
+            "chute_text": [
+              "03",
               null
             ]
           }
@@ -5053,8 +5108,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5095,6 +5150,21 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T14:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
@@ -5407,7 +5477,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
@@ -5419,7 +5492,20 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T14:31:02+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29683": {
       "flight_number": "QSM2215",
