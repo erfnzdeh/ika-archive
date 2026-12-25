@@ -1,0 +1,2207 @@
+{
+  "arrivals": {
+    "28199": {
+      "flight_number": "CPN7901",
+      "iata_code": "CPN7901",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T00:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "2",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28200": {
+      "flight_number": "TBN7266",
+      "iata_code": "HH7266",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T01:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28201": {
+      "flight_number": "IRA5328",
+      "iata_code": "IR5328",
+      "airline": {
+        "en": "IRAN AIR",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T01:15:00",
+      "estimated": "2026-12-26T02:30:00",
+      "actual": null,
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "2",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28174": {
+      "flight_number": "SHR5290",
+      "iata_code": "SR5290",
+      "airline": {
+        "en": "SOROUSH AIR",
+        "fa": "هواپیمایی سروش"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T01:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28175": {
+      "flight_number": "TBZ6618",
+      "iata_code": "I36618",
+      "airline": {
+        "en": "ATA AIRLINES",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T01:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28176": {
+      "flight_number": "QSM2214",
+      "iata_code": "QB2214",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T02:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28177": {
+      "flight_number": "IRM130",
+      "iata_code": "W5130",
+      "airline": {
+        "en": "MAHAN AIR",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Hanoi",
+        "fa": "هانوی"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T02:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28178": {
+      "flight_number": "IRA768",
+      "iata_code": "IR768",
+      "airline": {
+        "en": "IRAN AIR",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T03:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "5",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28179": {
+      "flight_number": "IRM080",
+      "iata_code": "W5080",
+      "airline": {
+        "en": "MAHAN AIR",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Guangzhou",
+        "fa": "گوآنگجو"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T04:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "6",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28180": {
+      "flight_number": "IRM076",
+      "iata_code": "W5076",
+      "airline": {
+        "en": "MAHAN AIR",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Shanghai",
+        "fa": "شانگهای"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T05:20:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28181": {
+      "flight_number": "IRB9703",
+      "iata_code": "B99703",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T10:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28183": {
+      "flight_number": "TBN7232",
+      "iata_code": "HH7232",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T11:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28202": {
+      "flight_number": "AXV9201",
+      "iata_code": "AV9201",
+      "airline": {
+        "en": "AVA AIRLINES",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T11:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "2",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28184": {
+      "flight_number": "MRJ4851",
+      "iata_code": "JI4851",
+      "airline": {
+        "en": "MERAJ AIR",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Kandahar",
+        "fa": "قندهار"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T12:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28185": {
+      "flight_number": "IRM1102",
+      "iata_code": "W51102",
+      "airline": {
+        "en": "MAHAN AIR",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Kabul",
+        "fa": "کابل"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T13:25:00",
+      "estimated": "2026-12-26T14:40:00",
+      "actual": null,
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "5",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28203": {
+      "flight_number": "SHI7387",
+      "iata_code": "IS7387",
+      "airline": {
+        "en": "SEPEHRAN",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T13:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28186": {
+      "flight_number": "IRB9799",
+      "iata_code": "B99799",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Tashkent",
+        "fa": "تاشکند"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T14:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28187": {
+      "flight_number": "SHR5292",
+      "iata_code": "SR5292",
+      "airline": {
+        "en": "SOROUSH AIR",
+        "fa": "هواپیمایی سروش"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T14:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28188": {
+      "flight_number": "IRA718",
+      "iata_code": "IR718",
+      "airline": {
+        "en": "IRAN AIR",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T14:35:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28189": {
+      "flight_number": "CPN7950",
+      "iata_code": "CPN7950",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T15:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28190": {
+      "flight_number": "VRH6818",
+      "iata_code": "VR6818",
+      "airline": {
+        "en": "Varesh Airlines",
+        "fa": "وارش"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T16:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "6",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28191": {
+      "flight_number": "IRM099",
+      "iata_code": "W5099",
+      "airline": {
+        "en": "MAHAN AIR",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Moscow",
+        "fa": "مسکو"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T16:30:00",
+      "estimated": "2026-12-26T17:30:00",
+      "actual": null,
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28192": {
+      "flight_number": "IRB9711",
+      "iata_code": "B99711",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T17:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "5",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28193": {
+      "flight_number": "IZG3071",
+      "iata_code": "ZV3071",
+      "airline": {
+        "en": "ZAGROS AIRLINES",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T18:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "6",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28194": {
+      "flight_number": "QSM2212",
+      "iata_code": "QB2212",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T18:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28204": {
+      "flight_number": "CPN7919",
+      "iata_code": "CPN7919",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T18:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28205": {
+      "flight_number": "MRJ4802",
+      "iata_code": "JI4802",
+      "airline": {
+        "en": "MERAJ AIR",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T19:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "2",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28206": {
+      "flight_number": "VRH6814",
+      "iata_code": "VR6814",
+      "airline": {
+        "en": "Varesh Airlines",
+        "fa": "وارش"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T19:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28195": {
+      "flight_number": "IRB9791",
+      "iata_code": "B99791",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Ankara",
+        "fa": "آنکارا"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T22:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28207": {
+      "flight_number": "CPN7901",
+      "iata_code": "CPN7901",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T22:50:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "2",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28196": {
+      "flight_number": "TBN7274",
+      "iata_code": "HH7274",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T23:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28197": {
+      "flight_number": "CPN7952",
+      "iata_code": "CPN7952",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T23:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28208": {
+      "flight_number": "IZG3021",
+      "iata_code": "ZV3021",
+      "airline": {
+        "en": "ZAGROS AIRLINES",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T23:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28198": {
+      "flight_number": "IRB9701",
+      "iata_code": "B99701",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T23:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "5",
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  },
+  "departures": {
+    "29700": {
+      "flight_number": "IRB9702",
+      "iata_code": "B99702",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T01:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "24",
+      "check_in_text": "21-24",
+      "chute_text": "26",
+      "check_in_start": "2026-12-25T22:00:00",
+      "check_in_end": "2026-12-26T00:10:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29701": {
+      "flight_number": "IRB9798",
+      "iata_code": "B99798",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Tashkent",
+        "fa": "تاشکند"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T05:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "26",
+      "check_in_text": "15-18",
+      "chute_text": "30",
+      "check_in_start": "2026-12-26T02:55:00",
+      "check_in_end": "2026-12-26T05:05:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29702": {
+      "flight_number": "SHR5293",
+      "iata_code": "SR5293",
+      "airline": {
+        "en": "SOROUSH AIR",
+        "fa": "هواپیمایی سروش"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T06:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "13",
+      "check_in_text": "61-64",
+      "chute_text": "06",
+      "check_in_start": "2026-12-26T03:15:00",
+      "check_in_end": "2026-12-26T05:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29703": {
+      "flight_number": "IRA719",
+      "iata_code": "IR719",
+      "airline": {
+        "en": "IRAN AIR",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T06:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "21",
+      "check_in_text": "21-24",
+      "chute_text": "26",
+      "check_in_start": "2026-12-26T03:15:00",
+      "check_in_end": "2026-12-26T05:45:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29704": {
+      "flight_number": "IRM1101",
+      "iata_code": "W51101",
+      "airline": {
+        "en": "MAHAN AIR",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Kabul",
+        "fa": "کابل"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T06:50:00",
+      "estimated": "2026-12-26T08:10:00",
+      "actual": null,
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "12",
+      "check_in_text": "31-34",
+      "chute_text": "23",
+      "check_in_start": "2026-12-26T03:50:00",
+      "check_in_end": "2026-12-26T05:50:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29705": {
+      "flight_number": "IRM098",
+      "iata_code": "W5098",
+      "airline": {
+        "en": "MAHAN AIR",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Moscow",
+        "fa": "مسکو"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T07:00:00",
+      "estimated": "2026-12-26T08:00:00",
+      "actual": null,
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "14",
+      "check_in_text": "41-44",
+      "chute_text": "20",
+      "check_in_start": "2026-12-26T04:00:00",
+      "check_in_end": "2026-12-26T06:00:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29706": {
+      "flight_number": "MRJ4850",
+      "iata_code": "JI4850",
+      "airline": {
+        "en": "MERAJ AIR",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Kandahar",
+        "fa": "قندهار"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T07:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "23",
+      "check_in_text": "71-74",
+      "chute_text": "03",
+      "check_in_start": "2026-12-26T04:15:00",
+      "check_in_end": "2026-12-26T06:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29724": {
+      "flight_number": "CPN7918",
+      "iata_code": "CPN7918",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T07:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "2",
+      "check_in_text": "113-115",
+      "chute_text": "01",
+      "check_in_start": "2026-12-26T04:45:00",
+      "check_in_end": "2026-12-26T07:00:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29707": {
+      "flight_number": "TBN7231",
+      "iata_code": "HH7231",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T08:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "22",
+      "check_in_text": "55-58",
+      "chute_text": "10",
+      "check_in_start": "2026-12-26T05:15:00",
+      "check_in_end": "2026-12-26T07:30:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29708": {
+      "flight_number": "QSM2213",
+      "iata_code": "QB2213",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T08:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "11",
+      "check_in_text": "61-64",
+      "chute_text": "06",
+      "check_in_start": "2026-12-26T05:45:00",
+      "check_in_end": "2026-12-26T07:45:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29725": {
+      "flight_number": "MRJ4803",
+      "iata_code": "JI4803",
+      "airline": {
+        "en": "MERAJ AIR",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T08:50:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "3",
+      "check_in_text": "132-135",
+      "chute_text": "14",
+      "check_in_start": "2026-12-26T05:50:00",
+      "check_in_end": "2026-12-26T07:50:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29709": {
+      "flight_number": "IRB9710",
+      "iata_code": "B99710",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T09:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "26",
+      "check_in_text": "21-24",
+      "chute_text": "26",
+      "check_in_start": "2026-12-26T06:15:00",
+      "check_in_end": "2026-12-26T08:25:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29726": {
+      "flight_number": "SHI7386",
+      "iata_code": "IS7386",
+      "airline": {
+        "en": "SEPEHRAN",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T09:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "7",
+      "check_in_text": "118-120",
+      "chute_text": "02",
+      "check_in_start": "2026-12-26T06:45:00",
+      "check_in_end": "2026-12-26T08:45:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29727": {
+      "flight_number": "VRH6813",
+      "iata_code": "VR6813",
+      "airline": {
+        "en": "Varesh Airlines",
+        "fa": "وارش"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T10:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "3",
+      "check_in_text": "123-125",
+      "chute_text": "03",
+      "check_in_start": "2026-12-26T07:00:00",
+      "check_in_end": "2026-12-26T09:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29710": {
+      "flight_number": "TBZ6617",
+      "iata_code": "I36617",
+      "airline": {
+        "en": "ATA AIRLINES",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T10:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "14",
+      "check_in_text": "41-44",
+      "chute_text": "20",
+      "check_in_start": "2026-12-26T07:05:00",
+      "check_in_end": "2026-12-26T09:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29711": {
+      "flight_number": "IZG3070",
+      "iata_code": "ZV3070",
+      "airline": {
+        "en": "ZAGROS AIRLINES",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T10:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "12",
+      "check_in_text": "31-34",
+      "chute_text": "23",
+      "check_in_start": "2026-12-26T07:30:00",
+      "check_in_end": "2026-12-26T09:30:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29712": {
+      "flight_number": "VRH6817",
+      "iata_code": "VR6817",
+      "airline": {
+        "en": "Varesh Airlines",
+        "fa": "وارش"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T10:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "11",
+      "check_in_text": "51-53",
+      "chute_text": "08",
+      "check_in_start": "2026-12-26T07:30:00",
+      "check_in_end": "2026-12-26T09:45:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29713": {
+      "flight_number": "CPN7951",
+      "iata_code": "CPN7951",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T11:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "22",
+      "check_in_text": "71-74",
+      "chute_text": "03",
+      "check_in_start": "2026-12-26T08:05:00",
+      "check_in_end": "2026-12-26T10:20:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29728": {
+      "flight_number": "AXV9200",
+      "iata_code": "AV9200",
+      "airline": {
+        "en": "AVA AIRLINES",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T13:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "9",
+      "check_in_text": "113-115",
+      "chute_text": "01",
+      "check_in_start": "2026-12-26T10:00:00",
+      "check_in_end": "2026-12-26T12:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29729": {
+      "flight_number": "CPN7900",
+      "iata_code": "CPN7900",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T13:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "1",
+      "check_in_text": "118-120",
+      "chute_text": "02",
+      "check_in_start": "2026-12-26T10:00:00",
+      "check_in_end": "2026-12-26T12:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29730": {
+      "flight_number": "TBN7265",
+      "iata_code": "HH7265",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T15:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "2",
+      "check_in_text": "123-125",
+      "chute_text": "03",
+      "check_in_start": "2026-12-26T12:25:00",
+      "check_in_end": "2026-12-26T14:40:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29715": {
+      "flight_number": "IRB9790",
+      "iata_code": "B99790",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Ankara",
+        "fa": "آنکارا"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T15:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "14",
+      "check_in_text": "31-34",
+      "chute_text": "23",
+      "check_in_start": "2026-12-26T12:55:00",
+      "check_in_end": "2026-12-26T15:05:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29716": {
+      "flight_number": "IRB9700",
+      "iata_code": "B99700",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T16:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "12",
+      "check_in_text": "21-24",
+      "chute_text": "26",
+      "check_in_start": "2026-12-26T13:00:00",
+      "check_in_end": "2026-12-26T15:10:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29717": {
+      "flight_number": "TBN7273",
+      "iata_code": "HH7273",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T16:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "22",
+      "check_in_text": "41-44",
+      "chute_text": "20",
+      "check_in_start": "2026-12-26T13:05:00",
+      "check_in_end": "2026-12-26T15:20:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29718": {
+      "flight_number": "SHR5291",
+      "iata_code": "SR5291",
+      "airline": {
+        "en": "SOROUSH AIR",
+        "fa": "هواپیمایی سروش"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T17:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "11",
+      "check_in_text": "51-54",
+      "chute_text": "08",
+      "check_in_start": "2026-12-26T14:30:00",
+      "check_in_end": "2026-12-26T16:30:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29719": {
+      "flight_number": "QSM2215",
+      "iata_code": "QB2215",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T19:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "11",
+      "check_in_text": "61-65",
+      "chute_text": "06-07",
+      "check_in_start": "2026-12-26T16:00:00",
+      "check_in_end": "2026-12-26T18:00:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29720": {
+      "flight_number": "IRA769",
+      "iata_code": "IR769",
+      "airline": {
+        "en": "IRAN AIR",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T19:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "14",
+      "check_in_text": "31-34",
+      "chute_text": "23",
+      "check_in_start": "2026-12-26T16:15:00",
+      "check_in_end": "2026-12-26T18:45:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29731": {
+      "flight_number": "IZG3020",
+      "iata_code": "ZV3020",
+      "airline": {
+        "en": "ZAGROS AIRLINES",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-26T20:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "7",
+      "check_in_text": "118-121",
+      "chute_text": "02",
+      "check_in_start": "2026-12-26T17:00:00",
+      "check_in_end": "2026-12-26T19:00:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29721": {
+      "flight_number": "CPN7953",
+      "iata_code": "CPN7953",
+      "airline": {
+        "en": "CASPIAN AIRLINES",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T20:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "26",
+      "check_in_text": "71-74",
+      "chute_text": "03",
+      "check_in_start": "2026-12-26T17:05:00",
+      "check_in_end": "2026-12-26T19:20:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29722": {
+      "flight_number": "IRB9774",
+      "iata_code": "B99774",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Kuala Lumpur",
+        "fa": "کوالالامپور"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T20:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "13",
+      "check_in_text": "21-24",
+      "chute_text": "26",
+      "check_in_start": "2026-12-26T17:30:00",
+      "check_in_end": "2026-12-26T19:40:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29723": {
+      "flight_number": "IRM091",
+      "iata_code": "W5091",
+      "airline": {
+        "en": "MAHAN AIR",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Guangzhou",
+        "fa": "گوآنگجو"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-26T21:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "25",
+      "check_in_text": "41-45",
+      "chute_text": "20-21",
+      "check_in_start": "2026-12-26T18:10:00",
+      "check_in_end": "2026-12-26T20:10:00",
+      "gate_end": null,
+      "first_seen": "2026-12-25T19:00:59+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}
