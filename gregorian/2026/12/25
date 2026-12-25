@@ -1781,8 +1781,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "61-65",
-      "chute_text": "06-07",
+      "check_in_text": "61-64",
+      "chute_text": "06",
       "check_in_start": "2026-12-25T05:00:00",
       "check_in_end": "2026-12-25T07:15:00",
       "gate_end": null,
@@ -1840,6 +1840,19 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T06:01:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "61-65",
+              "61-64"
+            ],
+            "chute_text": [
+              "06-07",
+              "06"
             ]
           }
         }
@@ -2055,7 +2068,7 @@
       "check_in_text": "31-37",
       "chute_text": "23-24",
       "check_in_start": "2026-12-25T03:15:00",
-      "check_in_end": "2026-12-25T05:45:00",
+      "check_in_end": "2026-12-25T06:00:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
@@ -2105,6 +2118,15 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-25T06:01:01+03:30",
+          "changes": {
+            "check_in_end": [
+              "2026-12-25T05:45:00",
+              "2026-12-25T06:00:00"
+            ]
+          }
         }
       ]
     },
@@ -2132,8 +2154,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2155,6 +2177,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T06:01:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
@@ -2458,7 +2495,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "1",
@@ -2470,7 +2510,20 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T06:01:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29690": {
       "flight_number": "CPN7918",
@@ -2536,8 +2589,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "31-34",
-      "chute_text": "23",
+      "check_in_text": "66-68",
+      "chute_text": "07",
       "check_in_start": "2026-12-25T06:10:00",
       "check_in_end": "2026-12-25T08:25:00",
       "gate_end": null,
@@ -2555,6 +2608,19 @@
             "chute_text": [
               "06",
               "23"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T06:01:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "31-34",
+              "66-68"
+            ],
+            "chute_text": [
+              "23",
+              "07"
             ]
           }
         }
