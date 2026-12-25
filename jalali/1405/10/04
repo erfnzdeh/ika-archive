@@ -952,8 +952,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-24T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-25T12:41:00+03:30",
+      "gone_at": "2026-12-25T12:50:59+03:30",
       "history": [
         {
           "at": "2026-12-25T11:00:59+03:30",
@@ -1160,11 +1160,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-25T12:20:00",
-      "estimated": null,
+      "estimated": "2026-12-25T13:25:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1173,7 +1173,27 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T12:50:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-25T13:25:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28147": {
       "flight_number": "TBN7282",
@@ -4259,8 +4279,8 @@
       "check_in_end": "2026-12-25T10:00:00",
       "gate_end": null,
       "first_seen": "2026-12-24T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-25T12:41:00+03:30",
+      "gone_at": "2026-12-25T12:50:59+03:30",
       "history": [
         {
           "at": "2026-12-25T08:01:10+03:30",
