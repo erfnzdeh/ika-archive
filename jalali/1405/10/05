@@ -202,11 +202,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-26T02:25:00",
-      "estimated": null,
+      "estimated": "2026-12-26T02:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -215,7 +215,27 @@
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T21:11:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-26T02:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28178": {
       "flight_number": "IRA768",
@@ -295,11 +315,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-26T05:20:00",
-      "estimated": null,
+      "estimated": "2026-12-26T06:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -308,7 +328,27 @@
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T21:11:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-26T06:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28181": {
       "flight_number": "IRB9703",

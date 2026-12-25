@@ -2947,8 +2947,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-24T21:11:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-25T21:01:01+03:30",
+      "gone_at": "2026-12-25T21:11:10+03:30",
       "history": [
         {
           "at": "2026-12-25T19:30:31+03:30",
@@ -3251,11 +3251,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-25T21:05:00",
-      "estimated": null,
+      "estimated": "2026-12-25T22:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3264,7 +3264,27 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T21:11:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-25T22:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28169": {
       "flight_number": "MRJ4812",
@@ -8136,15 +8156,12 @@
       },
       "scheduled": "2026-12-25T21:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-25T21:09:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -8211,6 +8228,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T21:11:10+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-25T21:09:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
