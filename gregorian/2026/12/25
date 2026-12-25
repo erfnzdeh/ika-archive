@@ -2072,10 +2072,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -2155,6 +2152,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T17:21:14+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -2248,7 +2257,7 @@
       },
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "1",
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -2276,6 +2285,15 @@
                 "en": "Landed",
                 "fa": "فرود آمد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T17:21:14+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              "1"
             ]
           }
         }
@@ -5724,16 +5742,13 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-25T15:15:00",
-      "estimated": "2026-12-25T16:15:00",
+      "estimated": "2026-12-25T18:00:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -5823,6 +5838,22 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T17:21:14+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-25T16:15:00",
+              "2026-12-25T18:00:00"
+            ],
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              null
             ]
           }
         }
@@ -6673,12 +6704,15 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
       "check_in_text": "21-28",
-      "chute_text": "26",
+      "chute_text": "26-27",
       "check_in_start": "2026-12-25T16:10:00",
       "check_in_end": "2026-12-24T19:45:00",
       "gate_end": null,
@@ -6730,6 +6764,22 @@
                 "fa": "در حال پذیرش"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-25T17:21:14+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "chute_text": [
+              "26",
+              "26-27"
             ]
           }
         }
@@ -6864,7 +6914,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
@@ -6876,7 +6929,20 @@
       "first_seen": "2026-12-24T21:11:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-25T17:21:14+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29698": {
       "flight_number": "MEH4180",
