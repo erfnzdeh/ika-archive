@@ -1622,6 +1622,43 @@
       "gone_at": null,
       "history": []
     },
+    "29767": {
+      "flight_number": "MRJ4803",
+      "iata_code": "JI4803",
+      "airline": {
+        "en": "MERAJ AIR",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-27T09:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "3",
+      "check_in_text": "137-140",
+      "chute_text": "15",
+      "check_in_start": "2026-12-27T06:25:00",
+      "check_in_end": "2026-12-27T08:25:00",
+      "gate_end": null,
+      "first_seen": "2026-12-26T21:31:02+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "29744": {
       "flight_number": "TBZ6617",
       "iata_code": "I36617",
