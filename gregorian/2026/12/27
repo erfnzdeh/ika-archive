@@ -859,17 +859,37 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "4",
+      "belt": null,
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T20:41:01+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "belt": [
+              "4",
+              null
+            ]
+          }
+        }
+      ]
     },
     "28232": {
       "flight_number": "IRB9725",
@@ -1813,15 +1833,15 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "14",
-      "check_in_text": "35-38",
-      "chute_text": "24",
+      "gate": null,
+      "check_in_text": null,
+      "chute_text": null,
       "check_in_start": "2026-12-27T11:00:00",
       "check_in_end": "2026-12-27T13:15:00",
       "gate_end": null,
@@ -1846,6 +1866,33 @@
                 "en": "Varesh Airlines",
                 "fa": "وارش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T20:41:01+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "gate": [
+              "14",
+              null
+            ],
+            "check_in_text": [
+              "35-38",
+              null
+            ],
+            "chute_text": [
+              "24",
+              null
             ]
           }
         }
