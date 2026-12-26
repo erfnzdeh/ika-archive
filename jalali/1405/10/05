@@ -811,14 +811,14 @@
       },
       "scheduled": "2026-12-26T03:40:00",
       "estimated": "2026-12-26T06:30:00",
-      "actual": null,
+      "actual": "2026-12-26T05:56:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -854,6 +854,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T06:01:14+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-26T05:56:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -998,8 +1027,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1049,6 +1078,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T06:01:14+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -2005,15 +2049,12 @@
       },
       "scheduled": "2026-12-26T05:55:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-26T05:59:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
@@ -2069,6 +2110,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T06:01:14+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-26T05:59:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -2664,8 +2731,8 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
-      "check_in_text": "61-64",
-      "chute_text": "06",
+      "check_in_text": "61-65",
+      "chute_text": "06-07",
       "check_in_start": "2026-12-26T05:45:00",
       "check_in_end": "2026-12-26T07:45:00",
       "gate_end": null,
@@ -2682,6 +2749,19 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T06:01:14+03:30",
+          "changes": {
+            "check_in_text": [
+              "61-64",
+              "61-65"
+            ],
+            "chute_text": [
+              "06",
+              "06-07"
             ]
           }
         }
