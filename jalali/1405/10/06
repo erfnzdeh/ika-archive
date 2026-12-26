@@ -62,6 +62,37 @@
       "gone_at": null,
       "history": []
     },
+    "28211": {
+      "flight_number": "TBZ6618",
+      "iata_code": "I36618",
+      "airline": {
+        "en": "ATA AIRLINES",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-27T01:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "3",
+      "first_seen": "2026-12-26T19:41:06+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "28212": {
       "flight_number": "QSM2214",
       "iata_code": "QB2214",
@@ -244,8 +275,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-26T19:21:05+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-26T19:31:03+03:30",
+      "gone_at": "2026-12-26T19:41:06+03:30",
       "history": []
     },
     "28219": {
