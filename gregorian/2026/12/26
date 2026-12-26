@@ -3064,8 +3064,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3115,6 +3115,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T23:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -3276,8 +3291,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-25T19:00:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-26T23:21:15+03:30",
+      "gone_at": "2026-12-26T23:31:02+03:30",
       "history": [
         {
           "at": "2026-12-26T22:01:04+03:30",
@@ -3484,14 +3499,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": null,
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T23:31:02+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": null,
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28198": {
       "flight_number": "IRB9701",
