@@ -202,7 +202,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-27T05:30:00",
-      "estimated": "2026-12-27T07:00:00",
+      "estimated": "2026-12-27T06:20:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -215,7 +215,17 @@
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T21:51:00+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-27T07:00:00",
+              "2026-12-27T06:20:00"
+            ]
+          }
+        }
+      ]
     },
     "28216": {
       "flight_number": "IRM078",
@@ -233,11 +243,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-27T05:55:00",
-      "estimated": null,
+      "estimated": "2026-12-27T06:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -246,7 +256,27 @@
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T21:51:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-27T06:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28218": {
       "flight_number": "IRM106",
