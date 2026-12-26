@@ -1583,12 +1583,15 @@
       },
       "scheduled": "2026-12-26T12:55:00",
       "estimated": "2026-12-26T15:00:00",
-      "actual": null,
+      "actual": "2026-12-26T14:48:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
@@ -1626,6 +1629,32 @@
             "estimated": [
               "2026-12-26T14:30:00",
               "2026-12-26T15:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T14:51:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-26T14:48:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
             ]
           }
         }
@@ -5313,7 +5342,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "11",
+      "gate": "22",
       "check_in_text": "61-65",
       "chute_text": "06-07",
       "check_in_start": "2026-12-26T16:00:00",
@@ -5322,7 +5351,17 @@
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T14:51:00+03:30",
+          "changes": {
+            "gate": [
+              "11",
+              "22"
+            ]
+          }
+        }
+      ]
     },
     "29720": {
       "flight_number": "IRA769",
