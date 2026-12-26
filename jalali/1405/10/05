@@ -1426,7 +1426,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-26T11:45:00",
-      "estimated": null,
+      "estimated": "2026-12-26T15:50:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1452,6 +1452,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T14:31:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-26T15:50:00"
             ]
           }
         }
@@ -1484,8 +1493,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-25T19:00:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-26T14:21:01+03:30",
+      "gone_at": "2026-12-26T14:31:10+03:30",
       "history": [
         {
           "at": "2026-12-26T13:00:58+03:30",
@@ -4646,16 +4655,13 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-26T13:00:00",
-      "estimated": null,
+      "estimated": "2026-12-26T16:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
-      "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -4730,6 +4736,32 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T14:31:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-26T16:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              null
             ]
           }
         }
@@ -5171,7 +5203,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -5183,7 +5218,20 @@
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T14:31:10+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29719": {
       "flight_number": "QSM2215",
@@ -5249,15 +5297,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
-      "check_in_text": "31-34",
-      "chute_text": "23",
+      "check_in_text": "31-38",
+      "chute_text": "23-24",
       "check_in_start": "2026-12-26T16:15:00",
       "check_in_end": "2026-12-26T18:45:00",
       "gate_end": null,
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T14:31:10+03:30",
+          "changes": {
+            "check_in_text": [
+              "31-34",
+              "31-38"
+            ],
+            "chute_text": [
+              "23",
+              "23-24"
+            ]
+          }
+        }
+      ]
     },
     "29731": {
       "flight_number": "IZG3020",
