@@ -2541,15 +2541,12 @@
       },
       "scheduled": "2026-12-26T07:00:00",
       "estimated": "2026-12-26T08:00:00",
-      "actual": null,
+      "actual": "2026-12-26T08:07:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -2614,6 +2611,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T08:11:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-26T08:07:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -2752,15 +2775,12 @@
       },
       "scheduled": "2026-12-26T07:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-26T08:04:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -2803,6 +2823,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-26T08:11:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-26T08:04:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -2830,8 +2876,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2886,6 +2932,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T08:11:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -3501,11 +3562,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "71-74",
+      "check_in_text": "72-74",
       "chute_text": "03",
       "check_in_start": "2026-12-26T08:05:00",
       "check_in_end": "2026-12-26T10:20:00",
@@ -3513,7 +3577,24 @@
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T08:11:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "71-74",
+              "72-74"
+            ]
+          }
+        }
+      ]
     },
     "29728": {
       "flight_number": "AXV9200",
