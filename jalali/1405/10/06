@@ -359,17 +359,37 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": null,
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T23:01:14+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "belt": [
+              "3",
+              null
+            ]
+          }
+        }
+      ]
     },
     "28220": {
       "flight_number": "OMS541",
@@ -1820,22 +1840,50 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Cancelled",
+        "fa": "لغو شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "2",
-      "check_in_text": "137-140",
-      "chute_text": "03",
+      "gate": null,
+      "check_in_text": null,
+      "chute_text": null,
       "check_in_start": "2026-12-27T09:30:00",
       "check_in_end": "2026-12-27T11:45:00",
       "gate_end": null,
       "first_seen": "2026-12-26T19:11:15+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T23:01:14+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Cancelled",
+                "fa": "لغو شد"
+              }
+            ],
+            "gate": [
+              "2",
+              null
+            ],
+            "check_in_text": [
+              "137-140",
+              null
+            ],
+            "chute_text": [
+              "03",
+              null
+            ]
+          }
+        }
+      ]
     },
     "29760": {
       "flight_number": "CPN7900",
