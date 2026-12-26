@@ -694,11 +694,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-27T16:55:00",
-      "estimated": null,
+      "estimated": "2026-12-27T19:20:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -707,7 +707,27 @@
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T00:20:58+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-27T19:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28227": {
       "flight_number": "SHI7341",
