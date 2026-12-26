@@ -192,7 +192,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
@@ -219,6 +222,18 @@
             "estimated": [
               "2026-12-26T02:30:00",
               "2026-12-26T03:40:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T03:51:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
             ]
           }
         }
@@ -451,8 +466,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-25T19:00:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-26T03:41:02+03:30",
+      "gone_at": "2026-12-26T03:51:00+03:30",
       "history": [
         {
           "at": "2026-12-26T02:21:05+03:30",
@@ -546,10 +561,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -629,6 +641,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T03:51:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1897,7 +1921,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -1909,7 +1936,20 @@
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T03:51:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29705": {
       "flight_number": "IRM098",
@@ -1975,7 +2015,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "71-74",
+      "check_in_text": "71",
       "chute_text": "03",
       "check_in_start": "2026-12-26T04:15:00",
       "check_in_end": "2026-12-26T06:15:00",
@@ -1983,7 +2023,17 @@
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T03:51:00+03:30",
+          "changes": {
+            "check_in_text": [
+              "71-74",
+              "71"
+            ]
+          }
+        }
+      ]
     },
     "29724": {
       "flight_number": "CPN7918",
