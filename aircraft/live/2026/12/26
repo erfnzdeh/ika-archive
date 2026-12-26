@@ -27,3 +27,4 @@
 {"at": "2026-12-26T16:21:04+03:30", "seen": [{"flight_number": "IZG3071", "registration": "EP-ZAX", "type": "A319", "icao24": "736838", "at": "2026-12-26T16:19:05+03:30"}]}
 {"at": "2026-12-26T16:31:03+03:30", "seen": [{"flight_number": "IRB9790", "registration": "EP-MDT", "type": "A320", "icao24": "733494", "at": "2026-12-26T16:28:44+03:30"}, {"flight_number": "IZG3071", "registration": "EP-ZAX", "type": "A319", "icao24": "736838", "at": "2026-12-26T16:29:24+03:30"}]}
 {"at": "2026-12-26T16:41:10+03:30", "seen": [{"flight_number": "IRB9790", "registration": "EP-MDT", "type": "A320", "icao24": "733494", "at": "2026-12-26T16:36:27+03:30"}]}
+{"at": "2026-12-26T16:51:27+03:30", "seen": [{"flight_number": "IRB9700", "registration": "EP-MDU", "type": "A306", "icao24": "733495", "at": "2026-12-26T16:48:03+03:30"}]}
