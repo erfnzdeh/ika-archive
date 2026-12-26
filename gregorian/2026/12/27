@@ -890,6 +890,37 @@
       "gone_at": null,
       "history": []
     },
+    "28247": {
+      "flight_number": "MRJ4802",
+      "iata_code": "JI4802",
+      "airline": {
+        "en": "MERAJ AIR",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-27T19:25:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "2",
+      "first_seen": "2026-12-26T23:10:58+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "28231": {
       "flight_number": "VRH6834",
       "iata_code": "VR6834",
