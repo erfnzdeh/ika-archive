@@ -2925,8 +2925,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-25T19:00:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-26T23:31:02+03:30",
+      "gone_at": "2026-12-26T23:41:01+03:30",
       "history": [
         {
           "at": "2026-12-26T17:41:19+03:30",
@@ -3380,11 +3380,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-26T22:50:00",
-      "estimated": null,
+      "estimated": "2026-12-26T23:59:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3393,7 +3393,27 @@
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T23:41:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-26T23:59:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28196": {
       "flight_number": "TBN7274",
@@ -3465,8 +3485,8 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3475,7 +3495,23 @@
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T23:41:01+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28208": {
       "flight_number": "IZG3021",
@@ -3494,14 +3530,14 @@
       },
       "scheduled": "2026-12-26T23:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-26T23:35:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": null,
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3518,6 +3554,35 @@
               {
                 "en": null,
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T23:41:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-26T23:35:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": null,
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -3546,14 +3611,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T23:41:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
@@ -6136,7 +6217,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-26T15:25:00",
-      "estimated": "2026-12-26T18:30:00",
+      "estimated": null,
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -6247,6 +6328,15 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               },
+              null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T23:41:01+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-26T18:30:00",
               null
             ]
           }
