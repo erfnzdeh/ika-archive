@@ -187,14 +187,14 @@
       },
       "scheduled": "2026-12-26T01:15:00",
       "estimated": "2026-12-26T03:40:00",
-      "actual": null,
+      "actual": "2026-12-26T03:51:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -233,6 +233,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T04:00:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-26T03:51:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -1930,8 +1959,8 @@
       "gate": "12",
       "check_in_text": "31-34",
       "chute_text": "23",
-      "check_in_start": "2026-12-26T03:50:00",
-      "check_in_end": "2026-12-26T05:50:00",
+      "check_in_start": "2026-12-26T05:10:00",
+      "check_in_end": "2026-12-26T07:10:00",
       "gate_end": null,
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
@@ -1946,6 +1975,19 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-26T04:00:59+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-26T03:50:00",
+              "2026-12-26T05:10:00"
+            ],
+            "check_in_end": [
+              "2026-12-26T05:50:00",
+              "2026-12-26T07:10:00"
             ]
           }
         }
@@ -1980,13 +2022,27 @@
       "gate": "14",
       "check_in_text": "41-44",
       "chute_text": "20",
-      "check_in_start": "2026-12-26T04:00:00",
-      "check_in_end": "2026-12-26T06:00:00",
+      "check_in_start": "2026-12-26T05:00:00",
+      "check_in_end": "2026-12-26T07:00:00",
       "gate_end": null,
       "first_seen": "2026-12-25T19:00:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T04:00:59+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-26T04:00:00",
+              "2026-12-26T05:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-26T06:00:00",
+              "2026-12-26T07:00:00"
+            ]
+          }
+        }
+      ]
     },
     "29706": {
       "flight_number": "MRJ4850",
