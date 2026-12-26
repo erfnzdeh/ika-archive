@@ -56,11 +56,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "4",
+      "belt": "1",
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-26T23:21:15+03:30",
+          "changes": {
+            "belt": [
+              "4",
+              "1"
+            ]
+          }
+        }
+      ]
     },
     "28211": {
       "flight_number": "TBZ6618",
