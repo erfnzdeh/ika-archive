@@ -2260,14 +2260,14 @@
       },
       "scheduled": "2026-12-27T17:10:00",
       "estimated": "2026-12-27T16:50:00",
-      "actual": null,
+      "actual": "2026-12-27T16:48:00",
       "dispatch_status": {
-        "en": "Early",
-        "fa": "زودتر"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2275,7 +2275,37 @@
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T16:50:58+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-27T16:48:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28229": {
       "flight_number": "IRM099",
@@ -5684,15 +5714,12 @@
       },
       "scheduled": "2026-12-27T14:15:00",
       "estimated": "2026-12-27T15:15:00",
-      "actual": null,
+      "actual": "2026-12-27T16:50:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -5795,6 +5822,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T16:50:58+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-27T16:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
