@@ -538,14 +538,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T03:21:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28254": {
       "flight_number": "IRM090",
@@ -1919,7 +1935,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
@@ -1931,7 +1950,20 @@
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T03:21:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29789": {
       "flight_number": "IRA719",
@@ -1956,11 +1988,14 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "21-25",
+      "check_in_text": "21-26",
       "chute_text": "26-27",
       "check_in_start": "2026-12-28T03:15:00",
       "check_in_end": "2026-12-28T05:45:00",
@@ -1968,7 +2003,24 @@
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T03:21:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_text": [
+              "21-25",
+              "21-26"
+            ]
+          }
+        }
+      ]
     },
     "29774": {
       "flight_number": "SHI7302",
