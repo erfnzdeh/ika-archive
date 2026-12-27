@@ -1872,11 +1872,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-28T10:15:00",
-      "estimated": null,
+      "estimated": "2026-12-28T12:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1884,13 +1884,41 @@
       "gate": "25",
       "check_in_text": "32-34",
       "chute_text": "23",
-      "check_in_start": "2026-12-28T07:15:00",
-      "check_in_end": "2026-12-28T09:15:00",
+      "check_in_start": "2026-12-28T09:30:00",
+      "check_in_end": "2026-12-28T11:30:00",
       "gate_end": null,
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T23:10:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-28T12:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "check_in_start": [
+              "2026-12-28T07:15:00",
+              "2026-12-28T09:30:00"
+            ],
+            "check_in_end": [
+              "2026-12-28T09:15:00",
+              "2026-12-28T11:30:00"
+            ]
+          }
+        }
+      ]
     },
     "29799": {
       "flight_number": "VRH6817",

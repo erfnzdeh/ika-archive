@@ -3293,12 +3293,15 @@
       },
       "scheduled": "2026-12-27T21:05:00",
       "estimated": "2026-12-27T23:15:00",
-      "actual": null,
+      "actual": "2026-12-27T23:10:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -3321,6 +3324,32 @@
             "estimated": [
               "2026-12-27T23:10:00",
               "2026-12-27T23:15:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T23:10:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-27T23:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
             ]
           }
         }
@@ -3722,14 +3751,14 @@
       },
       "scheduled": "2026-12-27T23:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-27T23:03:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3746,6 +3775,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T23:10:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-27T23:03:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
