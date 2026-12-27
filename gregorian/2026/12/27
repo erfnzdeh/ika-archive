@@ -4068,8 +4068,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4107,6 +4107,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T11:00:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
