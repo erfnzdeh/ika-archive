@@ -1,0 +1,16 @@
+{
+  "arrivals": {
+    "28254": {
+      "flight_number": "IRM090",
+      "registration": "EP-MMG",
+      "type": "A346",
+      "icao24": "7335a7",
+      "tracked_from": "2026-12-27T20:29:20+03:30",
+      "tracked_to": "2026-12-27T20:29:20+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    }
+  },
+  "departures": {}
+}
