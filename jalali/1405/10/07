@@ -1234,8 +1234,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1275,6 +1275,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-27T23:49:16+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1295,11 +1310,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-28T04:15:00",
-      "estimated": null,
+      "estimated": "2026-12-28T07:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1313,7 +1328,27 @@
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T23:49:16+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-28T07:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29786": {
       "flight_number": "MRJ4879",
