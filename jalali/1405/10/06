@@ -691,8 +691,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -735,6 +735,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-27T06:31:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -755,12 +770,15 @@
       },
       "scheduled": "2026-12-27T05:55:00",
       "estimated": "2026-12-27T06:55:00",
-      "actual": null,
+      "actual": "2026-12-27T06:29:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -783,6 +801,32 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T06:31:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-27T06:29:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -2341,8 +2385,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2388,6 +2432,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T06:31:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -2486,8 +2545,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2509,6 +2568,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T06:31:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
@@ -3019,7 +3093,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -3031,7 +3108,20 @@
       "first_seen": "2026-12-26T21:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T06:31:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29744": {
       "flight_number": "TBZ6617",
