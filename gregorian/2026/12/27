@@ -1854,8 +1854,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1919,6 +1919,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-27T15:21:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1945,8 +1960,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1977,6 +1992,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T15:21:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -5630,15 +5660,12 @@
       },
       "scheduled": "2026-12-27T14:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-27T15:14:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "2",
@@ -5705,6 +5732,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T15:21:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-27T15:14:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -5907,16 +5960,16 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "21-25",
-      "chute_text": "26-27",
+      "check_in_text": "21-22",
+      "chute_text": "26",
       "check_in_start": "2026-12-27T13:00:00",
-      "check_in_end": "2026-12-27T15:10:00",
+      "check_in_end": "2026-12-27T15:30:00",
       "gate_end": null,
       "first_seen": "2026-12-26T19:11:15+03:30",
       "last_seen": null,
@@ -5950,6 +6003,33 @@
             "gate": [
               "22",
               "23"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T15:21:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "check_in_text": [
+              "21-25",
+              "21-22"
+            ],
+            "chute_text": [
+              "26-27",
+              "26"
+            ],
+            "check_in_end": [
+              "2026-12-27T15:10:00",
+              "2026-12-27T15:30:00"
             ]
           }
         }
