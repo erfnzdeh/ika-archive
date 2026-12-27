@@ -1384,7 +1384,7 @@
       "type": "operational",
       "gate": "11",
       "check_in_text": "41-45",
-      "chute_text": "08",
+      "chute_text": "20",
       "check_in_start": "2026-12-28T04:15:00",
       "check_in_end": "2026-12-28T06:15:00",
       "gate_end": null,
@@ -1425,6 +1425,15 @@
             "check_in_end": [
               "2026-12-28T03:15:00",
               "2026-12-28T06:15:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T00:51:02+03:30",
+          "changes": {
+            "chute_text": [
+              "08",
+              "20"
             ]
           }
         }
@@ -1679,15 +1688,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "41-44",
-      "chute_text": "20",
+      "check_in_text": "75-78",
+      "chute_text": "04",
       "check_in_start": "2026-12-28T04:30:00",
       "check_in_end": "2026-12-28T06:30:00",
       "gate_end": null,
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T00:51:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "41-44",
+              "75-78"
+            ],
+            "chute_text": [
+              "20",
+              "04"
+            ]
+          }
+        }
+      ]
     },
     "29775": {
       "flight_number": "CPN7918",
