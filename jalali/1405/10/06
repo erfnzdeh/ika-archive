@@ -1335,7 +1335,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-27T16:55:00",
-      "estimated": "2026-12-27T19:20:00",
+      "estimated": "2026-12-27T20:25:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1365,6 +1365,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T09:11:01+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-27T19:20:00",
+              "2026-12-27T20:25:00"
             ]
           }
         }
@@ -2867,8 +2876,8 @@
       "check_in_end": "2026-12-27T06:55:00",
       "gate_end": null,
       "first_seen": "2026-12-26T19:11:15+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T09:01:11+03:30",
+      "gone_at": "2026-12-27T09:11:01+03:30",
       "history": [
         {
           "at": "2026-12-27T05:01:01+03:30",
@@ -3472,8 +3481,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3525,6 +3534,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T09:11:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -3848,6 +3872,46 @@
       "gone_at": "2026-12-26T19:31:03+03:30",
       "history": []
     },
+    "29773": {
+      "flight_number": "TBZ6617",
+      "iata_code": "I36617",
+      "airline": {
+        "en": "ATA AIRLINES",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-27T10:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "11",
+      "check_in_text": "41-46",
+      "chute_text": "20-21",
+      "check_in_start": "2026-12-27T09:00:00",
+      "check_in_end": "2026-12-27T11:00:00",
+      "gate_end": null,
+      "first_seen": "2026-12-27T09:11:01+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "29745": {
       "flight_number": "IRM1101",
       "iata_code": "W51101",
@@ -3865,7 +3929,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-27T10:30:00",
-      "estimated": "2026-12-27T12:50:00",
+      "estimated": "2026-12-27T14:15:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -3928,6 +3992,15 @@
               "23"
             ]
           }
+        },
+        {
+          "at": "2026-12-27T09:11:01+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-27T12:50:00",
+              "2026-12-27T14:15:00"
+            ]
+          }
         }
       ]
     },
@@ -3954,7 +4027,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
@@ -3966,7 +4042,20 @@
       "first_seen": "2026-12-26T19:11:15+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T09:11:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29759": {
       "flight_number": "IAW114",
