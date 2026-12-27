@@ -291,10 +291,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -357,6 +354,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-27T03:51:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -383,8 +392,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -415,6 +424,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T03:51:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -2346,7 +2370,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "13",
+      "gate": "12",
       "check_in_text": "65-68",
       "chute_text": "07",
       "check_in_start": "2026-12-27T09:50:00",
@@ -2380,6 +2404,15 @@
             "check_in_end": [
               "2026-12-27T09:30:00",
               "2026-12-27T11:50:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T03:51:00+03:30",
+          "changes": {
+            "gate": [
+              "13",
+              "12"
             ]
           }
         }
