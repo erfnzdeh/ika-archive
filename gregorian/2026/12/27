@@ -954,8 +954,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-26T19:21:05+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T12:11:01+03:30",
+      "gone_at": "2026-12-27T12:21:02+03:30",
       "history": [
         {
           "at": "2026-12-27T10:51:00+03:30",
