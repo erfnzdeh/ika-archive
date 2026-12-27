@@ -310,6 +310,37 @@
       "gone_at": null,
       "history": []
     },
+    "28297": {
+      "flight_number": "TBN7232",
+      "iata_code": "HH7232",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-28T11:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-27T21:51:02+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "28282": {
       "flight_number": "AXV9201",
       "iata_code": "AV9201",
@@ -368,6 +399,37 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-27T20:21:01+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28298": {
+      "flight_number": "TBN7282",
+      "iata_code": "HH7282",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-28T12:50:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-27T21:51:02+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -957,6 +1019,37 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-27T20:21:01+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28316": {
+      "flight_number": "TBN7274",
+      "iata_code": "HH7274",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-28T22:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-27T21:51:02+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
