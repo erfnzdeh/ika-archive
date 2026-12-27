@@ -22,7 +22,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -45,6 +48,18 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T01:51:06+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
               }
             ]
           }
@@ -125,8 +140,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -201,6 +216,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T01:51:06+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -1549,7 +1579,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "12",
+      "gate": "24",
       "check_in_text": "41-44",
       "chute_text": "20",
       "check_in_start": "2026-12-28T02:00:00",
@@ -1558,7 +1588,17 @@
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T01:51:06+03:30",
+          "changes": {
+            "gate": [
+              "12",
+              "24"
+            ]
+          }
+        }
+      ]
     },
     "29816": {
       "flight_number": "TBN7281",
@@ -2656,7 +2696,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "22",
+      "gate": "23",
       "check_in_text": "11-15",
       "chute_text": "29",
       "check_in_start": "2026-12-28T13:05:00",
@@ -2665,7 +2705,17 @@
       "first_seen": "2026-12-27T21:40:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T01:51:06+03:30",
+          "changes": {
+            "gate": [
+              "22",
+              "23"
+            ]
+          }
+        }
+      ]
     },
     "29808": {
       "flight_number": "SHR5291",
