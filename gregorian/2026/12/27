@@ -2005,23 +2005,23 @@
       "iata_code": "IR836",
       "airline": {
         "en": "IRAN AIR",
-        "fa": "ایران ایر"
+        "fa": null
       },
       "airport": {
         "en": "Mazar-i-Sharif",
-        "fa": "مزار شريف"
+        "fa": null
       },
       "airport_two": null,
       "terminal": {
         "en": "One",
-        "fa": "یک"
+        "fa": null
       },
       "scheduled": "2026-12-27T05:15:00",
       "estimated": null,
       "actual": "2026-12-27T05:41:00",
       "dispatch_status": {
         "en": "Departed",
-        "fa": "پرواز کرد"
+        "fa": null
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2148,6 +2148,51 @@
                 "fa": null
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T06:41:04+03:30",
+          "changes": {
+            "airline": [
+              {
+                "en": "IRAN AIR",
+                "fa": "ایران ایر"
+              },
+              {
+                "en": "IRAN AIR",
+                "fa": null
+              }
+            ],
+            "airport": [
+              {
+                "en": "Mazar-i-Sharif",
+                "fa": "مزار شريف"
+              },
+              {
+                "en": "Mazar-i-Sharif",
+                "fa": null
+              }
+            ],
+            "terminal": [
+              {
+                "en": "One",
+                "fa": "یک"
+              },
+              {
+                "en": "One",
+                "fa": null
+              }
+            ],
+            "dispatch_status": [
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              },
+              {
+                "en": "Departed",
+                "fa": null
+              }
             ]
           }
         }
@@ -2298,8 +2343,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2355,6 +2400,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T06:41:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -2477,8 +2537,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2515,6 +2575,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T06:41:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
