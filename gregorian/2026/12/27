@@ -2233,8 +2233,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-26T19:21:05+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T17:41:02+03:30",
+      "gone_at": "2026-12-27T17:50:59+03:30",
       "history": [
         {
           "at": "2026-12-27T16:21:04+03:30",
@@ -2328,10 +2328,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -2397,6 +2394,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-27T17:50:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -2417,19 +2426,49 @@
       },
       "scheduled": "2026-12-27T17:35:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-27T17:47:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T17:50:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-27T17:47:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28230": {
       "flight_number": "VRH6804",
@@ -5822,8 +5861,8 @@
       "check_in_end": "2026-12-27T14:15:00",
       "gate_end": null,
       "first_seen": "2026-12-26T19:11:15+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T17:41:02+03:30",
+      "gone_at": "2026-12-27T17:50:59+03:30",
       "history": [
         {
           "at": "2026-12-27T10:11:03+03:30",
@@ -6683,12 +6722,12 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
+        "en": "Wait for Announce",
+        "fa": "در انتظار اعلام"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6755,6 +6794,31 @@
               {
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T17:50:59+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "Wait for Announce",
+                "fa": "در انتظار اعلام"
               }
             ]
           }
