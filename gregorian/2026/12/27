@@ -1087,11 +1087,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-27T11:55:00",
-      "estimated": null,
+      "estimated": "2026-12-27T13:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1100,7 +1100,27 @@
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T10:11:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-27T13:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28238": {
       "flight_number": "AXV9201",
@@ -4057,14 +4077,17 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
       "check_in_text": "65-68",
       "chute_text": "07",
       "check_in_start": "2026-12-27T09:50:00",
-      "check_in_end": "2026-12-27T11:50:00",
+      "check_in_end": "2026-12-27T12:10:00",
       "gate_end": null,
       "first_seen": "2026-12-26T19:11:15+03:30",
       "last_seen": null,
@@ -4154,6 +4177,22 @@
                 "fa": "در حال پذیرش"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T10:11:03+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "check_in_end": [
+              "2026-12-27T11:50:00",
+              "2026-12-27T12:10:00"
             ]
           }
         }
@@ -4469,11 +4508,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-27T14:15:00",
-      "estimated": null,
+      "estimated": "2026-12-27T15:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -4481,13 +4520,41 @@
       "gate": "9",
       "check_in_text": "101-104",
       "chute_text": "01",
-      "check_in_start": "2026-12-27T11:00:00",
-      "check_in_end": "2026-12-27T13:30:00",
+      "check_in_start": "2026-12-27T12:00:00",
+      "check_in_end": "2026-12-27T14:03:00",
       "gate_end": null,
       "first_seen": "2026-12-26T19:11:15+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T10:11:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-27T15:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "check_in_start": [
+              "2026-12-27T11:00:00",
+              "2026-12-27T12:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-27T13:30:00",
+              "2026-12-27T14:03:00"
+            ]
+          }
+        }
+      ]
     },
     "29770": {
       "flight_number": "TBN7265",
