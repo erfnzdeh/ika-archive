@@ -2333,8 +2333,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-26T19:21:05+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T18:11:09+03:30",
+      "gone_at": "2026-12-27T18:21:00+03:30",
       "history": [
         {
           "at": "2026-12-27T16:50:58+03:30",
@@ -6921,7 +6921,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "2",
@@ -7006,6 +7009,18 @@
               null
             ]
           }
+        },
+        {
+          "at": "2026-12-27T18:21:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7033,8 +7048,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7074,6 +7089,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-27T18:21:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7101,8 +7131,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7124,6 +7154,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T18:21:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
