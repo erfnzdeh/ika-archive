@@ -3292,7 +3292,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-27T21:05:00",
-      "estimated": "2026-12-27T23:10:00",
+      "estimated": "2026-12-27T23:15:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -3312,6 +3312,15 @@
             "estimated": [
               "2026-12-27T23:00:00",
               "2026-12-27T23:10:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T23:01:11+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-27T23:10:00",
+              "2026-12-27T23:15:00"
             ]
           }
         }
@@ -3344,8 +3353,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-26T19:21:05+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T22:51:01+03:30",
+      "gone_at": "2026-12-27T23:01:11+03:30",
       "history": [
         {
           "at": "2026-12-27T11:51:00+03:30",
@@ -3463,10 +3472,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -3529,6 +3535,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-27T23:01:11+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -3549,14 +3567,14 @@
       },
       "scheduled": "2026-12-27T22:30:00",
       "estimated": "2026-12-27T22:55:00",
-      "actual": null,
+      "actual": "2026-12-27T22:52:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3592,6 +3610,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T23:01:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-27T22:52:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -3680,14 +3727,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-26T19:21:05+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T23:01:11+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28245": {
       "flight_number": "IZG3021",
@@ -8719,8 +8782,8 @@
       "check_in_end": "2026-12-27T20:45:00",
       "gate_end": null,
       "first_seen": "2026-12-26T19:11:15+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T22:51:01+03:30",
+      "gone_at": "2026-12-27T23:01:11+03:30",
       "history": [
         {
           "at": "2026-12-27T18:11:09+03:30",
