@@ -1858,8 +1858,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-26T19:21:05+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T16:01:02+03:30",
+      "gone_at": "2026-12-27T16:11:01+03:30",
       "history": [
         {
           "at": "2026-12-27T14:21:13+03:30",
@@ -5912,15 +5912,12 @@
       },
       "scheduled": "2026-12-27T15:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-27T16:07:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
@@ -6009,6 +6006,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T16:11:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-27T16:07:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -6476,7 +6499,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -6488,7 +6514,20 @@
       "first_seen": "2026-12-26T19:11:15+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T16:11:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29753": {
       "flight_number": "IRA769",
