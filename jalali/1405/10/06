@@ -2169,8 +2169,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2263,6 +2263,21 @@
             "belt": [
               "6",
               "1"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T21:10:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
             ]
           }
         }
@@ -2962,8 +2977,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3025,6 +3040,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-27T21:10:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3055,8 +3085,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-26T23:10:58+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T21:01:00+03:30",
+      "gone_at": "2026-12-27T21:10:58+03:30",
       "history": [
         {
           "at": "2026-12-27T18:51:10+03:30",
@@ -3348,11 +3378,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-27T22:55:00",
-      "estimated": null,
+      "estimated": "2026-12-27T23:15:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3361,7 +3391,27 @@
       "first_seen": "2026-12-27T03:31:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T21:10:58+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-27T23:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28244": {
       "flight_number": "CPN7901",
@@ -7951,8 +8001,8 @@
       "check_in_end": "2026-12-27T19:05:00",
       "gate_end": null,
       "first_seen": "2026-12-26T19:11:15+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-27T21:01:00+03:30",
+      "gone_at": "2026-12-27T21:10:58+03:30",
       "history": [
         {
           "at": "2026-12-27T11:11:02+03:30",
@@ -8319,8 +8369,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -8366,6 +8416,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T21:10:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }

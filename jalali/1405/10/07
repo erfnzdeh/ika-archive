@@ -899,6 +899,37 @@
       "gone_at": null,
       "history": []
     },
+    "28276": {
+      "flight_number": "QSM2252",
+      "iata_code": "QB2252",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-28T21:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "1",
+      "first_seen": "2026-12-27T21:10:58+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "28277": {
       "flight_number": "IRA813",
       "iata_code": "IR813",
@@ -1079,7 +1110,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -1091,7 +1125,20 @@
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-27T21:10:58+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29785": {
       "flight_number": "MRJ4848",
@@ -2088,6 +2135,43 @@
       "check_in_end": "2026-12-28T16:30:00",
       "gate_end": null,
       "first_seen": "2026-12-27T20:21:01+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29809": {
+      "flight_number": "QSM2253",
+      "iata_code": "QB2253",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم ایر"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-28T18:05:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "14",
+      "check_in_text": "61-64",
+      "chute_text": "06",
+      "check_in_start": "2026-12-28T15:05:00",
+      "check_in_end": "2026-12-28T17:05:00",
+      "gate_end": null,
+      "first_seen": "2026-12-27T21:10:58+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
