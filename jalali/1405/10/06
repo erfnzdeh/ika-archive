@@ -1948,11 +1948,11 @@
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
-        "fa": "به‌ موقع"
+        "fa": "پرواز کرد"
       },
       "remark": {
         "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "fa": null
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2027,6 +2027,31 @@
             "check_in_end": [
               "2026-12-27T04:30:00",
               "2026-12-27T04:45:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-27T05:41:04+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "On Time",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Boarding",
+                "fa": null
+              }
             ]
           }
         }
