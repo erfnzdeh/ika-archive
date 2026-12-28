@@ -1338,7 +1338,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -1357,6 +1360,18 @@
             "gate": [
               "23",
               "12"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T23:51:07+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
@@ -1869,7 +1884,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "26",
+      "gate": "25",
       "check_in_text": "61-64",
       "chute_text": "06",
       "check_in_start": "2026-12-29T05:45:00",
@@ -1878,7 +1893,17 @@
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T23:51:07+03:30",
+          "changes": {
+            "gate": [
+              "26",
+              "25"
+            ]
+          }
+        }
+      ]
     },
     "29865": {
       "flight_number": "CPN7951",
