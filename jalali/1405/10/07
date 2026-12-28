@@ -1230,8 +1230,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-27T21:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-28T14:21:00+03:30",
+      "gone_at": "2026-12-28T14:31:02+03:30",
       "history": [
         {
           "at": "2026-12-28T12:11:02+03:30",
@@ -1622,8 +1622,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-27T21:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-28T14:21:00+03:30",
+      "gone_at": "2026-12-28T14:31:02+03:30",
       "history": [
         {
           "at": "2026-12-28T13:01:16+03:30",
@@ -5489,8 +5489,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5563,6 +5563,21 @@
             "check_in_text": [
               "118-121",
               "118-122"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T14:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
@@ -5713,8 +5728,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5765,6 +5780,21 @@
             "check_in_end": [
               "2026-12-28T14:00:00",
               "2026-12-28T14:15:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T14:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
@@ -6042,7 +6072,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
@@ -6054,7 +6087,20 @@
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T14:31:02+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29809": {
       "flight_number": "QSM2253",
