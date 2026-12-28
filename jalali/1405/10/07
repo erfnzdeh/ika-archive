@@ -4346,14 +4346,24 @@
       "type": "operational",
       "gate": "7",
       "check_in_text": "127-129",
-      "chute_text": "14",
+      "chute_text": "02",
       "check_in_start": "2026-12-28T10:00:00",
       "check_in_end": "2026-12-28T12:15:00",
       "gate_end": null,
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T09:41:18+03:30",
+          "changes": {
+            "chute_text": [
+              "14",
+              "02"
+            ]
+          }
+        }
+      ]
     },
     "29779": {
       "flight_number": "MRJ4803",
