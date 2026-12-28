@@ -1482,11 +1482,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-28T16:40:00",
-      "estimated": null,
+      "estimated": "2026-12-28T18:55:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1495,7 +1495,27 @@
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T09:31:04+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-28T18:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28269": {
       "flight_number": "IRB9711",
@@ -3384,8 +3404,8 @@
       "check_in_end": "2026-12-28T07:10:00",
       "gate_end": null,
       "first_seen": "2026-12-27T20:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-28T09:21:03+03:30",
+      "gone_at": "2026-12-28T09:31:04+03:30",
       "history": [
         {
           "at": "2026-12-28T05:11:00+03:30",
@@ -3979,7 +3999,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
@@ -4025,6 +4048,18 @@
             "gate": [
               "25",
               "23"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T09:31:04+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
