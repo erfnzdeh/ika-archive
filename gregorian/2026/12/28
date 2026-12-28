@@ -703,8 +703,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-27T20:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-28T06:11:03+03:30",
+      "gone_at": "2026-12-28T06:21:00+03:30",
       "history": [
         {
           "at": "2026-12-28T04:41:00+03:30",
@@ -2027,8 +2027,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2098,6 +2098,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-28T06:21:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2134,8 +2149,8 @@
       "check_in_end": "2026-12-28T04:00:00",
       "gate_end": null,
       "first_seen": "2026-12-27T20:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-28T06:11:03+03:30",
+      "gone_at": "2026-12-28T06:21:00+03:30",
       "history": [
         {
           "at": "2026-12-28T01:51:06+03:30",
@@ -3036,7 +3051,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
@@ -3048,7 +3066,20 @@
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T06:21:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29797": {
       "flight_number": "TBZ6617",
