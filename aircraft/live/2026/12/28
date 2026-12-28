@@ -21,3 +21,4 @@
 {"at": "2026-12-28T09:51:04+03:30", "seen": [{"flight_number": "IRA719", "registration": "EP-IJD", "type": "A332", "icao24": "732544", "at": "2026-12-28T09:49:08+03:30"}]}
 {"at": "2026-12-28T10:01:11+03:30", "seen": [{"flight_number": "CPN7950", "registration": "EP-DOA", "type": "B733", "icao24": "7311e1", "at": "2026-12-28T09:59:28+03:30"}, {"flight_number": "IRA719", "registration": "EP-IJD", "type": "A332", "icao24": "732544", "at": "2026-12-28T09:49:08+03:30"}]}
 {"at": "2026-12-28T10:41:11+03:30", "seen": [{"flight_number": "IRB9710", "registration": "EP-MDU", "type": "A306", "icao24": "733495", "at": "2026-12-28T10:37:58+03:30"}]}
+{"at": "2026-12-28T10:51:04+03:30", "seen": [{"flight_number": "IRB9710", "registration": "EP-MDU", "type": "A306", "icao24": "733495", "at": "2026-12-28T10:49:39+03:30"}, {"flight_number": "QSM2213", "registration": "EP-FQK", "type": "A306", "icao24": "731a2b", "at": "2026-12-28T10:46:42+03:30"}]}
