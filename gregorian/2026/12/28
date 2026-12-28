@@ -1410,13 +1410,13 @@
       },
       "scheduled": "2026-12-28T12:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-28T12:41:00",
       "dispatch_status": {
-        "en": "On Time",
+        "en": "Arrived",
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
+        "en": "Landed",
         "fa": "فرود آمد"
       },
       "flight_status": "Operational",
@@ -1443,6 +1443,35 @@
               null,
               {
                 "en": "Ready to Land",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T12:50:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-28T12:41:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "وارد شد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Landed",
                 "fa": "فرود آمد"
               }
             ]
@@ -5184,8 +5213,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -5207,6 +5236,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T12:50:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
