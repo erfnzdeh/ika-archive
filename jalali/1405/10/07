@@ -1065,7 +1065,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -1098,6 +1101,18 @@
             "estimated": [
               "2026-12-28T12:45:00",
               "2026-12-28T14:50:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T14:50:59+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
             ]
           }
         }
@@ -1712,12 +1727,15 @@
       },
       "scheduled": "2026-12-28T13:55:00",
       "estimated": "2026-12-28T14:40:00",
-      "actual": null,
+      "actual": "2026-12-28T14:49:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -1749,6 +1767,32 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T14:50:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-28T14:49:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
@@ -5863,7 +5907,7 @@
       "check_in_text": "21-25",
       "chute_text": "26-27",
       "check_in_start": "2026-12-28T11:55:00",
-      "check_in_end": "2026-12-28T14:50:00",
+      "check_in_end": "2026-12-28T15:10:00",
       "gate_end": null,
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
@@ -5911,6 +5955,15 @@
             "check_in_end": [
               "2026-12-28T14:40:00",
               "2026-12-28T14:50:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T14:50:59+03:30",
+          "changes": {
+            "check_in_end": [
+              "2026-12-28T14:50:00",
+              "2026-12-28T15:10:00"
             ]
           }
         }
