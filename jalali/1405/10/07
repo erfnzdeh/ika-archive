@@ -1777,8 +1777,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1855,6 +1855,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-28T15:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1881,8 +1896,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1944,6 +1959,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-28T15:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1974,8 +2004,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-27T20:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-28T15:21:15+03:30",
+      "gone_at": "2026-12-28T15:31:02+03:30",
       "history": [
         {
           "at": "2026-12-28T14:01:01+03:30",
@@ -2163,11 +2193,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-28T14:50:00",
-      "estimated": null,
+      "estimated": "2026-12-28T17:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2176,7 +2206,27 @@
       "first_seen": "2026-12-27T20:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T15:31:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-28T17:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28266": {
       "flight_number": "QSM2250",
@@ -6066,8 +6116,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6146,6 +6196,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T15:31:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -6337,10 +6402,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "11-15",
+      "check_in_text": "11",
       "chute_text": "29",
       "check_in_start": "2026-12-28T13:05:00",
-      "check_in_end": "2026-12-28T15:20:00",
+      "check_in_end": "2026-12-28T15:40:00",
       "gate_end": null,
       "first_seen": "2026-12-27T21:40:59+03:30",
       "last_seen": null,
@@ -6379,6 +6444,19 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T15:31:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "11-15",
+              "11"
+            ],
+            "check_in_end": [
+              "2026-12-28T15:20:00",
+              "2026-12-28T15:40:00"
             ]
           }
         }
