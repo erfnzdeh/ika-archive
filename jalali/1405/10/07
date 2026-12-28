@@ -139,22 +139,22 @@
       "iata_code": "HH7266",
       "airline": {
         "en": "TABAN AIRLINES",
-        "fa": "تابان"
+        "fa": null
       },
       "airport": {
         "en": "Najaf",
-        "fa": "نجف"
+        "fa": null
       },
       "terminal": {
         "en": "Salam",
-        "fa": "سلام"
+        "fa": null
       },
       "scheduled": "2026-12-28T01:10:00",
       "estimated": "2026-12-28T01:55:00",
       "actual": "2026-12-28T02:05:00",
       "dispatch_status": {
         "en": "Arrived",
-        "fa": "وارد شد"
+        "fa": null
       },
       "remark": null,
       "flight_status": "Operational",
@@ -248,6 +248,51 @@
                 "fa": "بازرسی گمرک"
               },
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T03:35:32+03:30",
+          "changes": {
+            "airline": [
+              {
+                "en": "TABAN AIRLINES",
+                "fa": "تابان"
+              },
+              {
+                "en": "TABAN AIRLINES",
+                "fa": null
+              }
+            ],
+            "airport": [
+              {
+                "en": "Najaf",
+                "fa": "نجف"
+              },
+              {
+                "en": "Najaf",
+                "fa": null
+              }
+            ],
+            "terminal": [
+              {
+                "en": "Salam",
+                "fa": "سلام"
+              },
+              {
+                "en": "Salam",
+                "fa": null
+              }
+            ],
+            "dispatch_status": [
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              },
+              {
+                "en": "Arrived",
+                "fa": null
+              }
             ]
           }
         }
@@ -409,8 +454,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-27T20:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-28T03:31:00+03:30",
+      "gone_at": "2026-12-28T03:35:32+03:30",
       "history": [
         {
           "at": "2026-12-28T00:41:10+03:30",
@@ -533,14 +578,14 @@
       },
       "scheduled": "2026-12-28T03:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-28T03:32:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -557,6 +602,35 @@
               {
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T03:35:32+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-28T03:32:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
               }
             ]
           }
