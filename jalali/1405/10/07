@@ -1116,10 +1116,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -1182,6 +1179,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-28T12:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -1201,20 +1210,44 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-28T11:40:00",
-      "estimated": null,
+      "estimated": "2026-12-28T13:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "1",
+      "belt": "6",
       "first_seen": "2026-12-27T21:51:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T12:11:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-28T13:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "belt": [
+              "1",
+              "6"
+            ]
+          }
+        }
+      ]
     },
     "28282": {
       "flight_number": "AXV9201",
@@ -4578,8 +4611,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4634,6 +4667,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-28T12:11:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4655,15 +4703,12 @@
       },
       "scheduled": "2026-12-28T11:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-28T12:10:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "14",
@@ -4719,6 +4764,32 @@
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-28T12:11:02+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-28T12:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
