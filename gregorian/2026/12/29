@@ -27,8 +27,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T01:51:02+03:30",
+      "gone_at": "2026-12-29T02:01:03+03:30",
       "history": [
         {
           "at": "2026-12-29T00:31:00+03:30",
@@ -173,10 +173,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -237,6 +234,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T02:01:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -771,11 +780,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-29T13:25:00",
-      "estimated": null,
+      "estimated": "2026-12-29T14:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -791,6 +800,25 @@
             "belt": [
               "1",
               "4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T02:01:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-29T14:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
             ]
           }
         }
@@ -1606,8 +1634,8 @@
       "check_in_end": "2026-12-29T00:10:00",
       "gate_end": null,
       "first_seen": "2026-12-28T20:51:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T01:51:02+03:30",
+      "gone_at": "2026-12-29T02:01:03+03:30",
       "history": [
         {
           "at": "2026-12-28T22:01:01+03:30",
@@ -1703,8 +1731,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1735,6 +1763,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T02:01:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
