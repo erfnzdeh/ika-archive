@@ -1,0 +1,42 @@
+{
+  "arrivals": {},
+  "departures": {
+    "29852": {
+      "flight_number": "IRB9702",
+      "iata_code": "B99702",
+      "airline": {
+        "en": "IRAN AIRTOUR",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-29T01:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "14",
+      "check_in_text": "21-23",
+      "chute_text": "26",
+      "check_in_start": "2026-12-28T22:00:00",
+      "check_in_end": "2026-12-29T00:10:00",
+      "gate_end": null,
+      "first_seen": "2026-12-28T20:51:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}
