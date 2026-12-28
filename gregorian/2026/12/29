@@ -1321,7 +1321,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "23",
+      "gate": "12",
       "check_in_text": "55-58",
       "chute_text": "10",
       "check_in_start": "2026-12-28T23:45:00",
@@ -1330,7 +1330,17 @@
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-28T22:21:00+03:30",
+          "changes": {
+            "gate": [
+              "23",
+              "12"
+            ]
+          }
+        }
+      ]
     },
     "29855": {
       "flight_number": "IRB9778",
