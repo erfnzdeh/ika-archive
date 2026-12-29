@@ -4327,8 +4327,8 @@
       "check_in_end": "2026-12-29T08:15:00",
       "gate_end": null,
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T11:41:01+03:30",
+      "gone_at": "2026-12-29T11:51:11+03:30",
       "history": [
         {
           "at": "2026-12-29T06:11:08+03:30",
@@ -4463,8 +4463,8 @@
       "check_in_end": "2026-12-29T08:25:00",
       "gate_end": null,
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T11:41:01+03:30",
+      "gone_at": "2026-12-29T11:51:11+03:30",
       "history": [
         {
           "at": "2026-12-29T06:21:02+03:30",
@@ -5323,7 +5323,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "25",
-      "check_in_text": "21-24",
+      "check_in_text": "21-25",
       "chute_text": "26",
       "check_in_start": "2026-12-29T13:00:00",
       "check_in_end": "2026-12-29T15:10:00",
@@ -5331,7 +5331,17 @@
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T11:51:11+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-24",
+              "21-25"
+            ]
+          }
+        }
+      ]
     },
     "29875": {
       "flight_number": "MEH4186",
