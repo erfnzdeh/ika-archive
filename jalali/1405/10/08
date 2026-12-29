@@ -1636,11 +1636,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "5",
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T13:01:04+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              "5"
+            ]
+          }
+        }
+      ]
     },
     "28344": {
       "flight_number": "IRA718",
@@ -5324,7 +5334,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -5352,6 +5365,18 @@
             "gate": [
               "13",
               "22"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T13:01:04+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
