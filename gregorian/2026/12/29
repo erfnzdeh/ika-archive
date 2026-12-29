@@ -3159,8 +3159,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T20:21:00+03:30",
+      "gone_at": "2026-12-29T20:31:00+03:30",
       "history": [
         {
           "at": "2026-12-29T16:51:01+03:30",
@@ -3780,11 +3780,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-29T21:05:00",
-      "estimated": null,
+      "estimated": "2026-12-29T23:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3793,7 +3793,27 @@
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T20:31:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-29T23:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28364": {
       "flight_number": "SHI7387",
@@ -8146,8 +8166,8 @@
       "check_in_end": "2026-12-29T18:30:00",
       "gate_end": null,
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T20:21:00+03:30",
+      "gone_at": "2026-12-29T20:31:00+03:30",
       "history": [
         {
           "at": "2026-12-29T16:21:08+03:30",
@@ -8496,8 +8516,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -8547,6 +8567,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T20:31:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
