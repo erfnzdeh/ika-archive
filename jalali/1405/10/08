@@ -3810,10 +3810,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -3908,6 +3905,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T00:20:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -4312,8 +4321,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4362,6 +4371,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-30T00:20:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -4388,8 +4412,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -4435,6 +4459,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T00:20:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
