@@ -788,8 +788,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T07:01:03+03:30",
+      "gone_at": "2026-12-29T07:11:01+03:30",
       "history": [
         {
           "at": "2026-12-29T01:01:00+03:30",
@@ -897,8 +897,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T07:01:03+03:30",
+      "gone_at": "2026-12-29T07:11:01+03:30",
       "history": [
         {
           "at": "2026-12-29T01:01:00+03:30",
@@ -2292,8 +2292,8 @@
       "check_in_end": "2026-12-29T04:55:00",
       "gate_end": null,
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T07:01:03+03:30",
+      "gone_at": "2026-12-29T07:11:01+03:30",
       "history": [
         {
           "at": "2026-12-29T02:51:01+03:30",
@@ -2865,15 +2865,12 @@
       },
       "scheduled": "2026-12-29T07:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-29T07:07:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -2940,6 +2937,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T07:11:01+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-29T07:07:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -3271,10 +3294,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "5",
-      "check_in_text": "112-115",
+      "check_in_text": "113-114",
       "chute_text": "03",
       "check_in_start": "2026-12-29T05:00:00",
-      "check_in_end": "2026-12-29T07:00:00",
+      "check_in_end": "2026-12-29T07:20:00",
       "gate_end": null,
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
@@ -3289,6 +3312,19 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T07:11:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "112-115",
+              "113-114"
+            ],
+            "check_in_end": [
+              "2026-12-29T07:00:00",
+              "2026-12-29T07:20:00"
             ]
           }
         }
@@ -3324,10 +3360,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "85-88",
+      "check_in_text": "88",
       "chute_text": "2",
       "check_in_start": "2026-12-29T05:00:00",
-      "check_in_end": "2026-12-29T07:00:00",
+      "check_in_end": "2026-12-29T07:15:00",
       "gate_end": null,
       "first_seen": "2026-12-29T00:01:02+03:30",
       "last_seen": null,
@@ -3342,6 +3378,19 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T07:11:01+03:30",
+          "changes": {
+            "check_in_text": [
+              "85-88",
+              "88"
+            ],
+            "check_in_end": [
+              "2026-12-29T07:00:00",
+              "2026-12-29T07:15:00"
             ]
           }
         }
