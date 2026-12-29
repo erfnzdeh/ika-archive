@@ -1170,7 +1170,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "26",
+      "gate": "23",
       "check_in_text": "75-78",
       "chute_text": "05",
       "check_in_start": "2026-12-30T02:50:00",
@@ -1179,7 +1179,17 @@
       "first_seen": "2026-12-29T19:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T22:11:05+03:30",
+          "changes": {
+            "gate": [
+              "26",
+              "23"
+            ]
+          }
+        }
+      ]
     },
     "29917": {
       "flight_number": "MRJ4803",
