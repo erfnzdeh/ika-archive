@@ -1412,8 +1412,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T14:10:59+03:30",
+      "gone_at": "2026-12-29T14:20:59+03:30",
       "history": [
         {
           "at": "2026-12-29T12:51:00+03:30",
@@ -1720,19 +1720,49 @@
       },
       "scheduled": "2026-12-29T14:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-29T14:19:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T14:20:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-29T14:19:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28342": {
       "flight_number": "SHR5292",
@@ -1757,8 +1787,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1813,6 +1843,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T14:20:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -5405,8 +5450,8 @@
       "check_in_end": "2026-12-29T12:15:00",
       "gate_end": null,
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T14:10:59+03:30",
+      "gone_at": "2026-12-29T14:20:59+03:30",
       "history": [
         {
           "at": "2026-12-29T10:00:59+03:30",
