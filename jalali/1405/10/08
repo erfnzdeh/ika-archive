@@ -2640,8 +2640,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T17:41:03+03:30",
+      "gone_at": "2026-12-29T17:51:02+03:30",
       "history": [
         {
           "at": "2026-12-29T16:21:08+03:30",
@@ -2811,10 +2811,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
@@ -2877,6 +2874,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-29T17:51:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -2903,8 +2912,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2950,6 +2959,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T17:51:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -3207,11 +3231,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-29T18:20:00",
-      "estimated": null,
+      "estimated": "2026-12-29T19:20:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3220,7 +3244,27 @@
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T17:51:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-29T19:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28352": {
       "flight_number": "MEH4187",
@@ -7303,8 +7347,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -7326,6 +7370,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T17:51:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
@@ -7584,7 +7643,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
@@ -7607,6 +7669,18 @@
             "chute_text": [
               "20",
               "08"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T17:51:02+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
