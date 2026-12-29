@@ -1111,8 +1111,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1139,6 +1139,21 @@
             "check_in_text": [
               "21-24",
               "21-23"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T23:21:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
