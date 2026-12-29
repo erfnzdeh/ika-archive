@@ -1900,11 +1900,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "1",
+      "belt": "5",
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T11:41:01+03:30",
+          "changes": {
+            "belt": [
+              "1",
+              "5"
+            ]
+          }
+        }
+      ]
     },
     "28362": {
       "flight_number": "IRA5328",
@@ -1993,11 +2003,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "4",
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T11:41:01+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              "4"
+            ]
+          }
+        }
+      ]
     },
     "28353": {
       "flight_number": "IRB9725",
@@ -4900,8 +4920,8 @@
       "check_in_end": "2026-12-29T09:45:00",
       "gate_end": null,
       "first_seen": "2026-12-28T21:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-29T11:31:14+03:30",
+      "gone_at": "2026-12-29T11:41:01+03:30",
       "history": [
         {
           "at": "2026-12-29T07:41:00+03:30",
