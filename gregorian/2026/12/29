@@ -1234,11 +1234,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-29T11:45:00",
-      "estimated": null,
+      "estimated": "2026-12-29T13:20:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1247,7 +1247,27 @@
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T10:51:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-29T13:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28337": {
       "flight_number": "TBN7232",
@@ -4272,15 +4292,12 @@
       },
       "scheduled": "2026-12-29T09:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-29T10:49:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -4364,6 +4381,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-29T10:51:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-29T10:49:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -4385,15 +4428,12 @@
       },
       "scheduled": "2026-12-29T09:10:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-29T10:49:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -4460,6 +4500,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-29T10:51:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-29T10:49:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
