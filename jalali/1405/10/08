@@ -4168,8 +4168,8 @@
       "type": "operational",
       "belt": "4",
       "first_seen": "2026-12-29T00:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T00:51:01+03:30",
+      "gone_at": "2026-12-30T01:01:03+03:30",
       "history": [
         {
           "at": "2026-12-29T23:21:02+03:30",
@@ -4373,10 +4373,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -4452,6 +4449,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T01:01:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -4574,18 +4583,18 @@
       },
       "scheduled": "2026-12-29T23:45:00",
       "estimated": "2026-12-30T00:50:00",
-      "actual": null,
+      "actual": "2026-12-30T00:55:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "Ready to Land",
-        "fa": "آماده فرود"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "5",
+      "belt": "6",
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -4618,6 +4627,39 @@
                 "en": "Ready to Land",
                 "fa": "آماده فرود"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T01:01:03+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-30T00:55:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ],
+            "belt": [
+              "5",
+              "6"
             ]
           }
         }
