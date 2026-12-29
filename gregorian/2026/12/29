@@ -1688,11 +1688,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-29T13:50:00",
-      "estimated": null,
+      "estimated": "2026-12-29T14:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1701,7 +1701,27 @@
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T14:31:03+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-29T14:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28359": {
       "flight_number": "MEH4181",
@@ -6162,15 +6182,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "41-44",
-      "chute_text": "20",
+      "check_in_text": "51-54",
+      "chute_text": "08",
       "check_in_start": "2026-12-29T18:15:00",
       "check_in_end": "2026-12-29T20:15:00",
       "gate_end": null,
       "first_seen": "2026-12-28T21:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-29T14:31:03+03:30",
+          "changes": {
+            "check_in_text": [
+              "41-44",
+              "51-54"
+            ],
+            "chute_text": [
+              "20",
+              "08"
+            ]
+          }
+        }
+      ]
     },
     "29891": {
       "flight_number": "MEH4180",
