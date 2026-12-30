@@ -4024,10 +4024,7 @@
         "en": "Diverted",
         "fa": "تغییر مسیر داد"
       },
-      "remark": {
-        "en": "Diverted to",
-        "fa": "تغییر مسیر به"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -4097,6 +4094,18 @@
                 "en": "Diverted to",
                 "fa": "تغییر مسیر به"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T02:41:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Diverted to",
+                "fa": "تغییر مسیر به"
+              },
+              null
             ]
           }
         }
