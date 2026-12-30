@@ -461,10 +461,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "6",
@@ -534,6 +531,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T05:51:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -1848,8 +1857,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1876,6 +1885,21 @@
             "check_in_text": [
               "21-26",
               "21-25"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T05:51:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
@@ -2259,7 +2283,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
-      "check_in_text": "45-48",
+      "check_in_text": "46-48",
       "chute_text": "22",
       "check_in_start": "2026-12-30T05:00:00",
       "check_in_end": "2026-12-30T07:10:00",
@@ -2277,6 +2301,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T05:51:00+03:30",
+          "changes": {
+            "check_in_text": [
+              "45-48",
+              "46-48"
             ]
           }
         }
@@ -2358,7 +2391,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
@@ -2370,7 +2406,20 @@
       "first_seen": "2026-12-29T19:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T05:51:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29921": {
       "flight_number": "CPN7918",
@@ -2473,15 +2522,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "31-34",
-      "chute_text": "23",
+      "check_in_text": "21-24",
+      "chute_text": "26",
       "check_in_start": "2026-12-30T06:15:00",
       "check_in_end": "2026-12-30T08:25:00",
       "gate_end": null,
       "first_seen": "2026-12-29T19:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T05:51:00+03:30",
+          "changes": {
+            "check_in_text": [
+              "31-34",
+              "21-24"
+            ],
+            "chute_text": [
+              "23",
+              "26"
+            ]
+          }
+        }
+      ]
     },
     "29905": {
       "flight_number": "IZG3070",
