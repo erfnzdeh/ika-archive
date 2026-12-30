@@ -3417,11 +3417,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-30T21:40:00",
-      "estimated": null,
+      "estimated": "2026-12-30T23:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -3430,7 +3430,27 @@
       "first_seen": "2026-12-29T19:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T21:41:06+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-30T23:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28403": {
       "flight_number": "SHI7303",
