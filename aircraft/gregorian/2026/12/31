@@ -1,0 +1,16 @@
+{
+  "arrivals": {
+    "28407": {
+      "flight_number": "IRM080",
+      "registration": "EP-MTE",
+      "type": "B772",
+      "icao24": "733685",
+      "tracked_from": "2026-12-30T20:38:22+03:30",
+      "tracked_to": "2026-12-30T20:38:22+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    }
+  },
+  "departures": {}
+}
