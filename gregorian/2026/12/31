@@ -968,12 +968,22 @@
       "check_in_text": "55-58",
       "chute_text": "09",
       "check_in_start": "2026-12-30T22:00:00",
-      "check_in_end": null,
+      "check_in_end": "2026-12-30T23:59:00",
       "gate_end": null,
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T20:51:00+03:30",
+          "changes": {
+            "check_in_end": [
+              null,
+              "2026-12-30T23:59:00"
+            ]
+          }
+        }
+      ]
     },
     "29928": {
       "flight_number": "SHR5293",
