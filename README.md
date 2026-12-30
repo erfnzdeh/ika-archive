@@ -170,8 +170,8 @@ board was read too. The file shows how often the board was really read, so the g
 runs can be measured, and its last line says how fresh the archive is.
 
 A reading that shows less than half of the flights of the reading before it is not trusted to mark the missing
-flights as gone, since ikac.ir may have answered with part of the board. If the drop is real, the next reading marks
-them, with `last_seen` one reading later than it should be.
+flights as gone, since ikac.ir may have answered with part of the board. They get their `last_seen`, and `gone_at` stays
+`null` until the next reading: if that does not show them either, `gone_at` is set to the first reading without them.
 
 ### Aircraft
 
@@ -345,7 +345,8 @@ is a `<script>` holding a JavaScript object literal; `ika_archive/source.py` con
 flights are missing from the answer, `poll` logs the start of it and asks again, up to three times in all. ikac.ir has
 spells of answering "no records found" while the board is full; the second attempt then reads the English board from the
 HTML of the page itself. If the flights are still missing, or the layout changed, `poll` exits with an error instead of
-storing bad data. A reading without the Persian board keeps the Persian names stored before.
+storing bad data. A reading without the Persian board, or without a flight on it, keeps the Persian names stored before
+as long as the English ones are the same.
 
 Set `IKA_ARCHIVE_USER_AGENT` to change the User-Agent sent to ikac.ir.
 

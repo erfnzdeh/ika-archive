@@ -15,6 +15,8 @@ A readings file lists every successful reading of the board made on that day, on
 line. It is what makes ``last_seen`` exact without rewriting every flight at every reading: while a
 flight is on the board its ``last_seen`` and ``gone_at`` are ``null``, and at the first reading that
 no longer shows it, ``gone_at`` is set to that reading and ``last_seen`` to the reading before it.
+A flight that is only missing from a reading that is not trusted (see ``SHRINK_RATIO``) gets its
+``last_seen`` right away, and ``gone_at`` once the next trusted reading does not show it either.
 """
 
 from __future__ import annotations
@@ -45,7 +47,7 @@ GONE_WINDOW = range(-3, 2)
 
 # A reading that shows fewer than this share of the previous reading's flights is not trusted to
 # mark the missing ones as gone: a half-empty answer from ikac.ir must not end every flight at once.
-# The next reading is compared with this one, so a real drop is only noticed one reading late.
+# The next reading is compared with this one, so a real drop is only confirmed one reading late.
 SHRINK_RATIO = 0.5
 SHRINK_MIN_FLIGHTS = 10
 
@@ -162,6 +164,17 @@ class Archive:
             return []
         return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
 
+    def first_reading_after(self, at: str) -> str | None:
+        """The time of the first reading after a reading's time."""
+        start = tehran_day(datetime.fromisoformat(at))
+        for day in self.reading_days():
+            if day >= start:
+                for reading in self.load_readings(day):
+                    # Readings are Tehran times with the same offset, so their text sorts in time order.
+                    if reading["at"] > at:
+                        return reading["at"]
+        return None
+
     def last_reading(self) -> Reading | None:
         for day in reversed(self.reading_days()):
             readings = self.load_readings(day)
@@ -207,9 +220,11 @@ def observe(archive: Archive, en: Board, fa: Board | None, moment: datetime) -> 
     """Merge one reading of the board into the day files and log it in the readings file.
 
     ``fa`` is ``None`` when the Persian board could not be fetched; the Persian names then stay as
-    they were. Flights are filed under their scheduled date, so a flight delayed past midnight
-    stays in the day it was scheduled for. A stored flight that is no longer on the board is marked
-    as gone, unless the board shrank so much that this reading is not trusted for it.
+    they were, and so do those of a flight that only the Persian board lacks: the two boards are read
+    one after the other, and a flight may leave in between. Flights are filed under their scheduled
+    date, so a flight delayed past midnight stays in the day it was scheduled for. A stored flight
+    that is no longer on the board is marked as gone, unless the board shrank so much that this
+    reading is not trusted for it. Then only its ``last_seen`` is noted.
     """
     seen_at = timestamp(moment)
     today = tehran_day(moment)
@@ -237,7 +252,7 @@ def observe(archive: Archive, en: Board, fa: Board | None, moment: datetime) -> 
             present.add((day, direction, flight_id))
             entries = day_content(day)[direction]
             stored = entries.get(flight_id)
-            if stored is not None and fa is None:
+            if stored is not None and flight_id not in persian:
                 record = keep_persian(record, stored)
             entry, status = merge(stored, record, seen_at)
             entries[flight_id] = entry
@@ -253,19 +268,30 @@ def observe(archive: Archive, en: Board, fa: Board | None, moment: datetime) -> 
     before = sum(previous.get(direction, 0) for direction in DIRECTIONS) if previous else 0
     summary.shrunk = before >= SHRINK_MIN_FLIGHTS and sum(counts.values()) < before * SHRINK_RATIO
 
-    if not summary.shrunk:
-        last_reading = previous["at"] if previous else None
-        for offset in GONE_WINDOW:
-            day = today + timedelta(days=offset)
-            if day not in loaded and not archive.day_path(day).is_file():
-                continue
-            content = day_content(day)
-            for direction in DIRECTIONS:
-                for flight_id, entry in content[direction].items():
-                    if entry.get("gone_at") is None and (day, direction, flight_id) not in present:
-                        content[direction][flight_id] = leave(entry, last_reading, seen_at)
+    last_reading = previous["at"] if previous else None
+    for offset in GONE_WINDOW:
+        day = today + timedelta(days=offset)
+        if day not in loaded and not archive.day_path(day).is_file():
+            continue
+        content = day_content(day)
+        for direction in DIRECTIONS:
+            for flight_id, entry in content[direction].items():
+                if entry.get("gone_at") is not None or (day, direction, flight_id) in present:
+                    continue
+                missed_since = entry.get("last_seen")
+                if summary.shrunk:
+                    if missed_since is None:
+                        content[direction][flight_id] = leave(entry, last_reading, None)
                         touched.add(day)
-                        summary.gone += 1
+                    continue
+                if missed_since is not None and last_reading is not None:
+                    # Already missing from the readings before this one, which were not trusted.
+                    gone_at = archive.first_reading_after(missed_since) or seen_at
+                    content[direction][flight_id] = leave(entry, missed_since, gone_at)
+                else:
+                    content[direction][flight_id] = leave(entry, last_reading, seen_at)
+                touched.add(day)
+                summary.gone += 1
 
     for day in sorted(touched):
         archive.write_day(day, loaded[day])
@@ -315,15 +341,16 @@ def merge(previous: Record | None, record: Record, seen_at: str) -> tuple[Record
     return entry, status
 
 
-def leave(entry: Record, last_reading: str | None, seen_at: str) -> Record:
-    """A stored flight marked as gone at ``seen_at``, the first reading that no longer shows it.
+def leave(entry: Record, last_reading: str | None, gone_at: str | None) -> Record:
+    """A stored flight marked as gone at ``gone_at``, the first reading that no longer shows it.
 
     ``last_seen`` is the reading before, ``last_reading``. A flight stored before the readings log
-    existed has no such reading and keeps the ``last_seen`` it had.
+    existed has no such reading and keeps the ``last_seen`` it had. ``gone_at`` is ``None`` while the
+    reading that does not show the flight is not trusted.
     """
     last_seen = entry.get("last_seen")
     if last_reading is not None:
         first_seen = entry.get("first_seen")
         # Readings are Tehran times with the same offset, so their text sorts in time order.
         last_seen = max(last_reading, first_seen) if first_seen else last_reading
-    return _with_meta(entry, last_seen=last_seen, gone_at=seen_at)
+    return _with_meta(entry, last_seen=last_seen, gone_at=gone_at)

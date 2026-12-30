@@ -57,9 +57,17 @@ def test_last_estimate_is_used_without_an_actual_time():
     assert (f.delay, f.basis, f.final) == (165, "estimated", True)
 
 
-def test_on_time_status_without_times_counts_as_no_delay():
-    f = fact(gone_at="2026-12-09T16:13:00+03:30")
-    assert (f.delay, f.basis, f.on_time) == (0, "status", True)
+def test_on_time_status_without_times_is_an_expected_delay_of_zero():
+    f = fact()
+    assert (f.state, f.delay, f.basis, f.final) == ("live", 0, "status", False)
+
+
+@pytest.mark.parametrize("gone_at", ["2026-12-09T13:01:00+03:30", "2026-12-09T16:13:00+03:30"])
+def test_a_flight_that_left_the_board_without_times_is_not_counted_as_on_time(gone_at):
+    f = fact(gone_at=gone_at)
+    assert (f.state, f.delay, f.basis, f.final, f.on_time) == ("done", None, None, False, False)
+    counts = describe([f])
+    assert (counts["flights"], counts["final"], counts["on_time"]) == (1, 0, None)
 
 
 def test_delayed_status_without_times_has_no_delay():
@@ -168,7 +176,7 @@ def test_quantile_interpolates_like_the_dashboard():
 
 def test_describe_counts_only_final_delays():
     facts = [
-        fact(gone_at="2026-12-09T16:13:00+03:30"),  # 0
+        fact(actual="2026-12-09T16:00:00", gone_at="2026-12-09T16:13:00+03:30"),  # 0
         fact(estimated="2026-12-09T17:00:00", gone_at="2026-12-09T17:13:00+03:30"),  # 60
         fact(estimated="2026-12-09T16:20:00", gone_at="2026-12-09T16:33:00+03:30"),  # 20
         fact(estimated="2026-12-09T19:00:00"),  # still on the board

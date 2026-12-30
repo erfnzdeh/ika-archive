@@ -24,8 +24,12 @@ jobs:
     timeout-minutes: 8
 
     steps:
+      # The tip of main, not the commit this run was triggered on: a run may start late or wait for
+      # another one, and a reading added to an old readings file conflicts with those pushed since.
       - name: Checkout Repository
         uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Set up uv
         uses: astral-sh/setup-uv@v10.4.0
@@ -75,6 +79,8 @@ jobs:
           # and the matched aircraft, so the rebase is clean.
           for attempt in 1 2 3; do
             git pull --rebase --quiet && git push && exit 0
+            # A rebase that stopped half-way would make every further attempt fail.
+            git rebase --abort 2>/dev/null || true
             sleep $((attempt * 5))
           done
           exit 1

@@ -325,7 +325,37 @@ def test_a_shrunk_board_does_not_mark_flights_gone(tmp_path):
     summary = observe(archive, tiny, None, at(11, 20))
     assert not summary.shrunk and summary.gone == 33
     entry = archive.load_day(date(2026, 12, 9))["departures"]["29078"]
-    assert entry["last_seen"] == "2026-12-09T14:40:00+03:30"
+    assert entry["last_seen"] == "2026-12-09T14:30:00+03:30"
+    assert entry["gone_at"] == "2026-12-09T14:40:00+03:30"
+
+
+def test_last_seen_is_right_after_a_long_gap_and_a_shrunk_board(tmp_path):
+    archive = Archive(tmp_path)
+    en = board("en")
+    observe(archive, en, board("fa"), at(11))
+    tiny = {"arrivals": en["arrivals"][:2], "departures": []}
+    observe(archive, tiny, None, at(16))
+    missing = archive.load_day(date(2026, 12, 9))["departures"]["29078"]
+    assert (missing["last_seen"], missing["gone_at"]) == ("2026-12-09T14:30:00+03:30", None)
+    assert verify(archive).ok
+
+    # One of the two flights that were still there leaves at the next reading.
+    observe(archive, {"arrivals": en["arrivals"][:1], "departures": []}, None, at(16, 10))
+    day = archive.load_day(date(2026, 12, 9))
+    missing, left = day["departures"]["29078"], day["arrivals"][en["arrivals"][1]["id"]]
+    assert (missing["last_seen"], missing["gone_at"]) == ("2026-12-09T14:30:00+03:30", "2026-12-09T19:30:00+03:30")
+    assert (left["last_seen"], left["gone_at"]) == ("2026-12-09T19:30:00+03:30", "2026-12-09T19:40:00+03:30")
+
+
+def test_flights_missing_from_one_shrunk_board_only_leave_no_trace(tmp_path):
+    archive = Archive(tmp_path)
+    en, fa = board("en"), board("fa")
+    observe(archive, en, fa, at(11))
+    before = archive.load_day(date(2026, 12, 9))
+    observe(archive, {"arrivals": en["arrivals"][:2], "departures": []}, None, at(11, 10))
+    summary = observe(archive, en, fa, at(11, 20))
+    assert summary.changed == summary.returned == summary.gone == 0
+    assert archive.load_day(date(2026, 12, 9)) == before
 
 
 def test_flight_stored_before_the_readings_log_keeps_its_last_seen(tmp_path):
@@ -355,6 +385,26 @@ def test_missing_persian_board_keeps_persian_names(tmp_path):
     summary = observe(archive, board("en"), None, at(11, 10))
     assert summary.changed == 0
     entry = archive.load_day(date(2026, 12, 9))["departures"]["29078"]
+    assert entry["airline"] == {"en": "SEPEHRAN", "fa": "سپهران"}
+
+
+def test_a_flight_missing_from_the_persian_board_only_keeps_its_persian_names(tmp_path):
+    archive = Archive(tmp_path)
+    observe(archive, board("en"), board("fa"), at(11))
+    summary = observe(archive, board("en"), without(board("fa"), "29078"), at(11, 10))
+    assert summary.changed == 0
+    entry = archive.load_day(date(2026, 12, 9))["departures"]["29078"]
+    assert entry["airline"] == {"en": "SEPEHRAN", "fa": "سپهران"} and entry["history"] == []
+
+
+def test_a_persian_name_is_not_kept_next_to_a_new_english_one(tmp_path):
+    archive = Archive(tmp_path)
+    en = board("en")
+    observe(archive, en, board("fa"), at(11))
+    next(row for row in en["departures"] if row["id"] == "29078")["dispatch_status"] = "Departed"
+    observe(archive, en, None, at(11, 10))
+    entry = archive.load_day(date(2026, 12, 9))["departures"]["29078"]
+    assert entry["dispatch_status"] == {"en": "Departed", "fa": None}
     assert entry["airline"] == {"en": "SEPEHRAN", "fa": "سپهران"}
 
 

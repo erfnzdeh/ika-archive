@@ -218,7 +218,9 @@ def flight_fact(direction: str, flight_id: str, record: Record, now: datetime) -
     1. ``actual``, the time the board says the flight landed or left (basis ``actual``);
     2. the last ``estimated`` time the board showed (basis ``estimated``). Many departures leave
        the board without an actual time, so this is the most common basis for them;
-    3. zero, if the board showed neither and called the flight on time (basis ``status``).
+    3. zero, if the board showed neither and calls the flight on time (basis ``status``). This is
+       only what the board expects, so it holds while the flight is on the board. A flight that left
+       it without any time has no delay: nobody saw whether it was on time.
 
     The delay is ``final`` once the flight has left the board or has an actual time; until then it
     is the delay the board currently expects. Cancelled and diverted flights have no delay.
@@ -249,9 +251,7 @@ def flight_fact(direction: str, flight_id: str, record: Record, now: datetime) -
             delay, basis = minutes_between(scheduled, actual), "actual"
         elif estimated is not None:
             delay, basis = minutes_between(scheduled, estimated), "estimated"
-        elif "on time" in (_english(record.get("dispatch_status")) or "").lower() or state == "done" and not (
-            "delay" in (_english(record.get("dispatch_status")) or "").lower()
-        ):
+        elif state != "done" and "on time" in (_english(record.get("dispatch_status")) or "").lower():
             delay, basis = 0, "status"
     final = delay is not None and (state == "done" or basis == "actual")
 

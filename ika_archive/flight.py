@@ -88,13 +88,14 @@ def flight_day(record: Record) -> date | None:
 def keep_persian(record: Record, previous: Record) -> Record:
     """Fill the Persian names a record lacks from the previous state of the same flight.
 
-    Used when the Persian board could not be fetched, so that a missing Persian row is not
-    recorded as the names being removed.
+    Used when the Persian board could not be fetched or no longer lists the flight, so that a
+    missing Persian row is not recorded as the names being removed. A name whose English changed
+    is left without its Persian, since the stored one belongs to the old value.
     """
     result = dict(record)
     for name in TEXT_FIELDS:
         old = previous.get(name)
         new = result.get(name)
-        if isinstance(old, dict) and old.get("fa") and (new is None or not new.get("fa")):
-            result[name] = {"en": (new or {}).get("en"), "fa": old["fa"]}
+        if isinstance(old, dict) and new and not new.get("fa") and new.get("en") == old.get("en"):
+            result[name] = {"en": new["en"], "fa": old.get("fa")}
     return result
