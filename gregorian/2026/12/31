@@ -64,8 +64,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -126,6 +126,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T01:51:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -2127,6 +2142,43 @@
       "gone_at": null,
       "history": []
     },
+    "29963": {
+      "flight_number": "TBN7265",
+      "iata_code": "HH7265",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-31T15:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "6",
+      "check_in_text": "127-130",
+      "chute_text": "14",
+      "check_in_start": "2026-12-31T12:00:00",
+      "check_in_end": "2026-12-31T14:15:00",
+      "gate_end": null,
+      "first_seen": "2026-12-31T01:51:02+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "29942": {
       "flight_number": "QSM2251",
       "iata_code": "QB2251",
@@ -2308,6 +2360,43 @@
       "check_in_end": "2026-12-31T16:30:00",
       "gate_end": null,
       "first_seen": "2026-12-30T20:41:03+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29964": {
+      "flight_number": "IRZ8244",
+      "iata_code": "HZ8244",
+      "airline": {
+        "en": "SAHA AIRLINES",
+        "fa": "ساها"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-31T18:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "5",
+      "check_in_text": "127-130",
+      "chute_text": "15",
+      "check_in_start": "2026-12-31T15:00:00",
+      "check_in_end": "2026-12-31T17:00:00",
+      "gate_end": null,
+      "first_seen": "2026-12-31T01:51:02+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
