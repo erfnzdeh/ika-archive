@@ -260,6 +260,37 @@
         }
       ]
     },
+    "28435": {
+      "flight_number": "TBN7246",
+      "iata_code": "HH7246",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Antalya",
+        "fa": "آنتاليا"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-31T07:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "5",
+      "first_seen": "2026-12-31T02:01:11+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "28409": {
       "flight_number": "QSM2286",
       "iata_code": "QB2286",
@@ -325,6 +356,37 @@
       "gone_at": null,
       "history": []
     },
+    "28436": {
+      "flight_number": "TBN7232",
+      "iata_code": "HH7232",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Yerevan",
+        "fa": "ايروان"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-31T11:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-31T02:01:11+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "28428": {
       "flight_number": "AXV9201",
       "iata_code": "AV9201",
@@ -352,6 +414,102 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-30T20:41:03+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "28429": {
+      "flight_number": "SHI7387",
+      "iata_code": "IS7387",
+      "airline": {
+        "en": "SEPEHRAN",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "terminal": {
+        "en": "Salam",
+        "fa": "سلام"
+      },
+      "scheduled": "2026-12-31T12:40:00",
+      "estimated": "2026-12-31T11:35:00",
+      "actual": null,
+      "dispatch_status": {
+        "en": "Early",
+        "fa": "زودتر"
+      },
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "2",
+      "first_seen": "2026-12-30T20:41:03+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2026-12-31T02:01:11+03:30",
+          "changes": {
+            "scheduled": [
+              "2026-12-31T13:50:00",
+              "2026-12-31T12:40:00"
+            ],
+            "estimated": [
+              null,
+              "2026-12-31T11:35:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "28437": {
+      "flight_number": "TBN7282",
+      "iata_code": "HH7282",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-31T12:50:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-31T02:01:11+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -413,37 +571,6 @@
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
-      "first_seen": "2026-12-30T20:41:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
-      "history": []
-    },
-    "28429": {
-      "flight_number": "SHI7387",
-      "iata_code": "IS7387",
-      "airline": {
-        "en": "SEPEHRAN",
-        "fa": "سپهران"
-      },
-      "airport": {
-        "en": "Najaf",
-        "fa": "نجف"
-      },
-      "terminal": {
-        "en": "Salam",
-        "fa": "سلام"
-      },
-      "scheduled": "2026-12-31T13:50:00",
-      "estimated": null,
-      "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
-      },
-      "remark": null,
-      "flight_status": "Operational",
-      "type": "operational",
-      "belt": "2",
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -948,6 +1075,37 @@
       "gone_at": null,
       "history": []
     },
+    "28438": {
+      "flight_number": "TBN7274",
+      "iata_code": "HH7274",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-31T22:50:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "belt": "4",
+      "first_seen": "2026-12-31T02:01:11+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "28433": {
       "flight_number": "CPN7901",
       "iata_code": "CPN7901",
@@ -1155,15 +1313,12 @@
       },
       "scheduled": "2026-12-31T01:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T01:52:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
@@ -1239,6 +1394,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T02:01:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T01:52:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
