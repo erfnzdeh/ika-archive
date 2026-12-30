@@ -91,8 +91,8 @@ export default function quality(main, { data }) {
     (f) => f.day,
   );
   const dayList = [...byDay.keys()].sort((a, b) => a - b);
-  const bases = ["actual", "estimated", "status"];
-  const names = { actual: "Actual time", estimated: "Last estimate", status: "Status only (on time)" };
+  const bases = ["actual", "estimated"];
+  const names = { actual: "Actual time", estimated: "Last estimate" };
   const shares = bases.map((b) => dayList.map((d) => byDay.get(d).filter((f) => f.basis === b).length));
   main.append(
     row(

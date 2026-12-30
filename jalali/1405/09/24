@@ -1047,22 +1047,22 @@
       "iata_code": "HH7212",
       "airline": {
         "en": "TABAN AIRLINES",
-        "fa": null
+        "fa": "تابان"
       },
       "airport": {
         "en": "Karachi",
-        "fa": null
+        "fa": "کراچي"
       },
       "terminal": {
         "en": "One",
-        "fa": null
+        "fa": "یک"
       },
       "scheduled": "2026-12-15T06:30:00",
       "estimated": "2026-12-15T08:30:00",
       "actual": "2026-12-15T09:01:00",
       "dispatch_status": {
         "en": "Arrived",
-        "fa": null
+        "fa": "وارد شد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1171,51 +1171,6 @@
                 "fa": "بازرسی گمرک"
               },
               null
-            ]
-          }
-        },
-        {
-          "at": "2026-12-15T10:30:59+03:30",
-          "changes": {
-            "airline": [
-              {
-                "en": "TABAN AIRLINES",
-                "fa": "تابان"
-              },
-              {
-                "en": "TABAN AIRLINES",
-                "fa": null
-              }
-            ],
-            "airport": [
-              {
-                "en": "Karachi",
-                "fa": "کراچي"
-              },
-              {
-                "en": "Karachi",
-                "fa": null
-              }
-            ],
-            "terminal": [
-              {
-                "en": "One",
-                "fa": "یک"
-              },
-              {
-                "en": "One",
-                "fa": null
-              }
-            ],
-            "dispatch_status": [
-              {
-                "en": "Arrived",
-                "fa": "وارد شد"
-              },
-              {
-                "en": "Arrived",
-                "fa": null
-              }
             ]
           }
         }
