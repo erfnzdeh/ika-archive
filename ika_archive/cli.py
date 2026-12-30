@@ -31,6 +31,7 @@ def main(argv: list[str] | None = None) -> int:
     artifacts = commands.add_parser("artifacts", help="write the release files")
     artifacts.add_argument("--out", type=Path, help="the output directory (default: artifact/ in the archive)")
     commands.add_parser("verify", help="check that every day file is well-formed and both calendars agree")
+    commands.add_parser("fresh", help="fail if the board was hardly read in the last hours")
     stats = commands.add_parser("stats", help="write the delay statistics: facts.json, summary.json, live.json")
     stats.add_argument("--out", type=Path, help="the output directory (default: stats/ in the archive)")
 
@@ -65,6 +66,7 @@ def main(argv: list[str] | None = None) -> int:
         "aggregate": _aggregate,
         "artifacts": _artifacts,
         "verify": _verify,
+        "fresh": _fresh,
         "stats": _stats,
         "aircraft": _aircraft,
         "look": _look,
@@ -143,6 +145,20 @@ def _verify(archive: Archive, args: argparse.Namespace) -> int:
         f"{len(report.errors)} errors, {len(report.warnings)} warnings"
     )
     return 0 if report.ok else 1
+
+
+def _fresh(archive: Archive, args: argparse.Namespace) -> int:
+    from .freshness import WINDOW, is_fresh, recent_readings
+
+    made, expected = recent_readings(archive, datetime.now(TEHRAN))
+    last = archive.last_reading()
+    hours = WINDOW.total_seconds() / 3600
+    text = f"{made} of {expected} readings in the last {hours:g} hours, the last one at {last['at'] if last else 'no time'}"
+    if is_fresh(made, expected):
+        print(text)
+        return 0
+    print(f"::error::{text}. Check the trigger of poll.yml, its token, and the runs of poll.yml.", file=sys.stderr)
+    return 1
 
 
 def _stats(archive: Archive, args: argparse.Namespace) -> int:

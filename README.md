@@ -310,7 +310,8 @@ uv run python -m ika_archive backup zenodo             # needs ZENODO_TOKEN and 
 
 ## Caveats
 
-- **Readings are 10 minutes apart at best.** GitHub may start scheduled runs late or skip them when it is busy. A
+- **Readings are 10 minutes apart at best.** GitHub only starts a few of the scheduled runs a day, so a trigger outside
+  GitHub starts the workflow every 10 minutes. `watch.yml` fails if the board was hardly read in the last three hours. A
   change that comes and goes between two readings is not recorded, and a flight that appears and leaves the board
   between readings is missed. The `readings` files show when the board was really read.
 - **A missed day cannot be filled in.** The board only has today. `verify` lists days with no flights.
@@ -333,6 +334,7 @@ AIRLABS_KEY=... uv run python -m ika_archive look            # ask AirLabs, if a
 FLIGHTERA_KEY=... uv run python -m ika_archive flightera     # ask Flightera about flights without aircraft
 uv run python -m ika_archive flightradar24                 # the same at Flightradar24, which needs no key
 uv run python -m ika_archive verify                        # check the day files and that both calendars agree
+uv run python -m ika_archive fresh                         # fail if the board was hardly read in the last hours
 uv run python -m ika_archive artifacts                     # write the release files to artifact/
 uv run python -m ika_archive stats                         # write the delay statistics to stats/
 uv run python -m ika_archive backup snapshot               # write a backup snapshot to backup/ (see Backups)

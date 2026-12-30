@@ -1,0 +1,33 @@
+name: Watch Readings
+
+# Fails when the board was read less than half as often as it should be in the last three hours, so that
+# GitHub sends an email about it. It runs on GitHub's own schedule and not from the outside trigger
+# that starts poll.yml, since that is what it watches. GitHub skips many scheduled runs, so an alert may
+# come some hours late.
+on:
+  schedule:
+    - cron: "27 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.4.0
+
+      - name: Install Dependencies
+        run: uv sync --no-dev
+
+      - name: Count the readings of the last hours
+        run: uv run --no-sync python -m ika_archive fresh
