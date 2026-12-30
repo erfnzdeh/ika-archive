@@ -7,28 +7,28 @@ of the airport's flight board. It is published on GitHub Pages at
 
 ## Pages
 
-- **Overview**: the at-a-glance figures, delay by rolling window (last 24 hours, 3, 7, 14, 30 and 90 days) with
-  confidence intervals and a test against the previous window, daily trend, on-time share, delay distribution,
-  longest delays and a monthly summary.
-- **Airlines**: a league table (on-time share, median, mean, P90, cancellations, estimate revisions, notice, change
-  against the previous window, 30-day sparkline), a matrix of every airline across the rolling windows, box plots,
-  cumulative distributions, a daily chart per airline, and airline by hour and by weekday heatmaps.
-- **Time of Day**: median delay by scheduled hour for the last 3, 7 and 30 days, delay spread and volume by hour, a
-  weekday by hour heatmap (the week starts on Saturday), and rank-based tests of whether the hour matters.
-- **Routes**: delays by origin or destination, terminal comparison, and a route by airline heatmap.
-- **Flight Numbers**: the record of any flight number, the most and least reliable flights, and how a delay carries
-  over between paired flights (IRB9700 out, IRB9701 back).
-- **Announcements**: how much notice passengers get of a delay, how often the estimate changes, how far the final delay
-  ends up from the first one shown, and how accurate the last estimate is.
-- **Live Board**: the board at the last reading, with every change the archive saw for each flight.
+- **Overview**: the at-a-glance figures, findings written from the data (each with its numbers, and left out when too few
+  flights support it), what a delay depends on, the distribution of delays, the days, and the longest delays.
+- **Live Board**: the board at the last reading, next to how each flight number usually does and a *likely* time worked
+  out from past flights and from when the outbound leg left. Every change the archive saw is a click away.
+- **Flight Numbers**: the record of any flight number, by its number on the ticket or on the board: how often it is late,
+  how much delay to allow for, what the board said an hour before, its aircraft, and the other flights on its route.
+- **Airlines**: a table with confidence intervals, how predictable each airline is, a comparison with other airlines on
+  the same routes only, and the medians week by week.
+- **Routes**: delays by city, in each direction, and which airline does best on each route.
+- **Time of Day**: departures and arrivals by scheduled hour, the flights behind the worst hours, and the weekdays.
+- **Knock-On Delays**: each aircraft from its landing to its next departure, each trip out and back, the turnarounds that
+  are too short to work, and the fleet.
+- **Can You Trust the Board?**: what the board said 6, 3, 1 and 0 hours before each flight, against what happened.
 - **Day View**: a timeline of every flight on one day.
 - **RSS Feeds**: the feed of all disruptions, the feed of newly listed flights, and the feeds of each flight number, airline and airport.
-- **Data Quality**: readings per day, gaps, how each delay was measured, and the status values the board uses.
-- **Methodology**: definitions, statistical methods and caveats.
+- **Data and Methods**: how complete the archive is, definitions, statistical methods and caveats.
 
-Every page except Live Board, RSS Feeds, Data Quality and Methodology follows the filter bar: period, direction,
-terminal, airline, and whether to use only flights with an actual time. The state is kept in the URL, so a filtered view
-can be linked to.
+The filter bar shows the filters a page uses: period, direction, route and airline. The state is kept in the URL, so a
+filtered view can be linked to. An open page picks up new readings by itself.
+
+Text that draws a conclusion from the data must be chosen by the data, since the figures change with every reading and
+every filter.
 
 ## RSS feeds
 
@@ -69,7 +69,7 @@ The numbers are computed in Python by [`ika_archive/stats.py`](../ika_archive/st
 to three JSON files:
 
 - `facts.json`: one row per flight of the last 90 days, with its delay, how the delay was measured, estimate
-  revisions, notice and so on. The browser filters and aggregates these rows.
+  revisions, notice, what the board said 6, 3, 1 and 0 hours before, the aircraft and so on. The browser filters and aggregates these rows.
 - `summary.json`: daily, monthly and per-airline aggregates of the whole archive, and the readings log per day.
 - `live.json`: the flights on the board, with every revision of their estimate.
 
@@ -78,8 +78,9 @@ The rules that decide a flight's delay are documented in that module and on the 
 
 The site itself is plain HTML, CSS and JavaScript modules in [`site/`](site), with no build step and no third-party
 libraries: charts are drawn as SVG by [`site/js/charts.js`](site/js/charts.js), and the statistics used in the browser
-(percentiles, Wilson intervals, median confidence intervals, Mann-Whitney U, Spearman, least squares) are in
-[`site/js/stats.js`](site/js/stats.js). Nothing is loaded from a CDN, so the page works wherever GitHub Pages does.
+(percentiles, Wilson intervals, median confidence intervals, Kruskal-Wallis, stratified differences) are in
+[`site/js/stats.js`](site/js/stats.js). Turnarounds, trips out and back and the likely times, with their backtest, are in
+[`site/js/model.js`](site/js/model.js). Nothing is loaded from a CDN, so the page works wherever GitHub Pages does.
 
 `python -m dashboard build` copies `site/` to `_site/` and writes the data files to `_site/data/`. The
 [Dashboard workflow](../.github/workflows/pages.yml) runs it after every reading and deploys `_site/` to GitHub Pages.
@@ -107,7 +108,7 @@ Tests:
 
 ```bash
 uv run pytest                     # includes dashboard/tests, which build the site from a synthetic archive
-node --test dashboard/site/js/stats.test.mjs   # the browser statistics library
+node --test dashboard/site/js/*.test.mjs   # the browser statistics and the model
 ```
 
 GitHub Pages must be set to deploy from GitHub Actions (Settings, Pages, Source: GitHub Actions) for the workflow to

@@ -25,7 +25,6 @@ export function bandOf(delay) {
 
 // ColorBrewer sequential ramps.
 const ORANGES = ["#fff5eb", "#fee6ce", "#fdd0a2", "#fdae6b", "#fd8d3c", "#f16913", "#d94801", "#a63603", "#7f2704"];
-const BLUES = ["#f7fbff", "#deebf7", "#c6dbef", "#9ecae1", "#6baed6", "#4292c6", "#2171b5", "#08519c", "#08306b"];
 
 function hexToRgb(hex) {
   const n = parseInt(hex.slice(1), 16);
@@ -46,11 +45,6 @@ function ramp(stops, t) {
 export function delayHeat(value, max = 120) {
   if (value === null || value === undefined) return "var(--empty-cell)";
   return ramp(ORANGES, value <= 0 ? 0 : Math.sqrt(value / max));
-}
-
-export function countHeat(value, max) {
-  if (!value) return "var(--empty-cell)";
-  return ramp(BLUES, 0.1 + 0.9 * (value / max));
 }
 
 export function heatInk(value, max = 120) {
@@ -281,50 +275,6 @@ export function barChart(opts) {
   });
 }
 
-// Horizontal bars with optional interval whiskers, one row per item.
-//   rows: [{label, value, lo, hi, color, tip, note}], xFormat, xTitle
-export function hbarChart(opts) {
-  const { rows, xFormat = (v) => v } = opts;
-  const rowH = opts.rowHeight || 20;
-  return responsive((wrap, width) => {
-    if (!rows.length) {
-      wrap.innerHTML = `<div class="nodata">No data in this selection.</div>`;
-      return;
-    }
-    const labelW = Math.min(170, Math.max(70, ...rows.map((r) => r.label.length * 6.6)));
-    const m = { l: labelW + 8, r: 46, t: 6, b: opts.xTitle ? 36 : 22 };
-    const height = m.t + m.b + rows.length * rowH;
-    const vals = rows.flatMap((r) => [r.value, r.lo, r.hi]).filter((v) => v !== null && v !== undefined);
-    const ticks = niceTicks(Math.min(0, ...vals), Math.max(1, ...vals), Math.max(2, Math.floor(width / 110)));
-    const X = scale(ticks[0], ticks[ticks.length - 1], m.l, width - m.r);
-    let svg = `<svg width="${width}" height="${height}" class="plot">`;
-    for (const t of ticks) {
-      svg += `<line class="grid${t === 0 ? " zero" : ""}" x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${height - m.b}"/>`;
-      svg += `<text class="tick" x="${X(t)}" y="${height - m.b + 13}" text-anchor="middle">${esc(xFormat(t))}</text>`;
-    }
-    rows.forEach((r, i) => {
-      const y = m.t + i * rowH;
-      const v = r.value ?? 0;
-      const xa = X(Math.min(0, v));
-      const xb = X(Math.max(0, v));
-      svg += `<text class="label" x="${m.l - 6}" y="${y + rowH / 2 + 4}" text-anchor="end">${esc(r.label)}</text>`;
-      if (r.value !== null && r.value !== undefined)
-        svg += `<rect class="bar" x="${xa}" y="${y + 3}" width="${Math.max(1, xb - xa)}" height="${rowH - 6}" style="fill:${r.color || "var(--s1)"}"/>`;
-      if (r.lo !== null && r.lo !== undefined && r.hi !== null && r.hi !== undefined) {
-        const yc = y + rowH / 2;
-        svg += `<line class="whisker" x1="${X(r.lo)}" x2="${X(r.hi)}" y1="${yc}" y2="${yc}"/>`;
-        svg += `<line class="whisker" x1="${X(r.lo)}" x2="${X(r.lo)}" y1="${yc - 4}" y2="${yc + 4}"/>`;
-        svg += `<line class="whisker" x1="${X(r.hi)}" x2="${X(r.hi)}" y1="${yc - 4}" y2="${yc + 4}"/>`;
-      }
-      const tx = Math.max(xb, r.hi !== null && r.hi !== undefined ? X(r.hi) : xb);
-      svg += `<text class="value" x="${tx + 4}" y="${y + rowH / 2 + 4}">${esc(r.note ?? (r.value === null || r.value === undefined ? "n/a" : xFormat(r.value)))}</text>`;
-      if (r.tip) svg += `<rect class="hit" x="0" y="${y}" width="${width}" height="${rowH}" data-tip="${esc(r.tip)}"/>`;
-    });
-    if (opts.xTitle) svg += `<text class="axis-title" x="${(m.l + width - m.r) / 2}" y="${height - 4}" text-anchor="middle">${esc(opts.xTitle)}</text>`;
-    wrap.innerHTML = svg + "</svg>";
-  });
-}
-
 // Grid of coloured cells.
 //   rows: [label], cols: [label], cell(r, c) -> {fill, text, tip} or null, colEvery, rowLabelWidth
 export function heatmap(opts) {
@@ -360,105 +310,185 @@ export function heatmap(opts) {
   });
 }
 
-// Horizontal Tukey box plots. groups: [{label, box (from boxStats), tip}], clip: [min, max]
-export function boxPlot(opts) {
-  const { groups, xFormat = (v) => v } = opts;
-  const rowH = 22;
+const labelWidth = (labels) => Math.min(190, Math.max(60, ...labels.map((l) => String(l).length * 6.6))) + 8;
+
+function xAxis(ticks, X, top, bottom, format) {
+  return ticks
+    .map(
+      (t) =>
+        `<line class="grid${t === 0 ? " zero" : ""}" x1="${X(t)}" x2="${X(t)}" y1="${top}" y2="${bottom}"/>` +
+        `<text class="tick" x="${X(t)}" y="${bottom + 13}" text-anchor="middle">${esc(format(t))}</text>`,
+    )
+    .join("");
+}
+
+const inkOn = (color) => (color === "var(--critical)" ? "#fff" : "#1b1b1b");
+
+// Dots with optional ranges, one row per item: a thin line (lo to hi) and a thick one (q1 to q3).
+//   rows: [{label, value, lo, hi, q1, q3, color, tip, note}], clip: [min, max], xFormat, xTitle,
+//   refLines: [{x, label}], faint(row) -> bool
+export function dotPlot(opts) {
+  const { rows, xFormat = (v) => v, refLines = [] } = opts;
+  const rowH = opts.rowHeight || 20;
   return responsive((wrap, width) => {
-    const shown = groups.filter((g) => g.box);
-    if (!shown.length) {
+    if (!rows.length) {
       wrap.innerHTML = `<div class="nodata">No data in this selection.</div>`;
       return;
     }
-    const labelW = Math.min(170, Math.max(70, ...shown.map((g) => g.label.length * 6.6)));
-    const m = { l: labelW + 8, r: 16, t: 6, b: opts.xTitle ? 36 : 22 };
-    const height = m.t + m.b + shown.length * rowH;
+    const notes = rows.some((r) => r.note);
+    const m = { l: labelWidth(rows.map((r) => r.label)), r: notes ? (opts.noteWidth || 52) : 14, t: refLines.some((r) => r.label) ? 18 : 6, b: opts.xTitle ? 36 : 22 };
+    const height = m.t + m.b + rows.length * rowH;
     const [cmin, cmax] = opts.clip || [-Infinity, Infinity];
-    const vals = shown.flatMap((g) => [g.box.lo, g.box.hi, ...g.box.outliers]).map((v) => Math.max(cmin, Math.min(cmax, v)));
-    const ticks = niceTicks(Math.min(0, ...vals), Math.max(...vals), Math.max(2, Math.floor(width / 100)));
+    const cl = (v) => Math.max(cmin, Math.min(cmax, v));
+    const known = (v) => v !== null && v !== undefined;
+    const vals = rows.flatMap((r) => [r.value, r.lo, r.hi, r.q1, r.q3]).filter(known).map(cl).concat(refLines.map((r) => r.x));
+    const ticks = niceTicks(Math.min(...vals), Math.max(...vals), Math.max(2, Math.floor((width - m.l - m.r) / 70)));
     const X = scale(ticks[0], ticks[ticks.length - 1], m.l, width - m.r);
-    const C = (v) => X(Math.max(cmin, Math.min(cmax, v)));
-    let svg = `<svg width="${width}" height="${height}" class="plot">`;
-    for (const t of ticks) {
-      svg += `<line class="grid${t === 0 ? " zero" : ""}" x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${height - m.b}"/>`;
-      svg += `<text class="tick" x="${X(t)}" y="${height - m.b + 13}" text-anchor="middle">${esc(xFormat(t))}</text>`;
+    let svg = `<svg width="${width}" height="${height}" class="plot">${xAxis(ticks, X, m.t, height - m.b, xFormat)}`;
+    for (const ref of refLines) {
+      svg += `<line class="ref" x1="${X(ref.x)}" x2="${X(ref.x)}" y1="${m.t - 4}" y2="${height - m.b}"/>`;
+      if (ref.label) svg += `<text class="ref-label" x="${X(ref.x)}" y="${m.t - 7}" text-anchor="middle">${esc(ref.label)}</text>`;
     }
-    shown.forEach((g, i) => {
-      const b = g.box;
-      const y = m.t + i * rowH;
-      const yc = y + rowH / 2;
-      svg += `<text class="label" x="${m.l - 6}" y="${yc + 4}" text-anchor="end">${esc(g.label)}</text>`;
-      svg += `<line class="whisker" x1="${C(b.lo)}" x2="${C(b.q1)}" y1="${yc}" y2="${yc}"/>`;
-      svg += `<line class="whisker" x1="${C(b.q3)}" x2="${C(b.hi)}" y1="${yc}" y2="${yc}"/>`;
-      svg += `<line class="whisker" x1="${C(b.lo)}" x2="${C(b.lo)}" y1="${yc - 4}" y2="${yc + 4}"/>`;
-      svg += `<line class="whisker" x1="${C(b.hi)}" x2="${C(b.hi)}" y1="${yc - 4}" y2="${yc + 4}"/>`;
-      svg += `<rect class="box" x="${C(b.q1)}" y="${y + 4}" width="${Math.max(1, C(b.q3) - C(b.q1))}" height="${rowH - 8}" style="fill:${g.color || "var(--box-fill)"}"/>`;
-      svg += `<line class="median-line" x1="${C(b.median)}" x2="${C(b.median)}" y1="${y + 4}" y2="${y + rowH - 4}"/>`;
-      svg += `<path class="mean-mark" d="M${C(b.mean)},${yc - 3}l3,3l-3,3l-3,-3z"/>`;
-      for (const o of b.outliers.slice(0, 200)) svg += `<circle class="outlier" cx="${C(o)}" cy="${yc}" r="1.8"/>`;
-      if (g.tip) svg += `<rect class="hit" x="0" y="${y}" width="${width}" height="${rowH}" data-tip="${esc(g.tip)}"/>`;
+    rows.forEach((r, i) => {
+      const y = m.t + i * rowH + rowH / 2;
+      const color = r.color || "var(--s1)";
+      svg += `<g ${r.faint ? 'opacity="0.5"' : ""}><text class="label" x="${m.l - 8}" y="${y + 4}" text-anchor="end">${esc(r.label)}</text>`;
+      if (known(r.lo) && known(r.hi)) svg += `<line class="range" x1="${X(cl(r.lo))}" x2="${X(cl(r.hi))}" y1="${y}" y2="${y}"/>`;
+      if (known(r.q1) && known(r.q3))
+        svg += `<rect class="range-box" x="${X(cl(r.q1))}" y="${y - 4}" width="${Math.max(1, X(cl(r.q3)) - X(cl(r.q1)))}" height="8"/>`;
+      if (known(r.value)) svg += `<circle class="dot" cx="${X(cl(r.value))}" cy="${y}" r="4.5" style="fill:${color}"/>`;
+      if (r.note) svg += `<text class="value" x="${width - m.r + 6}" y="${y + 4}">${esc(r.note)}</text>`;
+      svg += "</g>";
+      if (r.tip) svg += `<rect class="hit" x="0" y="${y - rowH / 2}" width="${width}" height="${rowH}" data-tip="${esc(r.tip)}"/>`;
     });
     if (opts.xTitle) svg += `<text class="axis-title" x="${(m.l + width - m.r) / 2}" y="${height - 4}" text-anchor="middle">${esc(opts.xTitle)}</text>`;
     wrap.innerHTML = svg + "</svg>";
   });
 }
 
-// Scatter plot. points: [{x, y, tip, color}], fit: {slope, intercept}, diagonal: bool
+// Rows of 100% bars, for comparing how groups of flights split into bands.
+//   rows: [{label, parts: [{name, color, value}], note, tip}] or {heading}
+export function shareRows(opts) {
+  const { rows } = opts;
+  const rowH = opts.rowHeight || 22;
+  return responsive((wrap, width) => {
+    if (!rows.some((r) => r.parts)) {
+      wrap.innerHTML = `<div class="nodata">No data in this selection.</div>`;
+      return;
+    }
+    const left = labelWidth(rows.filter((r) => r.parts).map((r) => r.label));
+    const right = opts.noteWidth || 58;
+    const height = rows.length * rowH + 18;
+    const X = scale(0, 1, left, width - right);
+    let svg = `<svg width="${width}" height="${height}" class="plot">`;
+    rows.forEach((r, i) => {
+      const y = i * rowH;
+      if (!r.parts) {
+        svg += `<text class="label heading" x="0" y="${y + rowH - 6}">${esc(r.heading)}</text>`;
+        return;
+      }
+      const total = r.parts.reduce((s, p) => s + p.value, 0);
+      svg += `<text class="label" x="${left - 8}" y="${y + rowH / 2 + 4}" text-anchor="end">${esc(r.label)}</text>`;
+      let at = 0;
+      for (const p of r.parts) {
+        if (!p.value) continue;
+        const share = p.value / total;
+        const w = X(at + share) - X(at);
+        svg += `<rect class="bar" x="${X(at)}" y="${y + 2}" width="${w}" height="${rowH - 4}" style="fill:${p.color}"/>`;
+        if (w > 30) svg += `<text class="cell-text" x="${X(at) + w / 2}" y="${y + rowH / 2 + 3.5}" text-anchor="middle" style="fill:${inkOn(p.color)}">${Math.round(100 * share)}%</text>`;
+        at += share;
+      }
+      if (!total) svg += `<text class="tick" x="${left}" y="${y + rowH / 2 + 4}">no flights</text>`;
+      svg += `<text class="value" x="${width - right + 6}" y="${y + rowH / 2 + 4}">${esc(r.note ?? `n=${total}`)}</text>`;
+      if (r.tip) svg += `<rect class="hit" x="0" y="${y}" width="${width}" height="${rowH}" data-tip="${esc(r.tip)}"/>`;
+    });
+    const base = rows.length * rowH;
+    for (const t of [0, 0.25, 0.5, 0.75, 1]) svg += `<text class="tick" x="${X(t)}" y="${base + 13}" text-anchor="middle">${100 * t}%</text>`;
+    wrap.innerHTML = svg + "</svg>";
+  });
+}
+
+// Histogram with equal bins, so that areas can be compared; the ends collect everything beyond.
+//   values, min, max, step, color(bin start) -> css colour, marks: [{x, label}], tip(lo, hi, n)
+export function histogramChart(opts) {
+  const { values, min, max, step, height = 230, marks = [] } = opts;
+  return responsive((wrap, width) => {
+    if (!values.length) {
+      wrap.innerHTML = `<div class="nodata">No data in this selection.</div>`;
+      return;
+    }
+    const bins = Math.round((max - min) / step);
+    const counts = Array(bins).fill(0);
+    for (const v of values) counts[Math.max(0, Math.min(bins - 1, Math.floor((v - min) / step)))]++;
+    const m = { l: 54, r: 14, t: 20, b: 38 };
+    const yt = niceTicks(0, Math.max(...counts, 1), Math.max(3, Math.floor(height / 50)));
+    const X = scale(min, max, m.l, width - m.r);
+    const Y = scale(0, yt[yt.length - 1], height - m.b, m.t);
+    let svg = `<svg width="${width}" height="${height}" class="plot">${axisY(yt, Y, m.l, width - m.r, (v) => v)}`;
+    counts.forEach((n, i) => {
+      const lo = min + i * step;
+      const x = X(lo);
+      const w = X(lo + step) - x;
+      if (n) svg += `<rect class="bar" x="${x}" y="${Y(n)}" width="${w}" height="${Y(0) - Y(n)}" style="fill:${opts.color ? opts.color(lo) : "var(--s1)"}"/>`;
+      const from = i === 0 ? null : lo;
+      const to = i === bins - 1 ? null : lo + step;
+      svg += `<rect class="hit" x="${x}" y="${m.t}" width="${w}" height="${height - m.t - m.b}" data-tip="${esc(opts.tip(from, to, n))}"/>`;
+    });
+    const every = opts.tickStep || step * Math.max(1, Math.ceil(bins / Math.floor(width / 60)));
+    for (let t = Math.ceil(min / every) * every; t <= max; t += every)
+      svg += `<line class="xtick" x1="${X(t)}" x2="${X(t)}" y1="${Y(0)}" y2="${Y(0) + 4}"/><text class="tick" x="${X(t)}" y="${Y(0) + 15}" text-anchor="middle">${t}${t === max ? "+" : ""}</text>`;
+    marks.forEach((mark) => {
+      svg += `<line class="ref" x1="${X(mark.x)}" x2="${X(mark.x)}" y1="${m.t - 4}" y2="${Y(0)}"/>`;
+      svg += `<text class="ref-label" x="${X(mark.x) + (mark.end ? -4 : 4)}" y="${m.t - 6}" text-anchor="${mark.end ? "end" : "start"}">${esc(mark.label)}</text>`;
+    });
+    if (opts.yTitle) svg += `<text class="axis-title" transform="translate(12,${(m.t + height - m.b) / 2}) rotate(-90)" text-anchor="middle">${esc(opts.yTitle)}</text>`;
+    if (opts.xTitle) svg += `<text class="axis-title" x="${(m.l + width - m.r) / 2}" y="${height - 4}" text-anchor="middle">${esc(opts.xTitle)}</text>`;
+    wrap.innerHTML = svg + "</svg>";
+  });
+}
+
+// Scatter plot. points: [{x, y, tip, color}], xRange and yRange: [min, max] (points beyond sit on the
+// edge), line: {f(x), label}, an optional reference line
 export function scatter(opts) {
-  const { points, height = 300, xFormat = (v) => v, yFormat = (v) => v } = opts;
+  const { points, xRange, yRange, height = 320, xFormat = (v) => v, yFormat = (v) => v } = opts;
   return responsive((wrap, width) => {
     if (!points.length) {
       wrap.innerHTML = `<div class="nodata">No data in this selection.</div>`;
       return;
     }
     const m = { l: 54, r: 14, t: 10, b: 38 };
-    const [cmin, cmax] = opts.clip || [-Infinity, Infinity];
-    const cl = (v) => Math.max(cmin, Math.min(cmax, v));
-    const xs = points.map((p) => cl(p.x));
-    const ys = points.map((p) => cl(p.y));
-    const lo = Math.min(0, ...xs, ...ys);
-    const hi = Math.max(...xs, ...ys, 10);
-    const tx = niceTicks(lo, hi, Math.max(3, Math.floor(width / 90)));
-    const ty = niceTicks(lo, hi, Math.max(3, Math.floor(height / 50)));
-    const X = scale(tx[0], tx[tx.length - 1], m.l, width - m.r);
-    const Y = scale(ty[0], ty[ty.length - 1], height - m.b, m.t);
+    const clamp = (v, [lo, hi]) => Math.max(lo, Math.min(hi, v));
+    const X = scale(xRange[0], xRange[1], m.l, width - m.r);
+    const Y = scale(yRange[0], yRange[1], height - m.b, m.t);
+    const within = (ticks, [lo, hi]) => ticks.filter((t) => t >= lo && t <= hi);
+    const step = (range, px) => {
+      const s = [30, 60, 120, 180, 240].find((v) => ((range[1] - range[0]) / v) * 46 <= px) || 240;
+      const out = [];
+      for (let t = Math.ceil(range[0] / s) * s; t <= range[1]; t += s) out.push(t);
+      return out;
+    };
     let svg = `<svg width="${width}" height="${height}" class="plot">`;
-    svg += axisY(ty, Y, m.l, width - m.r, yFormat);
-    for (const t of tx) {
-      svg += `<line class="grid${t === 0 ? " zero" : ""}" x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${height - m.b}"/>`;
-      svg += `<text class="tick" x="${X(t)}" y="${height - m.b + 14}" text-anchor="middle">${esc(xFormat(t))}</text>`;
+    svg += axisY(within(step(yRange, height - 50), yRange), Y, m.l, width - m.r, yFormat);
+    svg += xAxis(within(step(xRange, width - 70), xRange), X, m.t, height - m.b, xFormat);
+    if (opts.line) {
+      // Drawn only where it is inside the plot.
+      const pts = [];
+      for (let i = 0; i <= 200; i++) {
+        const x = xRange[0] + ((xRange[1] - xRange[0]) * i) / 200;
+        const y = opts.line.f(x);
+        if (y >= yRange[0] && y <= yRange[1]) pts.push([X(x), Y(y)]);
+      }
+      if (pts.length) {
+        svg += `<path class="ref" d="${pathOf(pts)}" fill="none"/>`;
+        svg += `<text class="ref-label" x="${pts[0][0] + 6}" y="${Math.max(m.t + 10, pts[0][1] + 4)}">${esc(opts.line.label)}</text>`;
+      }
     }
-    if (opts.diagonal) {
-      const a = Math.max(tx[0], ty[0]);
-      const b = Math.min(tx[tx.length - 1], ty[ty.length - 1]);
-      svg += `<line class="ref" x1="${X(a)}" y1="${Y(a)}" x2="${X(b)}" y2="${Y(b)}"/>`;
-    }
-    points.forEach((p, i) => {
-      svg += `<circle cx="${X(xs[i])}" cy="${Y(ys[i])}" r="3.2" class="pt" style="fill:${p.color || "var(--s1)"}" ${p.tip ? `data-tip="${esc(p.tip)}"` : ""}/>`;
-    });
-    if (opts.fit) {
-      const f = (v) => opts.fit.intercept + opts.fit.slope * v;
-      const a = tx[0];
-      const b = tx[tx.length - 1];
-      svg += `<line class="fit" x1="${X(a)}" y1="${Y(Math.max(ty[0], Math.min(ty[ty.length - 1], f(a))))}" x2="${X(b)}" y2="${Y(Math.max(ty[0], Math.min(ty[ty.length - 1], f(b))))}"/>`;
-    }
+    for (const p of points)
+      svg += `<circle cx="${X(clamp(p.x, xRange))}" cy="${Y(clamp(p.y, yRange))}" r="3.4" class="pt" style="fill:${p.color || "var(--s1)"}" ${p.tip ? `data-tip="${esc(p.tip)}"` : ""}/>`;
     svg += `<text class="axis-title" transform="translate(12,${(m.t + height - m.b) / 2}) rotate(-90)" text-anchor="middle">${esc(opts.yTitle || "")}</text>`;
     svg += `<text class="axis-title" x="${(m.l + width - m.r) / 2}" y="${height - 4}" text-anchor="middle">${esc(opts.xTitle || "")}</text>`;
     wrap.innerHTML = svg + "</svg>";
   });
-}
-
-// Tiny inline line for tables. Returns an SVG string.
-export function sparkline(values, { width = 90, height = 20, color = "var(--s1)" } = {}) {
-  const v = values.filter((x) => x !== null && x !== undefined);
-  if (v.length < 2) return `<span class="muted">-</span>`;
-  const lo = Math.min(0, ...v);
-  const hi = Math.max(...v, 1);
-  const X = scale(0, values.length - 1, 2, width - 2);
-  const Y = scale(lo, hi, height - 2, 2);
-  const pts = values.map((x, i) => (x === null || x === undefined ? null : [X(i), Y(x)]));
-  const last = [...pts].reverse().find(Boolean);
-  return `<svg width="${width}" height="${height}" class="spark"><line x1="0" x2="${width}" y1="${Y(0)}" y2="${Y(0)}" class="spark-zero"/><path d="${pathOf(pts)}" style="stroke:${color}" class="spark-line"/><circle cx="${last[0]}" cy="${last[1]}" r="2" style="fill:${color}"/></svg>`;
 }
 
 // A horizontal 100% bar of shares: parts [{value, color, name}]. Returns an HTML string.

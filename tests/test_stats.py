@@ -1,16 +1,22 @@
+import json
 from datetime import date, datetime
 
 import pytest
 
 from ika_archive.stats import (
+    BOARD_LEADS,
     airline_code,
+    board_said,
+    build_facts,
     describe,
     flight_fact,
+    iter_facts,
     quantile,
     readings_summary,
     snapshots,
 )
-from ika_archive.store import Archive
+from ika_archive.aircraft import aircraft_path
+from ika_archive.store import Archive, empty_day, write_text
 
 NOW = datetime(2026, 12, 9, 18, 0)
 
@@ -204,3 +210,48 @@ def test_readings_summary_measures_gaps(tmp_path):
     day = readings_summary(archive)["days"][0]
     assert day["readings"] == 4 and day["max_gap"] == 30 and day["gaps"] == 1 and day["missed"] == 2
     assert day["gap_list"] == [["10:13", 30]] and day["board_max"] == 5
+
+
+# --- what the board said, and the aircraft -----------------------------------------------------
+
+
+def test_board_said_is_the_last_state_before_the_lead():
+    delayed = record(
+        estimated="2026-12-09T17:30:00",
+        dispatch_status=status("Delayed"),
+        history=[
+            {
+                "at": "2026-12-09T14:01:00+03:30",
+                "changes": {"estimated": [None, "2026-12-09T17:30:00"], "dispatch_status": [status("On Time"), status("Delayed")]},
+            }
+        ],
+    )
+    scheduled = datetime(2026, 12, 9, 16, 0)
+    said = [board_said(snapshots(delayed), scheduled, lead) for lead in (600, 180, 60)]
+    assert said == [None, 0, 90]
+
+
+def test_board_said_nothing_once_the_flight_has_landed_and_just_late_without_a_time():
+    scheduled = datetime(2026, 12, 9, 16, 0)
+    assert board_said(snapshots(record(actual="2026-12-09T15:40:00")), scheduled, 0) is None
+    assert board_said(snapshots(record(dispatch_status=status("Delayed"))), scheduled, 0) == 15
+
+
+def test_facts_name_the_aircraft_when_it_is_known(tmp_path):
+    archive = Archive(tmp_path)
+    day = date(2026, 12, 9)
+    archive.write_day(day, {"arrivals": {}, "departures": {"1": record(), "2": record(flight_number="IRB9702")}})
+    aircraft = empty_day()
+    aircraft["departures"]["1"] = {"flight_number": "IRB9700", "registration": "EP-MDT", "type": "A306"}
+    write_text(aircraft_path(archive, day), json.dumps(aircraft))
+    facts = build_facts(list(iter_facts(archive, NOW)), NOW)
+    column = {name: index for index, name in enumerate(facts["columns"])}
+    tails = [row[column["reg"]] for row in facts["rows"]]
+    assert sorted(tails, key=str) == [0, None]
+    assert facts["categories"]["reg"] == ["EP-MDT"] and facts["categories"]["type"] == ["A306"]
+
+
+def test_what_the_board_said_is_empty_until_the_moment_has_come():
+    # NOW is 18:00: three hours before a flight at 19:30 has passed, one hour before has not.
+    f = fact(scheduled="2026-12-09T19:30:00")
+    assert dict(zip(BOARD_LEADS, f.said)) == {360: 0, 180: 0, 60: None, 0: None}

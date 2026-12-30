@@ -1,7 +1,7 @@
-import { BANDS, CANCELLED_COLOR, bandOf, barChart, custom, esc, legend, scale } from "../charts.js";
-import { clock, groupBy, isoDate, matches, weekdayOf } from "../data.js";
-import { el, figures, fmt, h, panel, row, selectControl, table } from "../ui.js";
-import { MIN_N, airlineCell, chip, flightLink, heading, minText, pctText, summarize, tipLines } from "./common.js";
+import { BANDS, CANCELLED_COLOR, bandOf, custom, esc, legend, scale } from "../charts.js";
+import { clock, isoDate, matches, weekdayOf } from "../data.js";
+import { el, figures, fmt, h, panel, selectControl, table } from "../ui.js";
+import { airlineCell, chip, flightLink, heading, minText, summarize, tipLines } from "./common.js";
 
 export default function day(main, ctx) {
   const { data, filters, params } = ctx;
@@ -29,7 +29,7 @@ export default function day(main, ctx) {
   );
 
   const flights = data.flights.filter((f) => f.day === current && matches(f, filters)).sort((a, b) => a.sched - b.sched);
-  const s = summarize(flights, filters);
+  const s = summarize(flights);
   const partial = current === data.today;
   main.append(
     panel(
@@ -37,9 +37,9 @@ export default function day(main, ctx) {
       figures([
         { label: "Scheduled", value: fmt.int(s.flights), sub: `${flights.filter((f) => f.dir === "arr").length} arrivals, ${flights.filter((f) => f.dir === "dep").length} departures` },
         { label: "Completed", value: fmt.int(s.d.n), sub: partial ? "day still in progress" : "" },
-        { label: "On time", value: fmt.pct(s.d.onTime), sub: s.d.n >= MIN_N ? `95% CI ${fmt.pct(s.d.onTimeLo, 0)} to ${fmt.pct(s.d.onTimeHi, 0)}` : "" },
+        { label: "On time", value: fmt.pct(s.d.onTime, 0), sub: `${fmt.int(s.done.filter((f) => f.delay < 15).length)} flights` },
         { label: "Median delay", value: s.d.n ? `${fmt.min(s.d.median)} min` : fmt.min(null), sub: `mean ${minText(s.d.mean)}` },
-        { label: "1 h+ late", value: fmt.pct(s.d.over60) },
+        { label: "1 h+ late", value: fmt.pct(s.d.over60, 0) },
         { label: "Longest", value: fmt.dur(s.d.max) },
         { label: "Cancelled", value: fmt.int(s.cancelled) },
       ]),
@@ -58,51 +58,6 @@ export default function day(main, ctx) {
     );
   }
 
-  // --- hourly profile of the day ---
-  const hours = Array.from({ length: 24 }, (_, i) => i);
-  const byHour = groupBy(s.done, (f) => f.hour);
-  const cancelledByHour = hours.map((hr) => flights.filter((f) => f.hour === hr && f.state === "cancelled").length);
-  main.append(
-    row(
-      panel(
-        "Flights by scheduled hour",
-        [
-          legend([...BANDS, { name: "Cancelled", color: CANCELLED_COLOR }]),
-          barChart({
-            categories: hours.map((hr) => String(hr).padStart(2, "0")),
-            height: 200,
-            yTitle: "Flights",
-            stacks: [
-              ...BANDS.map((band) => ({ name: band.name, color: band.color, values: hours.map((hr) => (byHour.get(hr) || []).filter((f) => band.test(f.delay)).length) })),
-              { name: "Cancelled", color: CANCELLED_COLOR, values: cancelledByHour },
-            ],
-            tip: (i) =>
-              tipLines(`${String(i).padStart(2, "0")}:00-${String(i).padStart(2, "0")}:59`, [
-                ...BANDS.map((band) => [band.name, fmt.int((byHour.get(i) || []).filter((f) => band.test(f.delay)).length)]),
-                ["Cancelled", fmt.int(cancelledByHour[i])],
-              ]),
-          }),
-        ],
-      ),
-      panel(
-        "Airlines on this day",
-        table(
-          [
-            { label: "Airline", value: (r) => data.airlineName(r.code), desc: false, html: (r) => airlineCell(data, r.code) },
-            { label: "Flights", align: "r", value: (r) => r.flights, html: (r) => fmt.int(r.flights) },
-            { label: "Done", align: "r", value: (r) => r.d.n, html: (r) => fmt.int(r.d.n) },
-            { label: "On time", align: "r", value: (r) => r.d.onTime, html: (r) => fmt.pct(r.d.onTime, 0) },
-            { label: "Median", align: "r", value: (r) => r.d.median, html: (r) => fmt.min(r.d.median) },
-            { label: "Longest", align: "r", value: (r) => r.d.max, html: (r) => fmt.dur(r.d.max) },
-            { label: "Cancelled", align: "r", value: (r) => r.cancelled, html: (r) => fmt.int(r.cancelled) },
-          ],
-          [...groupBy(flights, (f) => f.al).entries()].map(([code, list]) => ({ code, ...summarize(list, filters) })),
-          { sort: 1, desc: true },
-        ),
-      ),
-    ),
-  );
-
   main.append(
     panel(
       `All flights on ${label}`,
@@ -111,14 +66,13 @@ export default function day(main, ctx) {
           { label: "Sched.", value: (f) => f.sched, html: (f) => clock(f.sched) },
           { label: "Dir.", html: (f) => (f.dir === "arr" ? "Arr" : "Dep") },
           { label: "Flight", value: (f) => f.fn, desc: false, html: (f) => flightLink(f) },
-          { label: "Airline", value: (f) => data.airlineName(f.al), desc: false, html: (f) => airlineCell(data, f.al) },
+          { label: "Airline", cls: "wide", value: (f) => data.airlineName(f.al), desc: false, html: (f) => airlineCell(data, f.al) },
           { label: "Route", value: (f) => f.ap, desc: false, html: (f) => `${f.dir === "arr" ? "from" : "to"} ${h(f.ap)}` },
-          { label: "Term.", html: (f) => h(f.term) },
           { label: "Final", align: "r", html: (f) => (f.delay === null ? `<span class="muted">-</span>` : clock(f.sched + f.delay)) },
           { label: "Delay", align: "r", value: (f) => f.delay, html: (f) => chip(f) },
-          { label: "Basis", html: (f) => `<span class="muted">${h(f.basis || "-")}</span>` },
-          { label: "Revisions", align: "r", value: (f) => f.revs, html: (f) => fmt.int(f.revs) },
-          { label: "Last status", html: (f) => `${h(f.status || "")} <span class="muted">${h(f.remark || "")}</span>` },
+          { label: "Board, 1 h before", align: "r", value: (f) => f.said[60], html: (f) => (f.said[60] === null ? fmt.min(null) : f.said[60] < 15 ? "on time" : `${fmt.dur(f.said[60])} late`) },
+          { label: "Aircraft", cls: "wide", value: (f) => f.reg, desc: false, html: (f) => (f.reg ? h(f.reg) : fmt.min(null)) },
+          { label: "Last status", cls: "wide", html: (f) => `${h(f.status || "")} <span class="muted">${h(f.remark || "")}</span>` },
         ],
         flights,
         { sort: 0, desc: false },
@@ -137,7 +91,7 @@ function gantt(data, list, day) {
     const ends = list.map((f) => (f.delay !== null ? f.sched + Math.max(0, f.delay) : f.sched));
     const end = Math.max(start + 1440, ...ends.map((e) => Math.ceil((e - start) / 60) * 60 + start));
     const rowH = list.length > 80 ? 9 : list.length > 40 ? 12 : 16;
-    const m = { l: 92, r: 12, t: 18, b: 6 };
+    const m = { l: 92, r: 24, t: 18, b: 6 };
     const height = m.t + m.b + list.length * rowH;
     const X = scale(start, end, m.l, width - m.r);
     let svg = `<svg width="${width}" height="${height}" class="plot">`;
@@ -172,7 +126,7 @@ function gantt(data, list, day) {
         ["Final", f.delay === null ? "n/a" : `${clock(f.sched + f.delay)}${f.final ? "" : " (expected)"}`],
         ["Delay", f.delay === null ? "n/a" : `${f.delay} min`],
         ["State", f.state],
-        ["Terminal", h(f.term)],
+        f.reg && ["Aircraft", h(f.reg)],
         ["Status", h(`${f.status || ""} ${f.remark || ""}`)],
       ]);
       svg += `<rect class="hit gantt-row" x="0" y="${y}" width="${width}" height="${rowH}" data-tip="${esc(tip)}"/>`;

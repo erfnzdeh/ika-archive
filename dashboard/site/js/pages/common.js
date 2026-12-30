@@ -1,9 +1,9 @@
 // Helpers shared by the pages.
 
-import { BANDS, bandOf } from "../charts.js";
-import { completed, coveredDays, delays, inWindow, isoDate, shortDate, weekdayOf } from "../data.js";
-import { describe, mannWhitney } from "../stats.js";
-import { el, fmt, h, stars, txt } from "../ui.js";
+import { BANDS, CANCELLED_COLOR, bandOf, shareBar } from "../charts.js";
+import { completed, coveredDays, delays, inWindow, isoDate, shortDate, weekdayOf, windowLabel } from "../data.js";
+import { describe } from "../stats.js";
+import { el, fmt, h } from "../ui.js";
 
 export const DAY = 1440;
 
@@ -12,22 +12,6 @@ export const MIN_N = 10;
 
 export function heading(title, lede) {
   return el("div", {}, el("h2", {}, title), lede ? el("p", { class: "lede", html: lede }) : null);
-}
-
-// A warning when the archive is younger than the selected window.
-export function coverageNotice(data, days) {
-  const covered = coveredDays(data, days);
-  if (covered >= days - 0.01) return null;
-  const hours = Math.max(1, Math.round(covered * 24));
-  const have = covered < 1 ? `${hours} hour${hours === 1 ? "" : "s"}` : `${covered.toFixed(1)} days`;
-  const started = (data.summary.archive.started_at || data.summary.archive.first_day || "").replace("T", " ").slice(0, 16);
-  return el(
-    "div",
-    { class: "notice-box" },
-    el("span", {
-      html: `<b>Short history:</b> the archive started on ${h(started)}, so the selected period of ${days} day${days === 1 ? "" : "s"} only contains ${have} of data. Windows that reach back before the start show the same flights.`,
-    }),
-  );
 }
 
 // The delay of a flight as a coloured chip with its value as text.
@@ -52,8 +36,8 @@ export function airlineCell(data, code) {
 }
 
 // Summary of a group of flights: everything the tables need.
-export function summarize(flights, filters) {
-  const done = completed(flights, filters);
+export function summarize(flights) {
+  const done = completed(flights);
   const d = describe(delays(done));
   const cancelled = flights.filter((f) => f.state === "cancelled").length;
   const diverted = flights.filter((f) => f.state === "diverted").length;
@@ -68,23 +52,10 @@ export function summarize(flights, filters) {
   };
 }
 
-// The same window just before the current one, and a Mann-Whitney test between their delays.
-export function comparePrevious(data, filters, days, filterFn = () => true) {
-  const cur = completed(inWindow(data, filters, days), filters).filter(filterFn);
-  const prev = completed(inWindow(data, filters, days, data.now - days * DAY), filters).filter(filterFn);
-  const test = mannWhitney(delays(cur), delays(prev));
-  return { cur, prev, test, prevSummary: describe(delays(prev)) };
-}
-
-export function deltaCell(curMedian, prevMedian, test) {
-  if (curMedian === null || curMedian === undefined || prevMedian === null || prevMedian === undefined) return `<span class="muted">-</span>`;
-  const diff = curMedian - prevMedian;
-  const cls = test && test.p < 0.05 ? (diff > 0 ? "trend-up" : diff < 0 ? "trend-down" : "") : "";
-  const arrow = diff > 0 ? "&#9650;" : diff < 0 ? "&#9660;" : "&#8226;";
-  const tip = test
-    ? `Median ${txt.min(curMedian)} now vs ${txt.min(prevMedian)} in the previous period.<br>Mann-Whitney U test p = ${test.p < 0.001 ? "&lt;0.001" : test.p.toFixed(3)}${test.p < 0.05 ? " (significant at 5%)" : " (not significant)"}`
-    : "Too few flights to test";
-  return `<span class="${cls}" data-tip="${h(tip)}">${arrow} ${diff > 0 ? "+" : ""}${Math.round(diff)}${test ? stars(test.p) : ""}</span>`;
+// Figures of the same length of time just before the period, or null if the archive does not cover it.
+export function previousPeriod(data, filters, days) {
+  if (coveredDays(data, 2 * days) < 2 * days - 0.5) return null;
+  return describe(delays(completed(inWindow(data, filters, days, data.now - days * DAY))));
 }
 
 export function otpCell(d) {
@@ -114,7 +85,7 @@ export function daily(data, filters, days, minDays = 14) {
   for (const f of flights) byDay.get(f.day)?.push(f);
   return index.map((day) => {
     const group = byDay.get(day);
-    const s = summarize(group, filters);
+    const s = summarize(group);
     const bands = BANDS.map((band) => s.done.filter((f) => band.test(f.delay)).length);
     return { day, label: shortDate(data, day), iso: isoDate(data, day), wd: weekdayOf(data, day), ...s, bands };
   });
@@ -128,12 +99,8 @@ export function tipLines(title, lines) {
     .join("")}</table>`;
 }
 
-export function windowsFor(data) {
-  return [1, 3, 7, 14, 30, 90].filter((w) => w <= data.windowDays);
-}
-
-export function pctText(v) {
-  return v === null || v === undefined ? "n/a" : `${(100 * v).toFixed(1)}%`;
+export function pctText(v, digits = 1) {
+  return v === null || v === undefined ? "n/a" : `${(100 * v).toFixed(digits)}%`;
 }
 
 export function minText(v) {
@@ -146,4 +113,32 @@ export function flightLink(f) {
 
 export function dayLink(data, day) {
   return `<a href="#day?d=${isoDate(data, day)}">${isoDate(data, day)}</a>`;
+}
+
+export function flightTitle(data, f) {
+  return `${data.ticket(f.fn)} ${f.dir === "arr" ? "from" : "to"} ${f.ap}`;
+}
+
+export function routeText(f) {
+  return `${f.dir === "arr" ? "from" : "to"} ${h(f.ap)}`;
+}
+
+// "last 30 days", or how much of them the archive has.
+export function periodText(data, days) {
+  const covered = coveredDays(data, days);
+  return covered >= days - 0.5 ? windowLabel(days).toLowerCase() : `last ${Math.round(covered)} days, the whole archive`;
+}
+
+// The delay bands of a group as parts of a 100% bar.
+export function bandParts(flights) {
+  return BANDS.map((band) => ({ name: band.name, color: band.color, value: flights.filter((f) => band.test(f.delay)).length }));
+}
+
+export function mixCell(s, width = 110) {
+  return shareBar([...bandParts(s.done), { name: "Cancelled", color: CANCELLED_COLOR, value: s.cancelled }], width);
+}
+
+export function bandTip(title, flights, extra = []) {
+  const n = flights.length;
+  return tipLines(title, [...bandParts(flights).map((p) => [p.name, `${p.value} (${pctText(n ? p.value / n : null)})`]), ...extra]);
 }

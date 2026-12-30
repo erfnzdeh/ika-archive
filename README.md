@@ -7,8 +7,8 @@ A GitHub Actions workflow reads the board every 10 minutes and commits every cha
 The board only shows today's flights that are not done yet, and the site keeps no history: a flight disappears once it
 has left or its passengers are out, and there is no way to ask for an earlier day. This repository is that history.
 
-**Dashboard:** delay statistics computed from the archive (by airline, hour, route and flight number, rolling 3, 7 and
-30-day windows, a live board and more) are published at
+**Dashboard:** delay statistics computed from the archive (by airline, route, hour and flight number, how delays
+carry over from flight to flight, how far the board can be trusted, a live board and more) are published at
 [airpor.ir](https://airpor.ir/) and updated after every reading. See
 [`dashboard/`](dashboard).
 

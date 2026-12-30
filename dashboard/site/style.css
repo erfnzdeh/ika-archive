@@ -237,10 +237,6 @@ a:visited {
   white-space: nowrap;
 }
 
-.control.disabled {
-  opacity: 0.45;
-}
-
 select,
 input,
 button {
@@ -273,15 +269,9 @@ button.link {
   padding: 0;
 }
 
-.filter-note {
-  font-size: 11px;
-  color: var(--muted);
-  margin-left: auto;
-}
-
 /* --- page -------------------------------------------------------------------------------------- */
 
-main {
+main.wrap {
   padding-top: 12px;
   padding-bottom: 20px;
   outline: none;
@@ -689,30 +679,19 @@ table.data td.empty {
   fill: var(--ink-2);
 }
 
-.plot .whisker {
-  stroke: var(--ink);
-  stroke-width: 1;
-}
-
-.plot .box {
-  stroke: var(--ink);
-  stroke-width: 1;
-}
-
-.plot .median-line {
-  stroke: var(--ink);
-  stroke-width: 2.5;
-}
-
-.plot .mean-mark {
-  fill: var(--panel);
-  stroke: var(--ink);
-  stroke-width: 1;
-}
-
-.plot .outlier {
-  fill: none;
+.plot .range {
   stroke: var(--muted);
+  stroke-width: 1.5;
+}
+
+.plot .range-box {
+  fill: var(--box-fill);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.plot .label.heading {
+  font-weight: bold;
 }
 
 .plot .cell {
@@ -741,27 +720,8 @@ table.data td.empty {
   opacity: 1;
 }
 
-.plot .fit {
-  stroke: var(--ink);
-  stroke-width: 1.5;
-  stroke-dasharray: 6 3;
-}
-
 .plot .gantt-row:hover {
   fill: rgba(128, 128, 128, 0.12);
-}
-
-.spark {
-  vertical-align: middle;
-}
-
-.spark-line {
-  fill: none;
-  stroke-width: 1.5;
-}
-
-.spark-zero {
-  stroke: var(--line-soft);
 }
 
 .legend {
@@ -822,6 +782,16 @@ table.data td.empty {
 
 /* --- page specific ----------------------------------------------------------------------------- */
 
+.findings {
+  margin: 0;
+  padding: 0 0 0 16px;
+}
+
+.findings li {
+  margin: 0 0 9px;
+  line-height: 1.55;
+}
+
 .timeline-list {
   margin: 0;
   padding: 0;
@@ -840,7 +810,8 @@ table.data td.empty {
   color: var(--muted);
 }
 
-tr.detail td {
+table.data tr.detail td {
+  white-space: normal;
   background: var(--panel) !important;
   padding: 6px 10px 8px 24px;
 }
@@ -890,6 +861,10 @@ dl.defs dd {
 }
 
 @media (max-width: 640px) {
+  /* What a phone can do without. */
+  .wide {
+    display: none;
+  }
   .row {
     grid-template-columns: 1fr;
   }
@@ -901,6 +876,13 @@ dl.defs dd {
   }
   .fig-value {
     font-size: 16px;
+  }
+  table.data th,
+  table.data td {
+    padding: 3px 4px;
+  }
+  table.data tr.detail td {
+    padding-left: 8px;
   }
 }
 

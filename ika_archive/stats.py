@@ -6,7 +6,8 @@ The dashboard in dashboard/ is built on them, but they stand on their own.
 ``facts.json``
     One row per flight scheduled in the last ``FACT_WINDOW_DAYS`` days, with what the dashboard
     needs to count, filter and aggregate: the delay and how it was measured, how often the board
-    revised the estimate, how much notice passengers had of a delay, and so on. Repeated strings are
+    revised the estimate, how much notice passengers had of a delay, what the board said at fixed
+    times before the flight, which aircraft flew it, and so on. Repeated strings are
     stored once per column. Times are whole minutes since ``base`` 00:00 Tehran time, which has no
     daylight saving, so the browser does no time zone arithmetic.
 ``summary.json``
@@ -51,6 +52,9 @@ LIVE_MAX_AGE = timedelta(days=2)
 READING_INTERVAL = 10
 GAP_MINUTES = 15
 
+# How long before the scheduled time the dashboard compares the board with what happened, in minutes.
+BOARD_LEADS = (360, 180, 60, 0)
+
 SCHEMA = 1
 
 FACT_COLUMNS = (
@@ -78,9 +82,13 @@ FACT_COLUMNS = (
     "gone",  # first reading that no longer showed it, minutes since base, or null
     "changes",  # number of history entries
     "spot",  # gate of a departure, baggage belt of an arrival
+    "reg",  # tail number of the aircraft, known from the day after for about 9 in 10 flights
+    "type",  # ICAO type code of the aircraft
+    *(f"board{lead}" for lead in BOARD_LEADS),  # delay the board showed so many minutes before the
+    # scheduled time; null if the flight was not on it yet, had landed or left, or the time is still to come
 )
 
-CATEGORICAL = ("fn", "al", "ap", "ap2", "term", "status", "remark", "state", "basis", "spot")
+CATEGORICAL = ("fn", "al", "ap", "ap2", "term", "status", "remark", "state", "basis", "spot", "reg", "type")
 
 
 # --- times ---------------------------------------------------------------------------------------
@@ -182,6 +190,25 @@ def _looks_delayed(state: dict[str, Any], scheduled: datetime) -> bool:
     return "delay" in (_english(state.get("dispatch_status")) or "").lower()
 
 
+def board_said(states: list[tuple[datetime | None, dict[str, Any]]], scheduled: datetime, lead: int) -> int | None:
+    """The delay the board showed ``lead`` minutes before the scheduled time, or ``None`` if it did
+    not list the flight yet, already had its actual time, or showed neither a time nor "On Time".
+
+    A flight called delayed without a later time counts as just late, ``ON_TIME_MINUTES``.
+    """
+    current = None
+    for moment, state in states:
+        if moment is None or minutes_between(moment, scheduled) < lead:
+            break
+        current = state
+    if current is None or current.get("actual"):
+        return None
+    shown = _shown_delay(current, scheduled)
+    if _looks_delayed(current, scheduled):
+        return max(shown or 0, ON_TIME_MINUTES)
+    return shown
+
+
 @dataclass
 class Fact:
     direction: str
@@ -200,6 +227,9 @@ class Fact:
     estimate_error: int | None
     seen: datetime | None
     gone: datetime | None
+    said: tuple[int | None, ...] = (None,) * len(BOARD_LEADS)
+    registration: str | None = None
+    aircraft_type: str | None = None
 
     @property
     def airline(self) -> str:
@@ -303,18 +333,29 @@ def flight_fact(direction: str, flight_id: str, record: Record, now: datetime) -
         estimate_error=estimate_error,
         seen=seen,
         gone=gone,
+        said=tuple(
+            # Not before that moment has come: until then the board can still change.
+            board_said(states, scheduled, lead) if now >= scheduled - timedelta(minutes=lead) else None
+            for lead in BOARD_LEADS
+        ),
     )
 
 
 def iter_facts(archive: Archive, now: datetime, since: date | None = None) -> Iterable[Fact]:
+    from .aircraft import load_aircraft  # imports this module
+
     for day in archive.days():
         if since is not None and day < since:
             continue
         content = archive.load_day(day)
+        aircraft = load_aircraft(archive, day)
         for direction in DIRECTIONS:
             for flight_id, record in content[direction].items():
                 fact = flight_fact(direction, flight_id, record, now)
                 if fact is not None:
+                    flown_by = aircraft.get(direction, {}).get(flight_id) or {}
+                    fact.registration = flown_by.get("registration")
+                    fact.aircraft_type = flown_by.get("type")
                     yield fact
 
 
@@ -520,6 +561,9 @@ def build_facts(facts: list[Fact], now: datetime) -> dict[str, Any]:
                 offset(fact.gone),
                 len(record.get("history") or []),
                 cat("spot", record.get("gate") if fact.direction == "departures" else record.get("belt")),
+                cat("reg", fact.registration),
+                cat("type", fact.aircraft_type),
+                *fact.said,
             ]
         )
     return {

@@ -1,37 +1,40 @@
 // The dashboard: loads the data, draws the tabs and the filter bar, and renders the current page.
 
 import { releaseCharts } from "./charts.js";
-import { WINDOWS, load, stamp } from "./data.js";
+import { WINDOWS, coveredDays, load, stamp } from "./data.js";
 import { el, h, hideTip, installTooltips, selectControl } from "./ui.js";
 
-import airlines from "./pages/airlines.js";
 import about from "./pages/about.js";
+import airlines from "./pages/airlines.js";
 import board from "./pages/board.js";
 import day from "./pages/day.js";
 import feeds from "./pages/feeds.js";
 import flights from "./pages/flights.js";
 import hours from "./pages/hours.js";
+import knockon from "./pages/knockon.js";
 import live from "./pages/live.js";
 import overview from "./pages/overview.js";
-import quality from "./pages/quality.js";
 import routes from "./pages/routes.js";
 
 // filters: which global filters a page uses.
 const PAGES = [
-  { id: "overview", title: "Overview", module: overview, filters: ["w", "dir", "term", "al", "basis"] },
-  { id: "airlines", title: "Airlines", module: airlines, filters: ["w", "dir", "term", "basis"] },
-  { id: "hours", title: "Time of Day", module: hours, filters: ["w", "dir", "term", "al", "basis"] },
-  { id: "routes", title: "Routes", module: routes, filters: ["w", "dir", "term", "al", "basis"] },
-  { id: "flights", title: "Flight Numbers", module: flights, filters: ["w", "dir", "term", "al", "basis"] },
-  { id: "board", title: "Announcements", module: board, filters: ["w", "dir", "term", "al"] },
-  { id: "live", title: "Live Board", module: live, filters: [] },
-  { id: "day", title: "Day View", module: day, filters: ["dir", "term", "al", "basis"] },
+  { id: "overview", title: "Overview", module: overview, filters: ["w", "dir", "ap", "al"] },
+  { id: "live", title: "Live Board", module: live, filters: ["dir", "ap", "al"] },
+  { id: "flights", title: "Flight Numbers", module: flights, filters: ["w", "dir", "ap", "al"] },
+  { id: "airlines", title: "Airlines", module: airlines, filters: ["w", "dir", "ap"] },
+  { id: "routes", title: "Routes", module: routes, filters: ["w", "dir", "al"] },
+  { id: "hours", title: "Time of Day", module: hours, filters: ["w", "ap", "al"] },
+  { id: "knockon", title: "Knock-On Delays", module: knockon, filters: ["w", "ap", "al"] },
+  { id: "board", title: "Can You Trust the Board?", module: board, filters: ["w", "dir", "ap", "al"] },
+  { id: "day", title: "Day View", module: day, filters: ["dir", "ap", "al"] },
   { id: "feeds", title: "RSS Feeds", module: feeds, filters: [] },
-  { id: "quality", title: "Data Quality", module: quality, filters: [] },
-  { id: "about", title: "Methodology", module: about, filters: [] },
+  { id: "about", title: "Data and Methods", module: about, filters: [] },
 ];
 
-const DEFAULTS = { w: "7", dir: "all", term: "all", al: "all", basis: "all" };
+// Pages that were merged into others, so that old links keep working.
+const MOVED = { quality: "about" };
+
+const DEFAULTS = { w: "30", dir: "all", ap: "all", al: "all" };
 
 let data = null;
 
@@ -39,7 +42,7 @@ function parseHash() {
   const raw = location.hash.replace(/^#\/?/, "");
   const [id, query = ""] = raw.split("?");
   const params = Object.fromEntries(new URLSearchParams(query));
-  const page = PAGES.find((p) => p.id === id) || PAGES[0];
+  const page = PAGES.find((p) => p.id === (MOVED[id] || id)) || PAGES[0];
   return { page, params };
 }
 
@@ -67,42 +70,27 @@ function renderFilters(page, filters, params) {
   const bar = document.getElementById("filters");
   bar.innerHTML = "";
   const set = (key) => (value) => go(page.id, { ...params, [key]: value });
-  const used = (key) => page.filters.includes(key);
-  if (!page.filters.length) {
-    bar.append(el("span", { class: "filter-note" }, "This page has its own controls."));
-    return;
-  }
-  const controls = [
-    ["w", selectControl("Period:", WINDOWS.map(([d, label]) => [String(d), label]), filters.w, set("w"))],
-    [
-      "dir",
+  bar.parentElement.hidden = !page.filters.length;
+  if (!page.filters.length) return;
+  const covered = coveredDays(data, data.windowDays);
+  const periods = WINDOWS.map(([d, label]) => [String(d), covered < d - 0.5 ? `${label} (has ${Math.round(covered)})` : label]);
+  if (!periods.some(([d]) => d === filters.w)) periods.unshift([filters.w, `Last ${filters.w} days`]);
+  const controls = {
+    w: () => selectControl("Period:", periods, filters.w, set("w")),
+    dir: () =>
       selectControl("Direction:", [["all", "Arrivals and departures"], ["arr", "Arrivals"], ["dep", "Departures"]], filters.dir, set("dir")),
-    ],
-    ["term", selectControl("Terminal:", [["all", "All terminals"], ...data.terminals.map((t) => [t, t])], filters.term, set("term"))],
-    [
-      "al",
+    ap: () => selectControl("Route:", [["all", "All routes"], ...data.airports.map((a) => [a, a])], filters.ap, set("ap")),
+    al: () =>
       selectControl(
         "Airline:",
         [["all", "All airlines"], ...data.airlineCodes.map((c) => [c, `${data.airlineName(c)} (${c})`]).sort((a, b) => a[1].localeCompare(b[1]))],
         filters.al,
         set("al"),
       ),
-    ],
-    [
-      "basis",
-      selectControl("Delay from:", [["all", "Best available time"], ["actual", "Actual times only"]], filters.basis, set("basis")),
-    ],
-  ];
-  for (const [key, control] of controls) {
-    if (!used(key)) {
-      control.classList.add("disabled");
-      control.querySelector("select").disabled = true;
-      control.title = "Not used on this page";
-    }
-    bar.append(control);
-  }
-  const reset = el("button", { type: "button", onclick: () => go(page.id, {}) }, "Reset");
-  bar.append(reset);
+  };
+  for (const key of page.filters) bar.append(controls[key]());
+  if (page.filters.some((key) => filters[key] !== DEFAULTS[key]))
+    bar.append(el("button", { type: "button", onclick: () => go(page.id, Object.fromEntries(Object.entries(params).filter(([k]) => !(k in DEFAULTS)))) }, "Reset filters"));
 }
 
 function renderFreshness() {
@@ -124,8 +112,12 @@ function renderFreshness() {
 function render() {
   const { page, params } = parseHash();
   const filters = { ...DEFAULTS, ...Object.fromEntries(Object.entries(params).filter(([k]) => k in DEFAULTS)) };
-  filters.window = Number(filters.w) || 7;
+  // A filter this page does not offer does not apply to it, even if the link carries it for other pages.
+  for (const key of Object.keys(DEFAULTS)) if (!page.filters.includes(key)) filters[key] = DEFAULTS[key];
+  if (!(Number(filters.w) > 0)) filters.w = DEFAULTS.w;
+  filters.window = Math.min(Number(filters.w), data.windowDays);
   if (filters.al !== "all" && !data.airlineCodes.includes(filters.al)) filters.al = "all";
+  if (filters.ap !== "all" && !data.airports.includes(filters.ap)) filters.ap = "all";
   document.title = `${page.title} - IKA Flight Delay Statistics`;
   renderTabs(page);
   renderFilters(page, filters, params);
@@ -137,6 +129,8 @@ function render() {
     data,
     filters,
     params,
+    // The address of another page with the same filters.
+    link: (id, extra = {}) => hashFor(id, { ...Object.fromEntries(Object.entries(params).filter(([k]) => k in DEFAULTS)), ...extra }),
     go: (id, extra = {}) => go(id, { ...Object.fromEntries(Object.entries(params).filter(([k]) => k in DEFAULTS)), ...extra }),
     setParams: (extra) => go(page.id, { ...params, ...extra }),
   };
@@ -146,6 +140,22 @@ function render() {
     console.error(error);
     main.append(el("div", { class: "error-box" }, `This page failed to render: ${h(error.message)}`));
   }
+}
+
+async function refresh() {
+  // Not while someone is using a control: redrawing the page would close or empty it.
+  if (document.hidden || document.activeElement?.matches("input, select")) return;
+  try {
+    const fresh = await load();
+    if (fresh.generatedAt === data.generatedAt) return;
+    data = fresh;
+  } catch {
+    return; // Offline or mid-deployment; the header shows the age of what is on the page.
+  }
+  renderFreshness();
+  const y = window.scrollY;
+  render();
+  window.scrollTo(0, y);
 }
 
 async function start() {
@@ -164,8 +174,9 @@ async function start() {
     window.scrollTo(0, 0);
   });
   render();
-  // The data is rebuilt every 10 minutes; refresh the age shown in the header.
   setInterval(renderFreshness, 60000);
+  // The data is rebuilt every 10 minutes: pick it up while the page is open and in view.
+  setInterval(refresh, 5 * 60000);
 }
 
 start();
