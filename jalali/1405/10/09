@@ -27,8 +27,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-29T19:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T06:01:00+03:30",
+      "gone_at": "2026-12-30T06:11:01+03:30",
       "history": [
         {
           "at": "2026-12-30T02:11:00+03:30",
@@ -2049,7 +2049,7 @@
       "check_in_text": "31-38",
       "chute_text": "23-24",
       "check_in_start": "2026-12-30T04:00:00",
-      "check_in_end": "2026-12-30T06:00:00",
+      "check_in_end": "2026-12-30T07:00:00",
       "gate_end": null,
       "first_seen": "2026-12-29T19:21:01+03:30",
       "last_seen": null,
@@ -2079,6 +2079,15 @@
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T06:11:01+03:30",
+          "changes": {
+            "check_in_end": [
+              "2026-12-30T06:00:00",
+              "2026-12-30T07:00:00"
             ]
           }
         }
@@ -2519,7 +2528,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -2538,6 +2550,18 @@
             "gate": [
               "5",
               "3"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T06:11:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
@@ -2566,7 +2590,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "24",
@@ -2578,7 +2605,20 @@
       "first_seen": "2026-12-29T19:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T06:11:01+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29904": {
       "flight_number": "IRB9710",
