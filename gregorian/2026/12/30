@@ -17,12 +17,15 @@
       },
       "scheduled": "2026-12-30T01:10:00",
       "estimated": "2026-12-30T04:40:00",
-      "actual": null,
+      "actual": "2026-12-30T04:36:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
@@ -36,6 +39,32 @@
             "estimated": [
               "2026-12-30T02:00:00",
               "2026-12-30T04:40:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T04:41:03+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-30T04:36:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
             ]
           }
         }
@@ -1711,8 +1740,8 @@
       "gate": "11",
       "check_in_text": "41-44",
       "chute_text": "20",
-      "check_in_start": "2026-12-30T03:50:00",
-      "check_in_end": "2026-12-30T05:50:00",
+      "check_in_start": "2026-12-30T05:10:00",
+      "check_in_end": "2026-12-30T07:00:00",
       "gate_end": null,
       "first_seen": "2026-12-29T19:21:01+03:30",
       "last_seen": null,
@@ -1727,6 +1756,19 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T04:41:03+03:30",
+          "changes": {
+            "check_in_start": [
+              "2026-12-30T03:50:00",
+              "2026-12-30T05:10:00"
+            ],
+            "check_in_end": [
+              "2026-12-30T05:50:00",
+              "2026-12-30T07:00:00"
             ]
           }
         }
