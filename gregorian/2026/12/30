@@ -2213,8 +2213,8 @@
       "check_in_end": "2026-12-30T07:00:00",
       "gate_end": null,
       "first_seen": "2026-12-29T19:21:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T09:11:03+03:30",
+      "gone_at": "2026-12-30T09:21:03+03:30",
       "history": [
         {
           "at": "2026-12-30T03:51:00+03:30",
@@ -3263,15 +3263,12 @@
       },
       "scheduled": "2026-12-30T09:05:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-30T09:17:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
@@ -3326,6 +3323,32 @@
             "check_in_text": [
               "127-129",
               "128"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T09:21:03+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-30T09:17:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              null
             ]
           }
         }
@@ -3438,8 +3461,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3497,6 +3520,21 @@
               {
                 "en": "Check-in Gate",
                 "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T09:21:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
               }
             ]
           }
