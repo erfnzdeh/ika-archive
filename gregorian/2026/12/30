@@ -570,10 +570,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "4",
@@ -636,6 +633,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-30T07:01:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -661,14 +670,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-29T19:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T07:01:02+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28376": {
       "flight_number": "OMS541",
@@ -2111,8 +2136,8 @@
         "fa": "تاخیر دارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2148,6 +2173,21 @@
             "check_in_end": [
               "2026-12-30T05:50:00",
               "2026-12-30T07:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T07:01:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
@@ -2413,8 +2453,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2446,6 +2486,21 @@
             "check_in_end": [
               "2026-12-30T06:45:00",
               "2026-12-30T07:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T07:01:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
             ]
           }
         }
