@@ -872,20 +872,50 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-30T12:00:00",
-      "estimated": null,
+      "estimated": "2026-12-30T11:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Early",
+        "fa": "زودتر"
       },
-      "remark": null,
+      "remark": {
+        "en": "New Time",
+        "fa": "زمان جدید"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-29T19:21:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T10:50:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-30T11:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28379": {
       "flight_number": "TBN7282",
@@ -3726,15 +3756,12 @@
       },
       "scheduled": "2026-12-30T10:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-30T10:43:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -3801,6 +3828,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-30T10:50:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-30T10:43:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
