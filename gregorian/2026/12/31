@@ -64,8 +64,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -111,6 +111,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T01:31:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -1046,8 +1061,8 @@
       "check_in_end": "2026-12-30T23:30:00",
       "gate_end": null,
       "first_seen": "2026-12-30T21:51:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T01:21:00+03:30",
+      "gone_at": "2026-12-31T01:31:00+03:30",
       "history": [
         {
           "at": "2026-12-30T23:31:03+03:30",
@@ -1713,6 +1728,43 @@
       "check_in_end": "2026-12-31T09:00:00",
       "gate_end": null,
       "first_seen": "2026-12-30T20:41:03+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "29959": {
+      "flight_number": "TBZ6617",
+      "iata_code": "I36617",
+      "airline": {
+        "en": "ATA AIRLINES",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-31T10:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": null,
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "24",
+      "check_in_text": "15-18",
+      "chute_text": "30",
+      "check_in_start": "2026-12-31T07:00:00",
+      "check_in_end": "2026-12-31T09:00:00",
+      "gate_end": null,
+      "first_seen": "2026-12-31T01:31:00+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
