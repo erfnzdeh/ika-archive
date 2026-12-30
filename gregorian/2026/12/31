@@ -958,6 +958,46 @@
     }
   },
   "departures": {
+    "29958": {
+      "flight_number": "TBN7245",
+      "iata_code": "HH7245",
+      "airline": {
+        "en": "TABAN AIRLINES",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Antalya",
+        "fa": "آنتاليا"
+      },
+      "airport_two": null,
+      "terminal": {
+        "en": "One",
+        "fa": "یک"
+      },
+      "scheduled": "2026-12-31T00:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "به‌ موقع"
+      },
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
+      "flight_status": "Operational",
+      "type": "operational",
+      "gate": "23",
+      "check_in_text": "35-38",
+      "chute_text": "24",
+      "check_in_start": "2026-12-30T21:30:00",
+      "check_in_end": "2026-12-30T23:30:00",
+      "gate_end": null,
+      "first_seen": "2026-12-30T21:51:01+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "29927": {
       "flight_number": "QSM2287",
       "iata_code": "QB2287",
