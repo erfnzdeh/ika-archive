@@ -140,11 +140,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-31T05:55:00",
-      "estimated": null,
+      "estimated": "2026-12-31T06:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -153,7 +153,27 @@
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T21:21:01+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T06:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28409": {
       "flight_number": "QSM2286",
