@@ -4401,23 +4401,23 @@
       "iata_code": "IR836",
       "airline": {
         "en": "IRAN AIR",
-        "fa": null
+        "fa": "ایران ایر"
       },
       "airport": {
         "en": "Mazar-i-Sharif",
-        "fa": null
+        "fa": "مزار شريف"
       },
       "airport_two": null,
       "terminal": {
         "en": "One",
-        "fa": null
+        "fa": "یک"
       },
       "scheduled": "2026-12-27T05:15:00",
       "estimated": null,
       "actual": "2026-12-27T05:41:00",
       "dispatch_status": {
         "en": "Departed",
-        "fa": null
+        "fa": "پرواز کرد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -4544,51 +4544,6 @@
                 "fa": null
               },
               null
-            ]
-          }
-        },
-        {
-          "at": "2026-12-27T06:41:04+03:30",
-          "changes": {
-            "airline": [
-              {
-                "en": "IRAN AIR",
-                "fa": "ایران ایر"
-              },
-              {
-                "en": "IRAN AIR",
-                "fa": null
-              }
-            ],
-            "airport": [
-              {
-                "en": "Mazar-i-Sharif",
-                "fa": "مزار شريف"
-              },
-              {
-                "en": "Mazar-i-Sharif",
-                "fa": null
-              }
-            ],
-            "terminal": [
-              {
-                "en": "One",
-                "fa": "یک"
-              },
-              {
-                "en": "One",
-                "fa": null
-              }
-            ],
-            "dispatch_status": [
-              {
-                "en": "Departed",
-                "fa": "پرواز کرد"
-              },
-              {
-                "en": "Departed",
-                "fa": null
-              }
             ]
           }
         }
