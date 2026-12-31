@@ -1,14 +1,12 @@
 name: Match Aircraft
 
-# Once a day: match flights to the aircraft AirLabs saw (poll.yml collects those in aircraft/live) and
+# Twice a day: match flights to the aircraft AirLabs saw (poll.yml collects those in aircraft/live) and
 # to those in adsb.lol's history of the day before, which is published around 03:30 UTC. Days that were
 # not read yet, for whatever reason, are caught up on, so the second run mostly matters when the first
 # one came too early or failed. Flights that still have no aircraft are then looked up in
 # Flightradar24 and Flightera.
+# trigger/src/timetable.js says when it starts.
 on:
-  schedule:
-    - cron: "40 4 * * *"
-    - cron: "40 10 * * *"
   workflow_dispatch:
 
 permissions:

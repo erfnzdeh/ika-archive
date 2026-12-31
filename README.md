@@ -320,8 +320,8 @@ uv run python -m ika_archive backup zenodo             # needs ZENODO_TOKEN and 
 
 ## Caveats
 
-- **Readings are 10 minutes apart at best.** GitHub only starts a few of the scheduled runs a day, so a trigger outside
-  GitHub starts the workflow every 10 minutes. `watch.yml` fails if the board was hardly read in the last three hours. A
+- **Readings are 10 minutes apart at best.** GitHub only starts a few of the scheduled runs a day, so a Cloudflare
+  Worker ([`trigger/`](trigger)) starts the workflow every 10 minutes. `watch.yml` fails if the board was hardly read in the last three hours. A
   change that comes and goes between two readings is not recorded, and a flight that appears and leaves the board
   between readings is missed. The `readings` files show when the board was really read.
 - **A missed day cannot be filled in.** The board only has today. `verify` lists days with no flights.
@@ -367,6 +367,12 @@ spells of answering "no records found" while the board is full; the second attem
 HTML of the page itself. If the flights are still missing, or the layout changed, `poll` exits with an error instead of
 storing bad data. A reading without the Persian board, or without a flight on it, keeps the Persian names stored before
 as long as the English ones are the same.
+
+**The trigger.** GitHub starts many scheduled runs hours late or not at all, so the Cloudflare Worker `ika-poll-trigger` in
+[`trigger/`](trigger) starts all of them. It runs every minute, and [`timetable.js`](trigger/src/timetable.js) says what is
+due. Only `poll.yml` and `watch.yml` have a schedule on GitHub as well, in case the Worker stops. Its `GITHUB_TOKEN`
+secret is a fine-grained token of this repository with **Actions: Read and write**. After a change, run `npm install` and
+`npx cf deploy` in that directory; `node --test trigger/trigger.test.mjs` runs its tests.
 
 Set `IKA_ARCHIVE_USER_AGENT` to change the User-Agent sent to ikac.ir.
 

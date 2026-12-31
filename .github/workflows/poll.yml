@@ -1,11 +1,9 @@
 name: Poll Flight Board
 
 # The board only shows today's flights that are not done yet, and cannot be read back in time,
-# so it is read every 10 minutes and every change is committed. GitHub may start scheduled runs
-# late or skip them when it is busy; a missed run loses detail, not whole days. The runs start 3
-# minutes past each 10, away from the top of the hour, when most scheduled workflows start and GitHub
-# delays or drops the most. Even so GitHub only starts a few of them a day: nearly all runs are started
-# every 10 minutes through workflow_dispatch, by a trigger outside GitHub. watch.yml notices if it stops.
+# so it is read every 10 minutes and every change is committed. A missed run loses detail, not whole days.
+# The Cloudflare Worker in trigger/ starts it. GitHub's own schedule only starts a few runs a day; it is
+# here in case the Worker stops, which watch.yml notices.
 on:
   schedule:
     - cron: "3-59/10 * * * *"

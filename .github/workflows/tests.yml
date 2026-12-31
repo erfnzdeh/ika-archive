@@ -3,9 +3,9 @@ name: Tests
 on:
   push:
     branches: [main]
-    paths: ["ika_archive/**", "tests/**", "dashboard/**", "pyproject.toml", "uv.lock", ".github/workflows/tests.yml"]
+    paths: ["ika_archive/**", "tests/**", "dashboard/**", "trigger/**", ".github/workflows/**", "pyproject.toml", "uv.lock"]
   pull_request:
-    paths: ["ika_archive/**", "tests/**", "dashboard/**", "pyproject.toml", "uv.lock", ".github/workflows/tests.yml"]
+    paths: ["ika_archive/**", "tests/**", "dashboard/**", "trigger/**", ".github/workflows/**", "pyproject.toml", "uv.lock"]
 
 jobs:
   test:
@@ -17,3 +17,4 @@ jobs:
       - run: uv run --no-sync pytest
       # The dashboard's statistics library, with the Node.js that the runner image ships.
       - run: node --test dashboard/site/js/*.test.mjs
+      - run: node --test trigger/trigger.test.mjs
