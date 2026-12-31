@@ -4018,7 +4018,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-30T23:45:00",
-      "estimated": "2026-12-31T02:15:00",
+      "estimated": null,
       "actual": null,
       "dispatch_status": {
         "en": "Diverted",
@@ -4105,6 +4105,15 @@
                 "en": "Diverted to",
                 "fa": "تغییر مسیر به"
               },
+              null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T03:31:00+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T02:15:00",
               null
             ]
           }
