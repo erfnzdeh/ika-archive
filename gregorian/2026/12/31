@@ -2089,10 +2089,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -2172,6 +2169,18 @@
                 "en": "Customs Inspection",
                 "fa": "بازرسی گمرک"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:20:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
             ]
           }
         }
@@ -2804,8 +2813,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2858,6 +2867,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T19:20:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2888,8 +2912,8 @@
       "type": "operational",
       "belt": "6",
       "first_seen": "2026-12-30T20:41:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T19:11:01+03:30",
+      "gone_at": "2026-12-31T19:20:55+03:30",
       "history": [
         {
           "at": "2026-12-31T17:50:52+03:30",
@@ -2984,8 +3008,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -3050,6 +3074,21 @@
               {
                 "en": "Landed",
                 "fa": "فرود آمد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:20:55+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
               }
             ]
           }
@@ -7330,8 +7369,8 @@
       "check_in_end": "2026-12-31T17:00:00",
       "gate_end": null,
       "first_seen": "2026-12-31T01:51:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T19:11:01+03:30",
+      "gone_at": "2026-12-31T19:20:55+03:30",
       "history": [
         {
           "at": "2026-12-31T15:00:58+03:30",
@@ -7436,15 +7475,12 @@
       },
       "scheduled": "2026-12-31T18:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T19:11:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
@@ -7533,6 +7569,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:20:55+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:11:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
