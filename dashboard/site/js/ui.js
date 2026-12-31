@@ -25,18 +25,6 @@ export const fmt = {
   pvalue: (p) => (!isNum(p) ? NA : p < 0.001 ? "&lt;0.001" : p.toFixed(3)),
 };
 
-// Plain-text versions for chart labels and tooltips.
-export const txt = {
-  min: (v) => (isNum(v) ? `${Math.round(v)} min` : "n/a"),
-  dur: (v) => (isNum(v) ? fmt.dur(v) : "n/a"),
-  pct: (v, digits = 1) => (isNum(v) ? `${(100 * v).toFixed(digits)}%` : "n/a"),
-};
-
-export function stars(p) {
-  if (!isNum(p)) return "";
-  return p < 0.001 ? "***" : p < 0.01 ? "**" : p < 0.05 ? "*" : "";
-}
-
 // --- tooltip --------------------------------------------------------------------------------------
 
 let tipEl = null;

@@ -1,280 +1,116 @@
-import { BANDS, CANCELLED_COLOR, SERIES, barChart, delayHeat, heatInk, heatmap, legend, lineChart } from "../charts.js";
-import { WEEKDAYS, WEEK_ORDER, completed, delays, groupBy, inWindow, windowLabel } from "../data.js";
-import { describe, mannWhitney, median, quantile, spearman } from "../stats.js";
-import { el, figures, fmt, h, panel, row, table } from "../ui.js";
-import { MIN_N, coverageNotice, heading, medianCell, minText, otpCell, pctText, summarize, tipLines } from "./common.js";
+import { BANDS, SERIES, barChart, legend, lineChart, shareRows } from "../charts.js";
+import { WEEKDAYS, WEEK_ORDER, completed, delays, groupBy, inWindow } from "../data.js";
+import { describe, kruskalWallis, median } from "../stats.js";
+import { el, fmt, panel, row, table } from "../ui.js";
+import { MIN_N, bandParts, bandTip, flightLink, heading, minText, otpCell, pctText, periodText, tipLines } from "./common.js";
 
 const HOURS = Array.from({ length: 24 }, (_, i) => i);
 const hh = (i) => String(i).padStart(2, "0");
 
 export default function hours(main, { data, filters }) {
-  const w = filters.window;
+  const flights = inWindow(data, filters, filters.window);
+  const done = completed(flights);
+  const period = periodText(data, filters.window);
   main.append(
-    heading(
-      "Time of day",
-      "When in the day flights are late. Hours are those of the <b>scheduled</b> time in Tehran: a flight scheduled at 21:40 counts in 21:00, however late it was.",
-    ),
+    heading("Time of day", "When in the day, and on which days, flights are late. Hours are those of the <b>scheduled</b> time in Tehran: a flight due at 21:40 counts in 21:00, however late it was."),
   );
-  const notice = coverageNotice(data, Math.max(w, 30));
-  if (notice) main.append(notice);
 
-  // --- the same hourly profile for three fixed windows ---
-  const fixed = [3, 7, 30];
-  const profiles = fixed.map((days) => {
-    const byHour = groupBy(completed(inWindow(data, filters, days), filters), (f) => f.hour);
-    return HOURS.map((hour) => describe(delays(byHour.get(hour) || [])));
-  });
-  const profile = lineChart({
-    x: HOURS,
-    xTicks: [0, 3, 6, 9, 12, 15, 18, 21, 23],
-    xFormat: (v) => `${hh(v)}:00`,
-    height: 280,
-    yTitle: "Median minutes late",
-    series: fixed.map((days, k) => ({
-      name: windowLabel(days),
-      values: profiles[k].map((d) => (d.n ? d.median : null)),
-      color: SERIES[k],
-      width: k === 2 ? 2.5 : 2,
-      dots: true,
-    })),
-    tip: (i) =>
-      tipLines(
-        `Scheduled ${hh(i)}:00-${hh(i)}:59`,
-        fixed.map((days, k) => [windowLabel(days), profiles[k][i].n ? `${Math.round(profiles[k][i].median)} min median, ${pctText(profiles[k][i].onTime)} on time (n=${profiles[k][i].n})` : "no flights"]),
-      ),
-  });
+  const profile = (dir, color) => {
+    const byHour = groupBy(done.filter((f) => f.dir === dir), (f) => f.hour);
+    const stats = HOURS.map((hour) => describe(delays(byHour.get(hour) || [])));
+    const at = (get) => stats.map((d) => (d.n >= MIN_N ? get(d) : null));
+    return lineChart({
+      x: HOURS,
+      xTicks: [0, 3, 6, 9, 12, 15, 18, 21],
+      xFormat: (v) => `${hh(v)}:00`,
+      height: 220,
+      yMin: -60,
+      yMax: 180,
+      yTitle: "Minutes late",
+      series: [{ name: "Median", values: at((d) => d.median), color, dots: true }],
+      bands: [{ lo: at((d) => Math.max(-60, d.q1)), hi: at((d) => Math.min(180, d.q3)), color }],
+      tip: (i) =>
+        tipLines(`Due ${hh(i)}:00 to ${hh(i)}:59`, [
+          ["Completed", fmt.int(stats[i].n)],
+          stats[i].n >= MIN_N && ["Median", minText(stats[i].median)],
+          stats[i].n >= MIN_N && ["Middle half", `${Math.round(stats[i].q1)} to ${Math.round(stats[i].q3)} min`],
+          stats[i].n >= MIN_N && ["On time", pctText(stats[i].onTime)],
+        ]),
+    });
+  };
+  const key = (color) => legend([{ name: "Median flight", color, type: "line" }, { name: "Middle half of flights", color, type: "band" }]);
   main.append(
-    panel(
-      "Median delay by scheduled hour: last 3, 7 and 30 days",
-      [legend(fixed.map((days, k) => ({ name: windowLabel(days), color: SERIES[k], type: "line" }))), profile],
-      { note: "These three windows are fixed and ignore the period filter; the other filters apply. Hours with no completed flights are gaps." },
+    row(
+      panel(`Departures by hour, ${period}`, [key(SERIES[1]), profile("dep", SERIES[1])], { note: `Hours with fewer than ${MIN_N} completed flights are left out. Same scale in both panels.` }),
+      panel(`Arrivals by hour, ${period}`, [key(SERIES[0]), profile("arr", SERIES[0])], { note: "The band is cut at -60 and 180 minutes." }),
     ),
   );
 
-  // --- selected window ---
-  const flights = inWindow(data, filters, w);
-  const done = completed(flights, filters);
-  const byHour = groupBy(done, (f) => f.hour);
-  const stats = HOURS.map((hour) => describe(delays(byHour.get(hour) || [])));
-  const allByHour = groupBy(flights, (f) => f.hour);
-  const bands = HOURS.map((hour) => BANDS.map((band) => (byHour.get(hour) || []).filter((f) => band.test(f.delay)).length));
-  const cancelledByHour = HOURS.map((hour) => (allByHour.get(hour) || []).filter((f) => f.state === "cancelled").length);
-
-  const spread = lineChart({
-    x: HOURS,
-    xTicks: [0, 3, 6, 9, 12, 15, 18, 21, 23],
-    xFormat: (v) => `${hh(v)}:00`,
-    height: 250,
-    yTitle: "Minutes late",
-    series: [
-      { name: "Median", values: stats.map((d) => (d.n ? d.median : null)), color: SERIES[0], dots: true },
-      { name: "Mean", values: stats.map((d) => (d.n ? d.mean : null)), color: SERIES[1], dash: "5 3", width: 1.5 },
-    ],
-    bands: [
-      { lo: stats.map((d) => (d.n ? d.q1 : null)), hi: stats.map((d) => (d.n ? d.q3 : null)), color: SERIES[0] },
-      { lo: stats.map((d) => (d.n ? d.q3 : null)), hi: stats.map((d) => (d.n ? d.p90 : null)), color: SERIES[0], opacity: 0.07 },
-    ],
-    tip: (i) =>
-      tipLines(`Scheduled ${hh(i)}:00-${hh(i)}:59`, [
-        ["Completed", fmt.int(stats[i].n)],
-        ["Median", minText(stats[i].median)],
-        ["Mean", minText(stats[i].mean)],
-        ["25th-75th percentile", stats[i].n ? `${Math.round(stats[i].q1)} to ${Math.round(stats[i].q3)} min` : "n/a"],
-        ["90th percentile", minText(stats[i].p90)],
-      ]),
-  });
-  const stack = barChart({
-    categories: HOURS.map(hh),
-    height: 250,
-    yTitle: "Flights",
-    stacks: [
-      ...BANDS.map((band, k) => ({ name: band.name, color: band.color, values: bands.map((b) => b[k]) })),
-      { name: "Cancelled", color: CANCELLED_COLOR, values: cancelledByHour },
-    ],
-    tip: (i) =>
-      tipLines(`Scheduled ${hh(i)}:00-${hh(i)}:59`, [
-        ...BANDS.map((band, k) => [band.name, `${bands[i][k]} (${pctText(stats[i].n ? bands[i][k] / stats[i].n : null)})`]),
-        ["Cancelled", fmt.int(cancelledByHour[i])],
-      ]),
-  });
+  // --- what makes an hour late ---
+  const rows = [...groupBy(done, (f) => f.hour).entries()]
+    .map(([hour, list]) => {
+      const byNumber = [...groupBy(list.filter((f) => f.fn), (f) => f.fn).entries()].map(([fn, own]) => ({ fn, own, late: own.filter((f) => f.delay >= 60).length }));
+      const bad = list.filter((f) => f.delay >= 60).length;
+      return { hour, d: describe(delays(list)), bad, culprits: byNumber.filter((x) => x.late >= 2).sort((a, b) => b.late - a.late).slice(0, 2) };
+    })
+    .filter((r) => r.d.n >= MIN_N);
+  const days = Math.max(1, new Set(flights.map((f) => f.day)).size);
+  const volume = (dir) => HOURS.map((hour) => flights.filter((f) => f.dir === dir && f.hour === hour).length / days);
+  const [arr, dep] = [volume("arr"), volume("dep")];
   main.append(
     row(
       panel(
-        `Delay spread by hour, ${windowLabel(w).toLowerCase()}`,
+        "Which flights make an hour late",
+        table(
+          [
+            { label: "Due", value: (r) => r.hour, desc: false, html: (r) => `${hh(r.hour)}:00` },
+            { label: "Completed", align: "r", value: (r) => r.d.n, html: (r) => fmt.int(r.d.n) },
+            { label: "On time", align: "r", value: (r) => r.d.onTime, html: (r) => fmt.pct(r.d.onTime, 0) },
+            { label: "Median", align: "r", value: (r) => r.d.median, html: (r) => minText(r.d.median) },
+            { label: "1 h+ late", align: "r", value: (r) => r.d.over60, html: (r) => fmt.pct(r.d.over60, 0) },
+            { label: "Mostly because of", html: (r) => r.culprits.map((c) => `${flightLink({ fn: c.fn })} <span class="muted small">${c.late} of ${r.bad}</span>`).join(", ") || `<span class="muted">no single flight</span>` },
+          ],
+          rows,
+          { sort: 4, desc: true, limit: 8 },
+        ),
+        { note: "Hours with the most flights an hour or more late, and the flight numbers behind them. A bad hour is often one or two bad flights rather than a busy airport." },
+      ),
+      panel(
+        "How busy each hour is",
         [
-          legend([
-            { name: "Median", color: SERIES[0], type: "line" },
-            { name: "25th to 75th percentile", color: SERIES[0], type: "band" },
-            { name: "75th to 90th percentile", color: SERIES[0], type: "band" },
-            { name: "Mean", color: SERIES[1], type: "line", dash: "5 3", width: 1.5 },
-          ]),
-          spread,
+          legend([{ name: "Arrivals", color: SERIES[0] }, { name: "Departures", color: SERIES[1] }]),
+          barChart({
+            categories: HOURS.map(hh),
+            height: 230,
+            yTitle: "Flights per day",
+            stacks: [{ name: "Arrivals", color: SERIES[0], values: arr }, { name: "Departures", color: SERIES[1], values: dep }],
+            tip: (i) => tipLines(`${hh(i)}:00 to ${hh(i)}:59`, [["Arrivals per day", arr[i].toFixed(1)], ["Departures per day", dep[i].toFixed(1)]]),
+          }),
         ],
-        { note: "A mean far above the median means a few very long delays." },
+        { note: "Scheduled flights, averaged over the days in the period." },
       ),
-      panel(`Flights by hour and delay, ${windowLabel(w).toLowerCase()}`, [legend([...BANDS, { name: "Cancelled", color: CANCELLED_COLOR }]), stack]),
     ),
   );
 
-  // --- weekday x hour ---
-  const byCell = groupBy(done, (f) => `${f.wd}|${f.hour}`);
-  const grid = heatmap({
-    rows: WEEK_ORDER.map((d) => WEEKDAYS[d]),
-    cols: HOURS.map(hh),
-    cellHeight: 26,
-    rowLabelWidth: 44,
-    cell: (i, j) => {
-      const list = byCell.get(`${WEEK_ORDER[i]}|${j}`) || [];
-      if (!list.length) return null;
-      const m = median(list.map((f) => f.delay));
-      return {
-        fill: delayHeat(m),
-        ink: heatInk(m),
-        text: list.length >= 2 ? Math.round(m) : "",
-        tip: tipLines(`${WEEKDAYS[WEEK_ORDER[i]]} ${hh(j)}:00-${hh(j)}:59`, [
-          ["Completed", fmt.int(list.length)],
-          ["Median", minText(m)],
-          ["On time", pctText(list.filter((f) => f.delay < 15).length / list.length)],
-        ]),
-      };
-    },
-  });
+  // --- weekdays ---
+  const byDay = WEEK_ORDER.map((wd) => ({ wd, list: done.filter((f) => f.wd === wd) }));
+  const test = kruskalWallis(byDay.map((r) => delays(r.list)).filter((g) => g.length >= 5));
+  const verdict = !test
+    ? "Too few flights to compare the days."
+    : test.p < 0.05
+      ? `<b>The days differ</b> by more than chance would explain (p ${test.p < 0.001 ? "&lt; 0.001" : `= ${test.p.toFixed(3)}`}), but the day accounts for only ${pctText(test.share)} of the variation in delays.`
+      : `<b>No day is better than another</b>, as far as these flights can tell: differences this small would turn up by chance (p = ${test.p.toFixed(2)}).`;
   main.append(
-    panel(`Median delay by weekday and hour, ${windowLabel(w).toLowerCase()}`, grid, {
-      note: "Week starts on Saturday. Darker is later. Numbers from 2 completed flights; empty cells had none. Choose 30 or 90 days for a fuller grid.",
-    }),
-  );
-
-  // --- weekday table and tests ---
-  const byWeekday = groupBy(flights, (f) => f.wd);
-  const dayCount = new Map();
-  for (const f of flights) {
-    if (!dayCount.has(f.wd)) dayCount.set(f.wd, new Set());
-    dayCount.get(f.wd).add(f.day);
-  }
-  const weekRows = WEEK_ORDER.map((wd) => ({ wd, ...summarize(byWeekday.get(wd) || [], filters), days: dayCount.get(wd)?.size || 0 }));
-  const weekTable = table(
-    [
-      { label: "Weekday", html: (r) => WEEKDAYS[r.wd] },
-      { label: "Days", align: "r", value: (r) => r.days, html: (r) => fmt.int(r.days) },
-      { label: "Flights/day", align: "r", value: (r) => (r.days ? r.flights / r.days : null), html: (r) => fmt.num(r.days ? r.flights / r.days : null, 1) },
-      { label: "Completed", align: "r", value: (r) => r.d.n, html: (r) => fmt.int(r.d.n) },
-      { label: "On time % (CI)", align: "r", value: (r) => r.d.onTime, html: (r) => otpCell(r.d) },
-      { label: "Median (CI)", align: "r", value: (r) => r.d.median, html: (r) => medianCell(r.d) },
-      { label: "Mean", align: "r", value: (r) => r.d.mean, html: (r) => fmt.num(r.d.mean, 0) },
-      { label: "P90", align: "r", value: (r) => r.d.p90, html: (r) => fmt.min(r.d.p90) },
-      { label: "Cancel", align: "r", value: (r) => r.cancelRate, html: (r) => fmt.pct(r.cancelRate) },
-    ],
-    weekRows,
-  );
-
-  const rho = spearman(
-    done.map((f) => f.hour),
-    done.map((f) => f.delay),
-  );
-  const parts = [
-    ["Night (00-05)", (f) => f.hour < 6],
-    ["Morning (06-11)", (f) => f.hour >= 6 && f.hour < 12],
-    ["Afternoon (12-17)", (f) => f.hour >= 12 && f.hour < 18],
-    ["Evening (18-23)", (f) => f.hour >= 18],
-  ];
-  const partStats = parts.map(([name, test]) => ({ name, d: describe(delays(done.filter(test))) }));
-  const mw = mannWhitney(delays(done.filter(parts[3][1])), delays(done.filter(parts[1][1])));
-  const testBox = el(
-    "div",
-    {},
-    figures(partStats.map((p) => ({ label: p.name, value: p.d.n ? `${Math.round(p.d.median)} min` : fmt.min(null), sub: `${pctText(p.d.onTime)} on time, n=${p.d.n}` }))),
-    el("p", {
-      class: "note",
-      html: rho
-        ? `<b>Spearman rank correlation</b> between scheduled hour and delay: &rho; = ${rho.rho.toFixed(3)} (n = ${rho.n}, p ${rho.p < 0.001 ? "&lt; 0.001" : `= ${rho.p.toFixed(3)}`}). ${
-            rho.p < 0.05 ? (rho.rho > 0 ? "Later flights tend to be later, as delays build up through the day." : "Earlier flights tend to be later.") : "No significant trend with the hour."
-          }`
-        : "Too few flights for a correlation.",
-    }),
-    el("p", {
-      class: "note",
-      html: mw
-        ? `<b>Evening vs morning</b> (Mann-Whitney U): a random evening flight is later than a random morning flight with probability ${(100 * mw.effect).toFixed(0)}% (p ${mw.p < 0.001 ? "&lt; 0.001" : `= ${mw.p.toFixed(3)}`}${mw.p < 0.05 ? ", significant" : ", not significant"}).`
-        : "Too few morning or evening flights to compare.",
-    }),
-  );
-
-  main.append(
-    row(
-      panel(`By weekday, ${windowLabel(w).toLowerCase()}`, weekTable),
-      panel("Does the hour matter? Tests", testBox, { note: "Delays are skewed, so these tests use ranks rather than means." }),
+    panel(
+      `By day of the week, ${period}`,
+      [
+        el("p", { class: "note", html: verdict }),
+        legend(BANDS),
+        shareRows({
+          rows: byDay.map(({ wd, list }) => ({ label: WEEKDAYS[wd], parts: bandParts(list), tip: bandTip(WEEKDAYS[wd], list, [["Median", minText(median(delays(list)))], ["On time (95% CI)", list.length ? otpCell(describe(delays(list))) : "n/a"]]) })),
+        }),
+      ],
+      { note: "Completed flights by scheduled day. The week starts on Saturday, as in Iran. The test is Kruskal-Wallis." },
     ),
   );
-
-  // --- arrivals vs departures by hour ---
-  if (filters.dir === "all") {
-    const dirStats = ["arr", "dep"].map((dir) => {
-      const g = groupBy(done.filter((f) => f.dir === dir), (f) => f.hour);
-      return HOURS.map((hour) => {
-        const list = (g.get(hour) || []).map((f) => f.delay);
-        return { n: list.length, m: list.length ? median(list) : null };
-      });
-    });
-    const volumes = ["arr", "dep"].map((dir) => {
-      const g = groupBy(flights.filter((f) => f.dir === dir), (f) => f.hour);
-      const days = Math.max(1, new Set(flights.map((f) => f.day)).size);
-      return HOURS.map((hour) => (g.get(hour) || []).length / days);
-    });
-    main.append(
-      row(
-        panel(
-          "Arrivals vs departures: median delay by hour",
-          [
-            legend([
-              { name: "Arrivals", color: SERIES[0], type: "line" },
-              { name: "Departures", color: SERIES[1], type: "line" },
-            ]),
-            lineChart({
-              x: HOURS,
-              xTicks: [0, 3, 6, 9, 12, 15, 18, 21, 23],
-              xFormat: (v) => `${hh(v)}:00`,
-              height: 230,
-              yTitle: "Median minutes late",
-              series: [
-                { name: "Arrivals", values: dirStats[0].map((d) => d.m), color: SERIES[0], dots: true },
-                { name: "Departures", values: dirStats[1].map((d) => d.m), color: SERIES[1], dots: true },
-              ],
-              tip: (i) =>
-                tipLines(`Scheduled ${hh(i)}:00`, [
-                  ["Arrivals", `${minText(dirStats[0][i].m)} (n=${dirStats[0][i].n})`],
-                  ["Departures", `${minText(dirStats[1][i].m)} (n=${dirStats[1][i].n})`],
-                ]),
-            }),
-          ],
-          { note: windowLabel(w) },
-        ),
-        panel(
-          "Average flights scheduled per hour",
-          [
-            legend([
-              { name: "Arrivals", color: SERIES[0] },
-              { name: "Departures", color: SERIES[1] },
-            ]),
-            barChart({
-              categories: HOURS.map(hh),
-              height: 230,
-              yTitle: "Flights per day",
-              yFormat: (v) => v,
-              stacks: [
-                { name: "Arrivals", color: SERIES[0], values: volumes[0] },
-                { name: "Departures", color: SERIES[1], values: volumes[1] },
-              ],
-              tip: (i) =>
-                tipLines(`Scheduled ${hh(i)}:00`, [
-                  ["Arrivals per day", volumes[0][i].toFixed(1)],
-                  ["Departures per day", volumes[1][i].toFixed(1)],
-                ]),
-            }),
-          ],
-          { note: `${windowLabel(w)}, averaged over the days that had flights. Shows the airport's daily waves.` },
-        ),
-      ),
-    );
-  }
 }

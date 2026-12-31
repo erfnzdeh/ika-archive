@@ -84,103 +84,6 @@ export function ranks(values) {
   return { ranks: r, ties };
 }
 
-// Two-sided Mann-Whitney U test of a against b, normal approximation with tie and continuity
-// correction. `effect` is the probability that a random value of a exceeds one of b (ties count half).
-export function mannWhitney(a, b) {
-  const x = sortNum(a);
-  const y = sortNum(b);
-  const n1 = x.length;
-  const n2 = y.length;
-  if (n1 < 3 || n2 < 3) return null;
-  const { ranks: r, ties } = ranks([...x, ...y]);
-  let r1 = 0;
-  for (let i = 0; i < n1; i++) r1 += r[i];
-  const u1 = r1 - (n1 * (n1 + 1)) / 2;
-  const n = n1 + n2;
-  const tieTerm = ties.reduce((s, t) => s + (t ** 3 - t), 0) / (n * (n - 1));
-  const sd = Math.sqrt(((n1 * n2) / 12) * (n + 1 - tieTerm));
-  const mu = (n1 * n2) / 2;
-  if (sd === 0) return { u: u1, z: 0, p: 1, effect: 0.5 };
-  const diff = u1 - mu;
-  const z = (diff - Math.sign(diff) * 0.5) / sd;
-  return { u: u1, z, p: Math.min(1, 2 * (1 - normCdf(Math.abs(z)))), effect: u1 / (n1 * n2) };
-}
-
-export function pearson(xs, ys) {
-  const n = xs.length;
-  if (n < 3) return null;
-  const mx = xs.reduce((s, v) => s + v, 0) / n;
-  const my = ys.reduce((s, v) => s + v, 0) / n;
-  let sxy = 0;
-  let sxx = 0;
-  let syy = 0;
-  for (let i = 0; i < n; i++) {
-    sxy += (xs[i] - mx) * (ys[i] - my);
-    sxx += (xs[i] - mx) ** 2;
-    syy += (ys[i] - my) ** 2;
-  }
-  if (!sxx || !syy) return null;
-  return sxy / Math.sqrt(sxx * syy);
-}
-
-// Spearman rank correlation with a two-sided p-value from the t distribution's normal limit.
-export function spearman(xs, ys) {
-  if (xs.length < 5) return null;
-  const rho = pearson(ranks(xs).ranks, ranks(ys).ranks);
-  if (rho === null) return null;
-  const z = rho * Math.sqrt(xs.length - 1);
-  return { rho, p: 2 * (1 - normCdf(Math.abs(z))), n: xs.length };
-}
-
-// Ordinary least squares y = a + b x.
-export function linreg(xs, ys) {
-  const n = xs.length;
-  if (n < 3) return null;
-  const mx = xs.reduce((s, v) => s + v, 0) / n;
-  const my = ys.reduce((s, v) => s + v, 0) / n;
-  let sxy = 0;
-  let sxx = 0;
-  for (let i = 0; i < n; i++) {
-    sxy += (xs[i] - mx) * (ys[i] - my);
-    sxx += (xs[i] - mx) ** 2;
-  }
-  if (!sxx) return null;
-  const slope = sxy / sxx;
-  const r = pearson(xs, ys);
-  return { slope, intercept: my - slope * mx, r, r2: r === null ? null : r * r, n };
-}
-
-// Share of values <= each x of a grid.
-export function ecdf(values, grid) {
-  const s = sortNum(values);
-  if (!s.length) return grid.map(() => null);
-  let i = 0;
-  return grid.map((x) => {
-    while (i < s.length && s[i] <= x) i++;
-    return i / s.length;
-  });
-}
-
-// Counts of values in bins [edges[i], edges[i+1]); values outside go to the first and last bins.
-export function histogram(values, edges) {
-  const counts = new Array(edges.length - 1).fill(0);
-  for (const v of values) {
-    if (v === null || v === undefined) continue;
-    let i = 0;
-    while (i < counts.length - 1 && v >= edges[i + 1]) i++;
-    counts[i]++;
-  }
-  return counts;
-}
-
-// Trailing rolling statistic over a series with nulls; needs at least `min` values in the window.
-export function rolling(series, size, fn = (v) => mean(v), min = 1) {
-  return series.map((_, i) => {
-    const window = series.slice(Math.max(0, i - size + 1), i + 1).filter((v) => v !== null && v !== undefined);
-    return window.length >= min ? fn(window) : null;
-  });
-}
-
 // Everything the tables show about a group of delays.
 export function describe(delays) {
   const s = sortNum(delays);
@@ -209,27 +112,6 @@ export function describe(delays) {
   };
 }
 
-// Tukey box plot numbers: whiskers at the furthest values within 1.5 IQR of the box.
-export function boxStats(values) {
-  const s = sortNum(values);
-  if (!s.length) return null;
-  const q1 = quantileSorted(s, 0.25);
-  const q3 = quantileSorted(s, 0.75);
-  const iqr = q3 - q1;
-  const lo = s.find((v) => v >= q1 - 1.5 * iqr);
-  const hi = [...s].reverse().find((v) => v <= q3 + 1.5 * iqr);
-  return {
-    n: s.length,
-    q1,
-    q3,
-    median: quantileSorted(s, 0.5),
-    mean: mean(s),
-    lo,
-    hi,
-    outliers: s.filter((v) => v < lo || v > hi),
-  };
-}
-
 // The most common value (first seen wins ties), or null.
 export function mode(values) {
   const counts = new Map();
@@ -245,4 +127,59 @@ export function mode(values) {
     }
   }
   return best;
+}
+
+// Upper tail of the chi-square distribution (Wilson-Hilferty approximation).
+function chiSquareTail(x, df) {
+  if (x <= 0) return 1;
+  const c = 2 / (9 * df);
+  return 1 - normCdf(((x / df) ** (1 / 3) - (1 - c)) / Math.sqrt(c));
+}
+
+// Kruskal-Wallis test over groups of values. `share` is epsilon squared: how much of the variation
+// in ranks the grouping accounts for, corrected for the number of groups (so about 0 for a
+// grouping that says nothing, however many groups it has).
+export function kruskalWallis(groups) {
+  const g = groups.filter((v) => v.length);
+  const all = g.flat();
+  const n = all.length;
+  if (g.length < 2 || n <= g.length) return null;
+  const { ranks: r, ties } = ranks(all);
+  let at = 0;
+  let sum = 0;
+  for (const values of g) {
+    let total = 0;
+    for (let i = 0; i < values.length; i++) total += r[at + i];
+    at += values.length;
+    sum += (total * total) / values.length;
+  }
+  const correction = 1 - ties.reduce((s, t) => s + (t ** 3 - t), 0) / (n ** 3 - n);
+  if (correction === 0) return null;
+  const h = ((12 / (n * (n + 1))) * sum - 3 * (n + 1)) / correction;
+  const df = g.length - 1;
+  return { h, df, n, share: Math.max(0, (h - df) / (n - g.length)), p: chiSquareTail(h, df) };
+}
+
+// Difference between two proportions within strata, pooled with Mantel-Haenszel weights.
+//   strata: [{k1, n1, k0, n0}], k successes of n in the group (1) and in its comparison (0)
+export function stratifiedDifference(strata, z = 1.96) {
+  let weights = 0;
+  let sum = 0;
+  let variance = 0;
+  let n = 0;
+  for (const { k1, n1, k0, n0 } of strata) {
+    if (!n1 || !n0) continue;
+    const w = (n1 * n0) / (n1 + n0);
+    // Agresti-Coull shares in the variance, so that a stratum at 0% or 100% is not taken as certain.
+    const a = (k1 + 1) / (n1 + 2);
+    const b = (k0 + 1) / (n0 + 2);
+    weights += w;
+    sum += w * (k1 / n1 - k0 / n0);
+    variance += w * w * ((a * (1 - a)) / n1 + (b * (1 - b)) / n0);
+    n += n1;
+  }
+  if (!weights) return null;
+  const diff = sum / weights;
+  const se = Math.sqrt(variance) / weights;
+  return { diff, lo: Math.max(-1, diff - z * se), hi: Math.min(1, diff + z * se), n };
 }

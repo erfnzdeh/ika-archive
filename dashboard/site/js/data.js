@@ -26,6 +26,8 @@ function decode(facts, summary, live) {
   };
   const [y, m, d] = facts.base.split("-").map(Number);
   const baseUTC = Date.UTC(y, m - 1, d);
+  const airlines = { ...summary.airline_names, ...facts.airlines };
+  const leads = facts.columns.filter((name) => /^board\d+$/.test(name)).map((name) => [Number(name.slice(5)), col[name]]);
   const flights = facts.rows.map((r) => {
     const sched = r[col.sched];
     const day = Math.floor(sched / DAY);
@@ -57,10 +59,15 @@ function decode(facts, summary, live) {
       gone: r[col.gone],
       changes: r[col.changes],
       spot: cat("spot", r),
+      reg: cat("reg", r),
+      type: cat("type", r),
+      // Final time, once the flight is done.
+      act: r[col.final] === 1 && r[col.delay] !== null ? sched + r[col.delay] : null,
+      // said[60]: the delay the board showed 60 minutes before the scheduled time, or null.
+      said: Object.fromEntries(leads.map(([lead, i]) => [lead, r[i]])),
     };
   });
   const days = Math.floor(facts.now / DAY) + 1;
-  const airlines = { ...summary.airline_names, ...facts.airlines };
   const firstDay = flights.length ? Math.min(...flights.map((f) => f.day)) : days - 1;
   return {
     flights,
@@ -76,7 +83,12 @@ function decode(facts, summary, live) {
     generatedAt: facts.generated_at,
     airlines,
     airlineName: (code) => airlines[code]?.name || code,
-    terminals: [...new Set(flights.map((f) => f.term))].sort(),
+    // The number on the ticket (W51101) of a flight number on the board (IRM1101).
+    ticket: (fn) => {
+      const m = /^([A-Z]+)(\d.*)$/.exec(fn || "");
+      return m && airlines[m[1]]?.iata ? airlines[m[1]].iata + m[2] : fn;
+    },
+    airports: [...new Set(flights.map((f) => f.ap))].sort(),
     airlineCodes: [...new Set(flights.map((f) => f.al))].sort(),
   };
 }
@@ -124,7 +136,6 @@ export function minutesOf(data, text) {
 
 export const WINDOWS = [
   [1, "Last 24 hours"],
-  [3, "Last 3 days"],
   [7, "Last 7 days"],
   [14, "Last 14 days"],
   [30, "Last 30 days"],
@@ -138,7 +149,7 @@ export function windowLabel(days) {
 // Flights matching the filters other than the time window.
 export function matches(f, filters) {
   if (filters.dir !== "all" && f.dir !== filters.dir) return false;
-  if (filters.term !== "all" && f.term !== filters.term) return false;
+  if (filters.ap !== "all" && f.ap !== filters.ap) return false;
   if (filters.al !== "all" && f.al !== filters.al) return false;
   return true;
 }
@@ -149,9 +160,9 @@ export function inWindow(data, filters, days, end = data.now) {
   return data.flights.filter((f) => f.sched > start && f.sched <= end && matches(f, filters));
 }
 
-// Flights whose final delay counts, honouring the basis filter.
-export function completed(flights, filters) {
-  return flights.filter((f) => f.final && f.delay !== null && (filters.basis !== "actual" || f.basis === "actual"));
+// Flights whose delay is final.
+export function completed(flights) {
+  return flights.filter((f) => f.final && f.delay !== null);
 }
 
 export function delays(flights) {
