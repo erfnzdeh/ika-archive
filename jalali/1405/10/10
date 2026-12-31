@@ -1960,8 +1960,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-30T20:41:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T16:30:56+03:30",
+      "gone_at": "2026-12-31T16:40:56+03:30",
       "history": [
         {
           "at": "2026-12-31T13:21:06+03:30",
@@ -2192,8 +2192,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2239,6 +2239,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:40:56+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -6709,7 +6724,7 @@
       "type": "operational",
       "gate": "12",
       "check_in_text": "37-38",
-      "chute_text": "25",
+      "chute_text": "24",
       "check_in_start": "2026-12-31T16:30:00",
       "check_in_end": "2026-12-31T19:00:00",
       "gate_end": null,
@@ -6748,6 +6763,15 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:40:56+03:30",
+          "changes": {
+            "chute_text": [
+              "25",
+              "24"
             ]
           }
         }
