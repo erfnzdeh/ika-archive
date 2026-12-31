@@ -858,8 +858,8 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -868,7 +868,23 @@
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T11:01:04+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28436": {
       "flight_number": "TBN7232",
@@ -3950,8 +3966,8 @@
       "check_in_end": "2026-12-31T08:50:00",
       "gate_end": null,
       "first_seen": "2026-12-30T20:41:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T10:51:02+03:30",
+      "gone_at": "2026-12-31T11:01:04+03:30",
       "history": [
         {
           "at": "2026-12-31T06:51:01+03:30",
