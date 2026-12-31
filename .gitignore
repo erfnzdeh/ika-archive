@@ -9,3 +9,6 @@ artifact/
 _site/
 stats/
 backup/
+node_modules/
+.cloudflare/
+.wrangler/

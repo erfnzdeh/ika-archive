@@ -1,9 +1,8 @@
 name: Watch Readings
 
 # Fails when the board was read less than half as often as it should be in the last three hours, so that
-# GitHub sends an email about it. It runs on GitHub's own schedule and not from the outside trigger
-# that starts poll.yml, since that is what it watches. GitHub skips many scheduled runs, so an alert may
-# come some hours late.
+# GitHub sends an email about it. The Worker in trigger/ starts it every hour. It keeps GitHub's own schedule
+# as well, since the Worker is what it watches: if that stops, GitHub still starts this a few times a day.
 on:
   schedule:
     - cron: "27 * * * *"

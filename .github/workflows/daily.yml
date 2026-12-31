@@ -2,9 +2,8 @@ name: Daily Build
 
 # Once a day, after midnight in Tehran: rebuild the monthly full files, publish the release files
 # and refresh the data branch. The day files themselves are kept up to date by poll.yml.
+# trigger/src/timetable.js says when it starts.
 on:
-  schedule:
-    - cron: "45 20 * * *" # 00:15 in Tehran (UTC+03:30)
   workflow_dispatch:
     inputs:
       force_release:

@@ -8,16 +8,14 @@ name: Backup
 # - monthly: publishes the same snapshot as a new version of the Zenodo record, under one concept
 #   DOI. Zenodo versions are permanent, so they are kept monthly.
 # A target whose secrets are missing is skipped with a warning on the run's summary.
+# trigger/src/timetable.js says when it starts.
 on:
-  schedule:
-    - cron: "30 21 * * 0" # weekly, Monday 01:00 in Tehran, after the daily build
-    - cron: "30 22 1 * *" # monthly, the 2nd at 02:00 in Tehran
   workflow_dispatch:
     inputs:
       target:
         type: choice
         description: "Where to send a copy"
-        options: [all, software-heritage, internet-archive, zenodo]
+        options: [all, weekly, software-heritage, internet-archive, zenodo]
         default: all
       zenodo_create:
         type: boolean
@@ -33,7 +31,7 @@ concurrency:
 
 jobs:
   software-heritage:
-    if: github.event.schedule == '30 21 * * 0' || inputs.target == 'all' || inputs.target == 'software-heritage'
+    if: contains(fromJSON('["all", "weekly", "software-heritage"]'), inputs.target)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -46,7 +44,7 @@ jobs:
         run: uv run --no-sync python -m ika_archive backup software-heritage
 
   snapshot:
-    if: github.event_name == 'schedule' || inputs.target != 'software-heritage'
+    if: inputs.target != 'software-heritage'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -66,7 +64,7 @@ jobs:
 
   internet-archive:
     needs: snapshot
-    if: github.event.schedule == '30 21 * * 0' || inputs.target == 'all' || inputs.target == 'internet-archive'
+    if: contains(fromJSON('["all", "weekly", "internet-archive"]'), inputs.target)
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -87,7 +85,7 @@ jobs:
 
   zenodo:
     needs: snapshot
-    if: github.event.schedule == '30 22 1 * *' || inputs.target == 'all' || inputs.target == 'zenodo'
+    if: contains(fromJSON('["all", "zenodo"]'), inputs.target)
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
