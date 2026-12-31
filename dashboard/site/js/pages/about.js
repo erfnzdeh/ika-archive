@@ -80,9 +80,10 @@ export default function about(main, { data }) {
         class: "prose",
         html: `
 <ul>
-<li>Every flight in its last state: <a href="https://github.com/erfnzdeh/ika-archive/releases/latest/download/flights.csv">flights.csv</a>; every recorded change: <a href="https://github.com/erfnzdeh/ika-archive/releases/latest/download/changes.csv">changes.csv</a> (updated nightly).</li>
+<li>Every flight in its last state: <a href="https://github.com/erfnzdeh/ika-archive/releases/latest/download/flights.csv">flights.csv</a>; every recorded change: <a href="https://github.com/erfnzdeh/ika-archive/releases/latest/download/changes.csv">changes.csv</a>; the aircraft that flew them: <a href="https://github.com/erfnzdeh/ika-archive/releases/latest/download/aircraft.csv">aircraft.csv</a> (updated nightly).</li>
 <li>The files behind this page: <a href="data/facts.json">facts.json</a> (one row per flight, last ${data.windowDays} days), <a href="data/summary.json">summary.json</a> (daily, monthly and airline summaries, readings log), <a href="data/live.json">live.json</a> (the current board).</li>
 <li>The raw archive, its format and the code: <a href="https://github.com/erfnzdeh/ika-archive">github.com/erfnzdeh/ika-archive</a>.</li>
+<li>To cite the data: <a href="https://doi.org/10.5281/zenodo.25013375">doi.org/10.5281/zenodo.25013375</a>. The flights are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; the aircraft have <a href="https://github.com/erfnzdeh/ika-archive/blob/main/LICENSE-DATA.md">the terms of their sources</a>.</li>
 </ul>
 <p class="muted">Data built ${data.generatedAt.replace("T", " ")} Tehran time.</p>`,
       }),

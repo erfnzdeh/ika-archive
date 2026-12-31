@@ -84,15 +84,17 @@ def test_zenodo_publishes_a_new_version_of_the_latest_record(snapshot, monkeypat
             ("GET", draft): {
                 "links": {"bucket": "https://zenodo.test/bucket/b"},
                 "files": [{"id": "f1", "links": {"self": f"{draft}/files/f1"}}],
-                "metadata": {"title": "IKA", "doi": "10.5281/zenodo.20", "version": "2026-11-01"},
+                "metadata": {"title": "IKA", "license": "mit", "doi": "10.5281/zenodo.20", "version": "2026-11-01"},
             },
             ("POST", f"{draft}/actions/publish"): {"id": 30, "doi": "10.5281/zenodo.30"},
         }
     )
     monkeypatch.setattr(backup, "request", server)
+    # What the file says wins over the previous version, so a corrected license reaches the record.
+    (tmp_path / "zenodo.json").write_text(json.dumps({"license": "cc-by-4.0"}))
 
     record = backup.zenodo(
-        snapshot, token="tok", deposition_id="10", metadata_path=tmp_path / "unused", base_url="https://zenodo.test"
+        snapshot, token="tok", deposition_id="10", metadata_path=tmp_path / "zenodo.json", base_url="https://zenodo.test"
     )
 
     assert record["doi"] == "10.5281/zenodo.30"
@@ -100,7 +102,11 @@ def test_zenodo_publishes_a_new_version_of_the_latest_record(snapshot, monkeypat
     uploads = [u for m, u, *_ in server.calls if m == "PUT" and "/bucket/" in u]
     assert uploads == [f"https://zenodo.test/bucket/b/{name}" for name in snapshot.files]
     (metadata_put,) = [body for m, u, _, _, body in server.calls if m == "PUT" and u == draft]
-    assert metadata_put == {"metadata": {"title": "IKA", "version": "2026-12-10", "publication_date": "2026-12-10"}}
+    assert metadata_put == {
+        "metadata": {
+            "title": "IKA", "license": "cc-by-4.0", "version": "2026-12-10", "publication_date": "2026-12-10"
+        }
+    }  # fmt: skip
     assert all(h["Authorization"] == "Bearer tok" for _, _, h, _, _ in server.calls)
 
 

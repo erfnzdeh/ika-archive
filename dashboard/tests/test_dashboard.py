@@ -1,4 +1,5 @@
 import json
+import re
 from datetime import datetime
 
 import pytest
@@ -24,6 +25,15 @@ def test_site_has_its_pages_and_data(site):
     assert (site / "index.html").is_file()
     assert {path.name for path in (site / "data").iterdir()} == {"facts.json", "summary.json", "live.json"}
     assert not list(site.rglob("*.test.mjs"))
+
+
+def test_the_page_describes_the_dataset_for_search_engines(site):
+    page = (site / "index.html").read_text(encoding="utf-8")
+    (text,) = re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)
+    dataset = json.loads(text)
+    assert dataset["@type"] == "Dataset" and 50 <= len(dataset["description"]) <= 5000  # Google's limits
+    # The license given here does not cover the aircraft.
+    assert "/by/4.0/" in dataset["license"] and "aircraft" not in text
 
 
 def test_facts_are_consistent(site):

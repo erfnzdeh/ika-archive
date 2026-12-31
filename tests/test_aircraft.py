@@ -1,3 +1,4 @@
+import csv
 import gzip
 import io
 import json
@@ -205,12 +206,16 @@ def test_pending_days_are_the_finished_days_not_read_yet(tmp_path):
     assert pending_days(Archive(tmp_path / "empty"), date(2026, 12, 15)) == []
 
 
-def test_flights_csv_names_the_aircraft(tmp_path):
+def test_aircraft_csv_names_the_aircraft_and_its_sources(tmp_path):
     archive = make_archive(tmp_path, arrivals={"1": flight("IRA718", "12T14:35", "12T17:53")})
     store(archive, DAY, [leg("IRA718", "12T15:29", "12T16:20")], {"release": "a", "traces": 5})
     artifacts(archive, tmp_path / "out")
-    header, row = (tmp_path / "out/flights.csv").read_text().splitlines()
-    assert header.endswith(",changes,registration,aircraft_type,icao24") and row.endswith(",EP-IJC,A332,732543")
+    (row,) = csv.DictReader((tmp_path / "out/aircraft.csv").open())
+    assert (row["direction"], row["id"], row["date"], row["flight_number"]) == ("arrivals", "1", "2026-12-12", "IRA718")
+    assert (row["registration"], row["aircraft_type"], row["icao24"]) == ("EP-IJC", "A332", "732543")
+    assert row["sources"] == "adsb.lol"
+    # flights.csv only has what the board says.
+    assert "EP-IJC" not in (tmp_path / "out/flights.csv").read_text()
 
 
 # --- download ----------------------------------------------------------------------------------

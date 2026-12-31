@@ -36,6 +36,7 @@ from .store import TEHRAN, Archive
 
 REPOSITORY_URL = "https://github.com/erfnzdeh/ika-archive"
 DASHBOARD_URL = "https://airpor.ir/"
+DATA_LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
 MANIFEST = "snapshot.json"
 CHECKSUMS = "SHA256SUMS"
 ZIP_NAME = "ika-archive.zip"
@@ -189,7 +190,8 @@ def zenodo(
     """Publish the snapshot on Zenodo and return the published deposition.
 
     With ``deposition_id`` (any version of the record) it publishes a new version of the latest
-    one. With ``create`` and no id it publishes a new record from ``metadata_path``.
+    one. With ``create`` and no id it publishes a new record. The metadata comes from ``metadata_path``
+    in both cases, so a correction there reaches the next version.
     """
     base_url = base_url.rstrip("/")
     auth = {"Authorization": f"Bearer {token}"}
@@ -203,7 +205,7 @@ def zenodo(
         for file in draft.get("files") or []:
             file_url = (file.get("links") or {}).get("self") or f"{draft_url}/files/{file['id']}"
             request("DELETE", file_url, headers=auth, retries=2)
-        metadata = dict(draft["metadata"])
+        metadata = {**draft["metadata"], **json.loads(metadata_path.read_text(encoding="utf-8"))}
         metadata.pop("doi", None)  # the previous version's; Zenodo mints the new one
     elif create:
         metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
@@ -261,11 +263,13 @@ def ia_metadata_headers(snapshot: Snapshot, repository_url: str, collection: str
                 f"published on ikac.ir, archived by {repository_url}. ika-archive.zip is the repository at commit "
                 f"{snapshot.commit}; ika-archive.bundle is a git bundle with its full history (git clone "
                 "ika-archive.bundle); the CSV and JSON files are the release files of that day. The flight data is "
-                "published by Imam Khomeini Airport City Company (IKAC)."
+                "published by Imam Khomeini Airport City Company (IKAC). The compilation is licensed under CC BY 4.0, "
+                "except the aircraft data, which has the terms of its sources (see LICENSE-DATA.md in the zip)."
             ),
         ),
         ("date", snapshot.date),
         ("source", repository_url),
+        ("licenseurl", DATA_LICENSE_URL),
         ("subject", "flights"),
         ("subject", "aviation"),
         ("subject", "airport"),
@@ -293,6 +297,7 @@ def wayback_urls(repository_url: str, dashboard_url: str = DASHBOARD_URL) -> lis
         repository_url,
         f"{raw}/flights.csv",
         f"{raw}/changes.csv",
+        f"{raw}/aircraft.csv",
         f"{raw}/gregorian_all.min.json",
         f"{raw}/jalali_all.min.json",
     ]

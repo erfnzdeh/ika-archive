@@ -11,6 +11,77 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title="IKA flight disruptions" href="feed.xml" />
     <link rel="alternate" type="application/rss+xml" title="IKA newly listed flights" href="feeds/listed.xml" />
+    <link rel="canonical" href="https://airpor.ir/" />
+    <!-- For Google Dataset Search. The aircraft are left out, since they are not under this license. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org/",
+        "@type": "Dataset",
+        "name": "IKA Flight Board Archive",
+        "alternateName": [
+          "Imam Khomeini International Airport flight delays",
+          "آرشیو تابلوی پرواز فرودگاه امام خمینی"
+        ],
+        "description": "Every flight on the board of Imam Khomeini International Airport (IKA, OIIE) in Tehran since 2026-12-09, read every 10 minutes: scheduled, estimated and actual times, delays, cancellations, gates and belts, with every change of every flight. Names are in English and Persian, dates in the Gregorian and Jalali calendars.",
+        "url": "https://airpor.ir/",
+        "sameAs": "https://github.com/erfnzdeh/ika-archive",
+        "identifier": "https://doi.org/10.5281/zenodo.25013375",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "isAccessibleForFree": true,
+        "inLanguage": [
+          "en",
+          "fa"
+        ],
+        "keywords": [
+          "flights",
+          "flight delays",
+          "airport",
+          "aviation",
+          "Tehran",
+          "Iran",
+          "IKA",
+          "OIIE"
+        ],
+        "creator": {
+          "@type": "Person",
+          "name": "Pourya Erfanzadeh",
+          "url": "https://github.com/erfnzdeh"
+        },
+        "temporalCoverage": "2026-12-09/..",
+        "spatialCoverage": {
+          "@type": "Place",
+          "name": "Imam Khomeini International Airport, Tehran, Iran",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 35.4161,
+            "longitude": 51.1522
+          }
+        },
+        "measurementTechnique": "The airport's public flight board, read every 10 minutes",
+        "variableMeasured": [
+          "scheduled time",
+          "estimated time",
+          "actual time",
+          "flight status",
+          "gate",
+          "baggage belt"
+        ],
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "name": "flights.csv",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://github.com/erfnzdeh/ika-archive/releases/latest/download/flights.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "changes.csv",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://github.com/erfnzdeh/ika-archive/releases/latest/download/changes.csv"
+          }
+        ]
+      }
+    </script>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>

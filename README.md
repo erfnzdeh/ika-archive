@@ -1,5 +1,7 @@
 # IKA Flight Board Archive
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25013375.svg)](https://doi.org/10.5281/zenodo.25013375)
+
 This repository archives the flight board of Imam Khomeini International Airport (IKA, OIIE) in Tehran, as published
 on the [ikac.ir flight list](https://www.ikac.ir/fa-IR/airport.ikac/5257/page/%D9%84%DB%8C%D8%B3%D8%AA-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D9%87%D8%A7).
 A GitHub Actions workflow reads the board every 10 minutes and commits every change.
@@ -32,6 +34,7 @@ feed for each flight number (`https://airpor.ir/feeds/flights/IRB9700.xml`), air
 - [Usage](#usage)
 - [Backups](#backups)
 - [Caveats](#caveats)
+- [Citation](#citation)
 - [Development](#development)
 - [License](#license)
 
@@ -223,9 +226,12 @@ the flight history of [Flightradar24](https://www.flightradar24.com/), and then 
 
 Every night (after 00:15 Tehran time) the daily workflow publishes these release files:
 
-- `flights.csv`: one row per flight, in its last state, with English and Persian names in separate columns, and the
-  aircraft (`registration`, `aircraft_type`, `icao24`) where it is known. The newest day's aircraft follow a day later
+- `flights.csv`: one row per flight, in its last state, with English and Persian names in separate columns
 - `changes.csv`: one row per changed value (`direction, id, date, flight_number, at, field, from, to`)
+- `aircraft.csv`: one row per flight whose aircraft is known (`direction, id, date, flight_number, registration,
+  aircraft_type, icao24, tracked_from, tracked_to, sources`; several `sources` are separated by `;`). The newest day's
+  aircraft follow a day later. It is a file of its own because it has [other licenses](LICENSE-DATA.md). Until
+  2026/12/31 its first columns were in `flights.csv`
 - `{calendar}_all.min.json`: every day, keyed by date
 - `{calendar}_31days.min.json`: the last 31 days
 - `{calendar}_7days.min.json`: the last 7 days
@@ -268,6 +274,10 @@ import pandas as pd
 flights = pd.read_csv('https://github.com/erfnzdeh/ika-archive/releases/latest/download/flights.csv',
                       parse_dates=['scheduled', 'estimated', 'actual'])
 flights['delay'] = flights['actual'] - flights['scheduled']
+
+# With the aircraft:
+aircraft = pd.read_csv('https://github.com/erfnzdeh/ika-archive/releases/latest/download/aircraft.csv')
+flights = flights.merge(aircraft.drop(columns='flight_number'), how='left', on=['date', 'direction', 'id'])
 ```
 
 ## Backups
@@ -296,7 +306,7 @@ To set it up, add these in **Settings > Secrets and variables > Actions**:
   from [zenodo.org/account/settings/applications](https://zenodo.org/account/settings/applications/). Then make the
   first version once: run the workflow by hand with target `zenodo` and `zenodo_create` ticked. It publishes a record
   from [`.zenodo.json`](.zenodo.json) and prints its id; save that id as the `ZENODO_DEPOSITION_ID` variable, and
-  every later run publishes a new version of that record. To try it first, set the `ZENODO_URL` variable to
+  every later run publishes a new version of that record, with the metadata `.zenodo.json` has by then. To try it first, set the `ZENODO_URL` variable to
   `https://sandbox.zenodo.org` with a sandbox token.
 
 The same steps run locally, with the secrets as environment variables:
@@ -319,6 +329,14 @@ uv run python -m ika_archive backup zenodo             # needs ZENODO_TOKEN and 
   left the board quickly.
 - **The board's `id`** is IKAC's number for the flight on the board; it is not a flight number and may not be unique
   across years.
+
+## Citation
+
+> Erfanzadeh, P. (2026). *IKA Flight Board Archive* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25013375
+
+That DOI stands for all versions. For work that others should be able to repeat, cite the DOI of the monthly version you
+used, which Zenodo lists on [the same page](https://doi.org/10.5281/zenodo.25013375). GitHub's "Cite this repository"
+button reads [`CITATION.cff`](CITATION.cff).
 
 ## Development
 
@@ -354,8 +372,12 @@ Set `IKA_ARCHIVE_USER_AGENT` to change the User-Agent sent to ikac.ir.
 
 ## License
 
-The code is under the MIT license. The flight data is published by Imam Khomeini Airport City Company (IKAC). The
-aircraft data (the `aircraft` directory and the aircraft columns of `flights.csv`) comes from
-[adsb.lol](https://www.adsb.lol/), under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/), and
-from [AirLabs](https://airlabs.co/), [Flightradar24](https://www.flightradar24.com/) and
-[Flightera](https://www.flightera.net/), under their own terms. The `sources` of each aircraft say which.
+- **Code:** [MIT](LICENSE).
+- **Flight board data:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The flights are published by Imam
+  Khomeini Airport City Company (IKAC); the license covers this compilation of them.
+- **Aircraft data** (the `aircraft` directory and `aircraft.csv`): **not CC BY**. It has the terms of its sources:
+  [adsb.lol](https://www.adsb.lol/) under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/), and
+  [AirLabs](https://airlabs.co/), [Flightradar24](https://www.flightradar24.com/) and
+  [Flightera](https://www.flightera.net/) under their own terms. The `sources` of each aircraft say which.
+
+[`LICENSE-DATA.md`](LICENSE-DATA.md) has the details.

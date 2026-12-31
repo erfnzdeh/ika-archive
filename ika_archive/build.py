@@ -41,7 +41,8 @@ def aggregate(archive: Archive) -> list[Path]:
     return written
 
 
-# Columns of flights.csv: one row per flight, in its last state.
+# Columns of flights.csv: one row per flight, in its last state. Everything in it comes from the board. The aircraft
+# come from other sources, with other licenses, so they are in aircraft.csv.
 def _flight_columns() -> list[str]:
     columns = ["direction", "id", "date", "date_jalali"]
     seen = set()
@@ -51,12 +52,15 @@ def _flight_columns() -> list[str]:
                 continue
             seen.add(name)
             columns += [f"{name}_en", f"{name}_fa"] if name in TEXT_FIELDS else [name]
-    # The aircraft do not come from the board (see aircraft.py, sightings.py, flightradar24.py and flightera.py).
-    return columns + ["first_seen", "last_seen", "gone_at", "changes", "registration", "aircraft_type", "icao24"]
+    return columns + ["first_seen", "last_seen", "gone_at", "changes"]
 
 
 FLIGHT_COLUMNS = _flight_columns()
 CHANGE_COLUMNS = ["direction", "id", "date", "flight_number", "at", "field", "from", "to"]
+AIRCRAFT_COLUMNS = [
+    "direction", "id", "date", "flight_number",
+    "registration", "aircraft_type", "icao24", "tracked_from", "tracked_to", "sources",
+]  # fmt: skip
 
 
 def _flat(name: str, value: Any) -> dict[str, Any]:
@@ -75,13 +79,11 @@ def _csv(rows: list[dict[str, Any]], columns: list[str]) -> str:
     return buffer.getvalue()
 
 
-def flights_csv(days: list[tuple[date, Day]], aircraft: dict[date, Day] | None = None) -> str:
+def flights_csv(days: list[tuple[date, Day]]) -> str:
     rows = []
     for day, content in days:
-        flown_by = (aircraft or {}).get(day) or {}
         for direction in DIRECTIONS:
             for flight_id, record in content[direction].items():
-                plane = flown_by.get(direction, {}).get(flight_id) or {}
                 row: dict[str, Any] = {
                     "direction": direction,
                     "id": flight_id,
@@ -91,9 +93,6 @@ def flights_csv(days: list[tuple[date, Day]], aircraft: dict[date, Day] | None =
                     "last_seen": record.get("last_seen"),
                     "gone_at": record.get("gone_at"),
                     "changes": len(record.get("history") or []),
-                    "registration": plane.get("registration"),
-                    "aircraft_type": plane.get("type"),
-                    "icao24": plane.get("icao24"),
                 }
                 for name in FIELDS[direction]:
                     row.update(_flat(name, record.get(name)))
@@ -126,13 +125,32 @@ def changes_csv(days: list[tuple[date, Day]]) -> str:
     return _csv(rows, CHANGE_COLUMNS)
 
 
+def aircraft_csv(days: list[tuple[date, Day]]) -> str:
+    """One row per flight whose aircraft is known (see aircraft.py), with the ``sources`` that named it."""
+    rows = [
+        {
+            **plane,
+            "direction": direction,
+            "id": flight_id,
+            "date": day.isoformat(),
+            "aircraft_type": plane.get("type"),
+            "sources": ";".join(plane.get("sources") or []),
+        }
+        for day, content in days
+        for direction in DIRECTIONS
+        for flight_id, plane in content[direction].items()
+    ]
+    return _csv(rows, AIRCRAFT_COLUMNS)
+
+
 def artifacts(archive: Archive, out: Path) -> list[Path]:
     """Write the release files into ``out``. Returns the files written."""
     days = list(archive.iter_days())
     out.mkdir(parents=True, exist_ok=True)
     files: dict[str, str] = {
-        "flights.csv": flights_csv(days, {day: load_aircraft(archive, day) for day, _ in days}),
+        "flights.csv": flights_csv(days),
         "changes.csv": changes_csv(days),
+        "aircraft.csv": aircraft_csv([(day, load_aircraft(archive, day)) for day, _ in days]),
     }
     if days:
         newest = days[-1][0]
