@@ -1168,11 +1168,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-31T14:35:00",
-      "estimated": null,
+      "estimated": "2026-12-31T18:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -1181,7 +1181,27 @@
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T10:51:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T18:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28430": {
       "flight_number": "MRJ4812",
@@ -3820,8 +3840,8 @@
       "check_in_end": "2026-12-31T08:30:00",
       "gate_end": null,
       "first_seen": "2026-12-30T20:41:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T10:40:59+03:30",
+      "gone_at": "2026-12-31T10:51:02+03:30",
       "history": [
         {
           "at": "2026-12-31T06:20:59+03:30",
@@ -4630,10 +4650,10 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "6",
-      "check_in_text": "127-130",
+      "check_in_text": "131-134",
       "chute_text": "14",
-      "check_in_start": "2026-12-31T12:00:00",
-      "check_in_end": "2026-12-31T14:15:00",
+      "check_in_start": "2026-12-31T13:00:00",
+      "check_in_end": "2026-12-31T15:15:00",
       "gate_end": null,
       "first_seen": "2026-12-31T01:51:02+03:30",
       "last_seen": null,
@@ -4655,6 +4675,23 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T10:51:02+03:30",
+          "changes": {
+            "check_in_text": [
+              "127-130",
+              "131-134"
+            ],
+            "check_in_start": [
+              "2026-12-31T12:00:00",
+              "2026-12-31T13:00:00"
+            ],
+            "check_in_end": [
+              "2026-12-31T14:15:00",
+              "2026-12-31T15:15:00"
             ]
           }
         }
