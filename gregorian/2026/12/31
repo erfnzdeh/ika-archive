@@ -16,7 +16,7 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-31T01:10:00",
-      "estimated": "2026-12-31T05:00:00",
+      "estimated": "2026-12-31T06:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -36,6 +36,15 @@
             "estimated": [
               "2026-12-31T02:45:00",
               "2026-12-31T05:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T05:31:11+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T05:00:00",
+              "2026-12-31T06:30:00"
             ]
           }
         }
@@ -1543,8 +1552,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1584,6 +1593,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T05:31:11+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1611,8 +1635,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Gate",
-        "fa": "پذیرش گیت خروج"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1658,6 +1682,21 @@
             "check_in_end": [
               "2026-12-31T05:15:00",
               "2026-12-31T05:35:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T05:31:11+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
