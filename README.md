@@ -1,6 +1,13 @@
 # IKA Flight Board Archive
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25013375.svg)](https://doi.org/10.5281/zenodo.25013375)
+[![Board readings](https://github.com/erfnzdeh/ika-archive/actions/workflows/poll.yml/badge.svg?branch=main)](https://github.com/erfnzdeh/ika-archive/actions/workflows/poll.yml)
+[![Last reading](https://img.shields.io/github/last-commit/erfnzdeh/ika-archive?path=readings&label=last%20reading)](https://github.com/erfnzdeh/ika-archive/commits/main/readings)
+[![Tests](https://github.com/erfnzdeh/ika-archive/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/erfnzdeh/ika-archive/actions/workflows/tests.yml)
+[![All airports on Hugging Face](https://img.shields.io/badge/Hugging%20Face-all%20airports-FFD21E?logo=huggingface)](https://huggingface.co/datasets/P14H/iran-flight-boards)
+[![All airports on Kaggle](https://img.shields.io/badge/Kaggle-all%20airports-20BEFF?logo=kaggle)](https://www.kaggle.com/datasets/erfanzadeh/iran-flight-boards)
+[![Board data: CC BY 4.0](https://img.shields.io/badge/board%20data-CC%20BY%204.0-lightgrey)](LICENSE-DATA.md)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 
 This repository archives the flight board of Imam Khomeini International Airport (IKA, OIIE) in Tehran, as published
 on the [ikac.ir flight list](https://www.ikac.ir/fa-IR/airport.ikac/5257/page/%D9%84%DB%8C%D8%B3%D8%AA-%D9%BE%D8%B1%D9%88%D8%A7%D8%B2-%D9%87%D8%A7).
@@ -235,6 +242,10 @@ Every night (after 00:15 Tehran time) the daily workflow publishes these release
 - `{calendar}_all.min.json`: every day, keyed by date
 - `{calendar}_31days.min.json`: the last 31 days
 - `{calendar}_7days.min.json`: the last 7 days
+
+This archive and those of [38 other airports in Iran](https://github.com/airpor-ir) are also one dataset, as CSV and
+Parquet, on [Hugging Face](https://huggingface.co/datasets/P14H/iran-flight-boards) and
+[Kaggle](https://www.kaggle.com/datasets/erfanzadeh/iran-flight-boards).
 
 `{calendar}` is `gregorian` or `jalali`. Only the 10 newest releases are kept, so always ask for the latest one:
 
