@@ -2207,15 +2207,12 @@
       },
       "scheduled": "2026-12-31T06:30:00",
       "estimated": "2026-12-31T10:30:00",
-      "actual": null,
+      "actual": "2026-12-31T10:29:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
@@ -2344,6 +2341,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T10:30:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T10:29:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
@@ -3323,8 +3346,8 @@
       "check_in_end": "2026-12-31T07:30:00",
       "gate_end": null,
       "first_seen": "2026-12-31T01:40:58+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T10:21:03+03:30",
+      "gone_at": "2026-12-31T10:30:59+03:30",
       "history": [
         {
           "at": "2026-12-31T05:21:01+03:30",
@@ -3559,8 +3582,8 @@
       "check_in_end": "2026-12-31T08:00:00",
       "gate_end": null,
       "first_seen": "2026-12-30T20:41:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T10:21:03+03:30",
+      "gone_at": "2026-12-31T10:30:59+03:30",
       "history": [
         {
           "at": "2026-12-31T06:00:59+03:30",
@@ -4468,7 +4491,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "7",
@@ -4496,6 +4522,18 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T10:30:59+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
               }
             ]
           }
