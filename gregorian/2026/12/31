@@ -190,7 +190,7 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "1",
+      "belt": "5",
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -207,6 +207,15 @@
                 "en": "Diverted",
                 "fa": "تغییر مسیر داد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T05:51:00+03:30",
+          "changes": {
+            "belt": [
+              "1",
+              "5"
             ]
           }
         }
@@ -1726,16 +1735,16 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "13",
-      "check_in_text": "21-26",
+      "check_in_text": "25",
       "chute_text": "26-27",
       "check_in_start": "2026-12-31T03:15:00",
-      "check_in_end": "2026-12-31T05:45:00",
+      "check_in_end": "2026-12-31T06:00:00",
       "gate_end": null,
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
@@ -1769,6 +1778,29 @@
               "21-26"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T05:51:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
+            ],
+            "check_in_text": [
+              "21-26",
+              "25"
+            ],
+            "check_in_end": [
+              "2026-12-31T05:45:00",
+              "2026-12-31T06:00:00"
+            ]
+          }
         }
       ]
     },
@@ -1796,8 +1828,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -1819,6 +1851,21 @@
               {
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T05:51:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
               }
             ]
           }
@@ -2219,7 +2266,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
@@ -2231,7 +2281,20 @@
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T05:51:00+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29952": {
       "flight_number": "MRJ4803",
