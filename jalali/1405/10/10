@@ -2094,8 +2094,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-30T20:41:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T19:40:58+03:30",
+      "gone_at": "2026-12-31T19:50:57+03:30",
       "history": [
         {
           "at": "2026-12-31T10:51:02+03:30",
@@ -2208,7 +2208,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "2",
@@ -2241,6 +2244,18 @@
             "estimated": [
               "2026-12-31T19:00:00",
               "2026-12-31T20:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:50:57+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
             ]
           }
         }
@@ -6688,15 +6703,12 @@
       },
       "scheduled": "2026-12-31T15:00:00",
       "estimated": "2026-12-31T19:00:00",
-      "actual": null,
+      "actual": "2026-12-31T19:42:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "6",
@@ -6826,6 +6838,32 @@
                 "en": "Ready to Depart",
                 "fa": "آماده پرواز"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:50:57+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:42:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
             ]
           }
         }
