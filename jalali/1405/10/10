@@ -855,7 +855,7 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-31T11:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T12:20:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -881,6 +881,15 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T11:40:59+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T12:20:00"
             ]
           }
         }
@@ -939,14 +948,30 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Ready to Land",
+        "fa": "آماده فرود"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T11:40:59+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Ready to Land",
+                "fa": "آماده فرود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28429": {
       "flight_number": "SHI7387",
@@ -4087,8 +4112,8 @@
       "check_in_end": "2026-12-31T09:00:00",
       "gate_end": null,
       "first_seen": "2026-12-31T01:31:00+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T11:31:19+03:30",
+      "gone_at": "2026-12-31T11:40:59+03:30",
       "history": [
         {
           "at": "2026-12-31T07:01:15+03:30",
@@ -4321,8 +4346,8 @@
       "check_in_end": "2026-12-31T09:30:00",
       "gate_end": null,
       "first_seen": "2026-12-30T20:41:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T11:31:19+03:30",
+      "gone_at": "2026-12-31T11:40:59+03:30",
       "history": [
         {
           "at": "2026-12-31T07:31:16+03:30",
