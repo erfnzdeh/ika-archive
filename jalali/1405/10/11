@@ -1334,15 +1334,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
-      "check_in_text": "21-24",
-      "chute_text": "27",
+      "check_in_text": "11-14",
+      "chute_text": "29",
       "check_in_start": "2027-01-01T03:10:00",
       "check_in_end": "2027-01-01T05:40:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T20:40:57+03:30",
+          "changes": {
+            "check_in_text": [
+              "21-24",
+              "11-14"
+            ],
+            "chute_text": [
+              "27",
+              "29"
+            ]
+          }
+        }
+      ]
     },
     "29971": {
       "flight_number": "IRA719",
@@ -1371,15 +1385,29 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "21",
-      "check_in_text": "11-14",
-      "chute_text": "29",
+      "check_in_text": "21-24",
+      "chute_text": "26",
       "check_in_start": "2027-01-01T03:15:00",
       "check_in_end": "2027-01-01T05:45:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T20:40:57+03:30",
+          "changes": {
+            "check_in_text": [
+              "11-14",
+              "21-24"
+            ],
+            "chute_text": [
+              "29",
+              "26"
+            ]
+          }
+        }
+      ]
     },
     "29972": {
       "flight_number": "IRM1101",
