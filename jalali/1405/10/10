@@ -2292,8 +2292,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Landed",
-        "fa": "فرود آمد"
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2361,6 +2361,21 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T18:01:14+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              },
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2387,8 +2402,8 @@
         "fa": "وارد شد"
       },
       "remark": {
-        "en": "Passport Inspection",
-        "fa": "بازرسی گذرنامه"
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2443,6 +2458,21 @@
               {
                 "en": "Passport Inspection",
                 "fa": "بازرسی گذرنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:01:14+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              },
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
               }
             ]
           }
@@ -2522,10 +2552,7 @@
         "en": "Arrived",
         "fa": "وارد شد"
       },
-      "remark": {
-        "en": "Customs Inspection",
-        "fa": "بازرسی گمرک"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "belt": "1",
@@ -2588,6 +2615,18 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T18:01:14+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -2607,11 +2646,11 @@
         "fa": "یک"
       },
       "scheduled": "2026-12-31T17:45:00",
-      "estimated": null,
+      "estimated": "2026-12-31T19:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2620,7 +2659,27 @@
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T18:01:14+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T19:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28422": {
       "flight_number": "IRB9741",
@@ -2699,11 +2758,11 @@
         "fa": "سلام"
       },
       "scheduled": "2026-12-31T18:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T18:40:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -2712,7 +2771,27 @@
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T18:01:14+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T18:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28423": {
       "flight_number": "IZG3071",
@@ -2731,14 +2810,14 @@
       },
       "scheduled": "2026-12-31T19:00:00",
       "estimated": "2026-12-31T18:30:00",
-      "actual": null,
+      "actual": "2026-12-31T18:00:00",
       "dispatch_status": {
-        "en": "Early",
-        "fa": "زودتر"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": {
-        "en": "New Time",
-        "fa": "زمان جدید"
+        "en": "Landed",
+        "fa": "فرود آمد"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -2746,7 +2825,37 @@
       "first_seen": "2026-12-30T20:41:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T18:01:14+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T18:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Early",
+                "fa": "زودتر"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "New Time",
+                "fa": "زمان جدید"
+              },
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28432": {
       "flight_number": "MRJ4802",
@@ -6649,8 +6758,8 @@
       "check_in_end": "2026-12-31T15:45:00",
       "gate_end": null,
       "first_seen": "2026-12-30T20:41:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T17:50:52+03:30",
+      "gone_at": "2026-12-31T18:01:14+03:30",
       "history": [
         {
           "at": "2026-12-31T13:21:06+03:30",
@@ -6768,15 +6877,12 @@
       },
       "scheduled": "2026-12-31T17:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T17:51:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Ready to Depart",
-        "fa": "آماده پرواز"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -6845,6 +6951,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T18:01:14+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T17:51:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              },
+              null
+            ]
+          }
         }
       ]
     },
@@ -6872,8 +7004,8 @@
         "fa": "به‌ موقع"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "flight_status": "Operational",
       "type": "operational",
@@ -6925,6 +7057,21 @@
               {
                 "en": "Boarding",
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:01:14+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
               }
             ]
           }
