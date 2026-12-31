@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "IKA Flight Board Archive"
+abstract: >-
+  Every reading of the flight board of Imam Khomeini International Airport (IKA, OIIE) in Tehran, read every
+  10 minutes since 2026-12-09, with every change of every flight.
+authors:
+  - family-names: Erfanzadeh
+    given-names: Pourya
+doi: 10.5281/zenodo.25013375 # all versions; Zenodo gives each monthly version its own DOI as well
+url: "https://airpor.ir/"
+repository-code: "https://github.com/erfnzdeh/ika-archive"
+license: CC-BY-4.0 # except the aircraft data, see LICENSE-DATA.md
+date-released: 2026-12-09
+keywords: [flights, aviation, airport, flight delays, Tehran, Iran, IKA, OIIE]
