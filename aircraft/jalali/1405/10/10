@@ -1,16 +1,757 @@
 {
   "arrivals": {
+    "28427": {
+      "flight_number": "TBN7266",
+      "registration": "EP-TBJ",
+      "type": "B734",
+      "icao24": "73504a",
+      "tracked_from": "2026-12-31T05:14:32+03:30",
+      "tracked_to": "2026-12-31T06:22:09+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28405": {
+      "flight_number": "SHR5290",
+      "registration": "EP-HNA",
+      "type": null,
+      "icao24": "7321c1",
+      "tracked_from": "2026-12-30T22:22:05+03:30",
+      "tracked_to": "2026-12-30T23:11:33+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "28406": {
+      "flight_number": "IRA768",
+      "registration": "EP-IJD",
+      "type": "A332",
+      "icao24": "732544",
+      "tracked_from": "2026-12-31T00:40:45+03:30",
+      "tracked_to": "2026-12-31T02:00:53+03:30",
+      "sources": [
+        "adsb.lol",
+        "airlabs"
+      ]
+    },
     "28407": {
       "flight_number": "IRM080",
       "registration": "EP-MTE",
       "type": "B772",
       "icao24": "733685",
-      "tracked_from": "2026-12-30T20:38:22+03:30",
-      "tracked_to": "2026-12-30T20:38:22+03:30",
+      "tracked_from": "2026-12-30T19:22:22+03:30",
+      "tracked_to": "2026-12-31T00:40:34+03:30",
+      "sources": [
+        "adsb.lol",
+        "airlabs"
+      ]
+    },
+    "28408": {
+      "flight_number": "IRM078",
+      "registration": "EP-MMU",
+      "type": "A346",
+      "icao24": "7335b5",
+      "tracked_from": "2026-12-30T21:10:52+03:30",
+      "tracked_to": "2026-12-31T01:58:35+03:30",
+      "sources": [
+        "adsb.lol",
+        "airlabs"
+      ]
+    },
+    "28435": {
+      "flight_number": "TBN7246",
+      "registration": "C5-SUA",
+      "type": "A320",
+      "icao24": "09a050",
+      "tracked_from": "2026-12-31T04:41:21+03:30",
+      "tracked_to": "2026-12-31T07:24:35+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28409": {
+      "flight_number": "QSM2286",
+      "registration": "EP-FQP",
+      "type": "A320",
+      "icao24": "731a30",
+      "tracked_from": "2026-12-31T06:20:57+03:30",
+      "tracked_to": "2026-12-31T06:56:56+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28410": {
+      "flight_number": "CPN7950",
+      "registration": "EP-DOA",
+      "type": "B733",
+      "icao24": "7311e1",
+      "tracked_from": "2026-12-31T11:15:51+03:30",
+      "tracked_to": "2026-12-31T12:37:04+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28436": {
+      "flight_number": "TBN7232",
+      "registration": "EP-TBJ",
+      "type": "B734",
+      "icao24": "73504a",
+      "tracked_from": "2026-12-31T12:24:16+03:30",
+      "tracked_to": "2026-12-31T13:40:30+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28428": {
+      "flight_number": "AXV9201",
+      "registration": "EP-RBC",
+      "type": "B735",
+      "icao24": "734843",
+      "tracked_from": "2026-12-31T10:43:50+03:30",
+      "tracked_to": "2026-12-31T11:46:35+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28429": {
+      "flight_number": "SHI7387",
+      "registration": "EP-FSL",
+      "type": "B733",
+      "icao24": "731a6c",
+      "tracked_from": "2026-12-31T11:54:05+03:30",
+      "tracked_to": "2026-12-31T12:59:42+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28411": {
+      "flight_number": "IRM5118",
+      "registration": "EP-MMC",
+      "type": "A343",
+      "icao24": "7335a3",
+      "tracked_from": "2026-12-31T11:44:50+03:30",
+      "tracked_to": "2026-12-31T14:20:35+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28412": {
+      "flight_number": "VRH6851",
+      "registration": "EP-VAA",
+      "type": "B733",
+      "icao24": "735821",
+      "tracked_from": "2026-12-31T12:19:00+03:30",
+      "tracked_to": "2026-12-31T14:58:37+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28413": {
+      "flight_number": "SHR5292",
+      "registration": "EP-HNA",
+      "type": "A310",
+      "icao24": "7321c1",
+      "tracked_from": "2026-12-31T11:19:40+03:30",
+      "tracked_to": "2026-12-31T14:19:54+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28414": {
+      "flight_number": "IRM1102",
+      "registration": "EP-MJE",
+      "type": "A343",
+      "icao24": "733545",
+      "tracked_from": "2026-12-31T12:26:27+03:30",
+      "tracked_to": "2026-12-31T15:05:24+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28415": {
+      "flight_number": "IRA718",
+      "registration": "EP-IJC",
+      "type": "A332",
+      "icao24": "732543",
+      "tracked_from": "2026-12-31T15:39:01+03:30",
+      "tracked_to": "2026-12-31T18:12:35+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28430": {
+      "flight_number": "MRJ4812",
+      "registration": "EP-SIG",
+      "type": "A306",
+      "icao24": "734d27",
+      "tracked_from": "2026-12-31T18:57:01+03:30",
+      "tracked_to": "2026-12-31T18:57:01+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28416": {
+      "flight_number": "IRZ8263",
+      "registration": "EP-SIM",
+      "type": "B733",
+      "icao24": "734d2d",
+      "tracked_from": "2026-12-31T13:38:32+03:30",
+      "tracked_to": "2026-12-31T15:56:09+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28417": {
+      "flight_number": "IRB9711",
+      "registration": "EP-MDU",
+      "type": "A306",
+      "icao24": "733495",
+      "tracked_from": "2026-12-31T15:30:59+03:30",
+      "tracked_to": "2026-12-31T16:53:08+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28418": {
+      "flight_number": "IRM099",
+      "registration": "EP-MTB",
+      "type": "B772",
+      "icao24": "733682",
+      "tracked_from": "2026-12-31T13:50:27+03:30",
+      "tracked_to": "2026-12-31T13:50:27+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28419": {
+      "flight_number": "CPN7952",
+      "registration": "EP-DOA",
+      "type": "B733",
+      "icao24": "7311e1",
+      "tracked_from": "2026-12-31T17:04:26+03:30",
+      "tracked_to": "2026-12-31T18:27:28+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28420": {
+      "flight_number": "QSM2212",
+      "registration": "EP-FQK",
+      "type": "A306",
+      "icao24": "731a2b",
+      "tracked_from": "2026-12-31T14:31:08+03:30",
+      "tracked_to": "2026-12-31T16:13:13+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28421": {
+      "flight_number": "VRH6804",
+      "registration": "EP-VAT",
+      "type": "B733",
+      "icao24": "735834",
+      "tracked_from": "2026-12-31T14:41:03+03:30",
+      "tracked_to": "2026-12-31T15:23:28+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28422": {
+      "flight_number": "IRB9741",
+      "registration": "EP-MDT",
+      "type": "A320",
+      "icao24": "733494",
+      "tracked_from": "2026-12-31T15:30:59+03:30",
+      "tracked_to": "2026-12-31T16:16:53+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28423": {
+      "flight_number": "IZG3071",
+      "registration": "EP-ZAX",
+      "type": "A319",
+      "icao24": "736838",
+      "tracked_from": "2026-12-31T15:29:48+03:30",
+      "tracked_to": "2026-12-31T15:38:57+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28432": {
+      "flight_number": "MRJ4802",
+      "registration": "EP-AJJ",
+      "type": "A320",
+      "icao24": "73054a",
+      "tracked_from": "2026-12-31T19:03:38+03:30",
+      "tracked_to": "2026-12-31T20:04:22+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28424": {
+      "flight_number": "QSM2250",
+      "registration": "EP-FQP",
+      "type": "A320",
+      "icao24": "731a30",
+      "tracked_from": "2026-12-31T18:10:54+03:30",
+      "tracked_to": "2026-12-31T18:30:30+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28425": {
+      "flight_number": "VRH6818",
+      "registration": "EP-VAA",
+      "type": "B733",
+      "icao24": "735821",
+      "tracked_from": "2026-12-31T19:20:57+03:30",
+      "tracked_to": "2026-12-31T20:00:59+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28438": {
+      "flight_number": "TBN7274",
+      "registration": "EP-TBH",
+      "type": "A310",
+      "icao24": "735048",
+      "tracked_from": "2026-12-31T21:16:51+03:30",
+      "tracked_to": "2026-12-31T23:53:57+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
+    "28433": {
+      "flight_number": "CPN7901",
+      "registration": "EP-KPC",
+      "type": "B735",
+      "icao24": "732e03",
+      "tracked_from": "2027-01-01T00:19:35+03:30",
+      "tracked_to": "2027-01-01T01:21:58+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28434": {
+      "flight_number": "IZG3021",
+      "registration": "EP-ZAX",
+      "type": "A319",
+      "icao24": "736838",
+      "tracked_from": "2026-12-31T22:32:26+03:30",
+      "tracked_to": "2026-12-31T23:35:43+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "28426": {
+      "flight_number": "IRB9701",
+      "registration": "EP-MDM",
+      "type": "A306",
+      "icao24": "73348d",
+      "tracked_from": "2026-12-31T21:30:56+03:30",
+      "tracked_to": "2026-12-31T21:51:01+03:30",
       "sources": [
         "airlabs"
       ]
     }
   },
-  "departures": {}
+  "departures": {
+    "29958": {
+      "flight_number": "TBN7245",
+      "registration": "C5-SUA",
+      "type": "A320",
+      "icao24": "09a050",
+      "tracked_from": "2026-12-31T02:17:06+03:30",
+      "tracked_to": "2026-12-31T03:07:08+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "29927": {
+      "flight_number": "QSM2287",
+      "registration": "EP-FQP",
+      "type": "A320",
+      "icao24": "731a30",
+      "tracked_from": "2026-12-31T01:59:04+03:30",
+      "tracked_to": "2026-12-31T01:59:04+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29960": {
+      "flight_number": "TBN7281",
+      "registration": "EP-TBH",
+      "type": "A310",
+      "icao24": "735048",
+      "tracked_from": "2026-12-31T06:10:51+03:30",
+      "tracked_to": "2026-12-31T09:01:29+03:30",
+      "sources": [
+        "flightera"
+      ]
+    },
+    "29929": {
+      "flight_number": "IRA719",
+      "registration": "EP-IJC",
+      "type": "A332",
+      "icao24": "732543",
+      "tracked_from": "2026-12-31T10:28:27+03:30",
+      "tracked_to": "2026-12-31T13:23:23+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29930": {
+      "flight_number": "IRM5119",
+      "registration": "EP-MMC",
+      "type": "A343",
+      "icao24": "7335a3",
+      "tracked_from": "2026-12-31T08:04:53+03:30",
+      "tracked_to": "2026-12-31T08:04:53+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29931": {
+      "flight_number": "VRH6805",
+      "registration": "EP-VAT",
+      "type": "B733",
+      "icao24": "735834",
+      "tracked_from": "2026-12-31T07:47:11+03:30",
+      "tracked_to": "2026-12-31T07:47:11+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29932": {
+      "flight_number": "CPN7951",
+      "registration": "EP-DOA",
+      "type": "B733",
+      "icao24": "7311e1",
+      "tracked_from": "2026-12-31T07:59:03+03:30",
+      "tracked_to": "2026-12-31T09:24:56+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29933": {
+      "flight_number": "VRH6850",
+      "registration": "EP-VAA",
+      "type": "B733",
+      "icao24": "735821",
+      "tracked_from": "2026-12-31T08:15:01+03:30",
+      "tracked_to": "2026-12-31T10:29:27+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29934": {
+      "flight_number": "IRM098",
+      "registration": "EP-MTB",
+      "type": "B772",
+      "icao24": "733682",
+      "tracked_from": "2026-12-31T08:48:53+03:30",
+      "tracked_to": "2026-12-31T09:40:40+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29951": {
+      "flight_number": "CPN7918",
+      "registration": "EP-KPB",
+      "type": "B735",
+      "icao24": "732e02",
+      "tracked_from": "2026-12-31T08:09:15+03:30",
+      "tracked_to": "2026-12-31T09:26:06+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29935": {
+      "flight_number": "IRM1101",
+      "registration": "EP-MJE",
+      "type": "A343",
+      "icao24": "733545",
+      "tracked_from": "2026-12-31T08:29:35+03:30",
+      "tracked_to": "2026-12-31T10:29:48+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29961": {
+      "flight_number": "TBN7231",
+      "registration": "EP-TBJ",
+      "type": "B734",
+      "icao24": "73504a",
+      "tracked_from": "2026-12-31T09:25:53+03:30",
+      "tracked_to": "2026-12-31T10:43:05+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29936": {
+      "flight_number": "QSM2213",
+      "registration": "EP-FQK",
+      "type": "A306",
+      "icao24": "731a2b",
+      "tracked_from": "2026-12-31T09:58:36+03:30",
+      "tracked_to": "2026-12-31T10:19:58+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29952": {
+      "flight_number": "MRJ4803",
+      "registration": "EP-AJJ",
+      "type": "A320",
+      "icao24": "73054a",
+      "tracked_from": "2026-12-31T09:21:44+03:30",
+      "tracked_to": "2026-12-31T10:36:39+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29953": {
+      "flight_number": "SHI7386",
+      "registration": "EP-FSL",
+      "type": "B733",
+      "icao24": "731a6c",
+      "tracked_from": "2026-12-31T10:14:01+03:30",
+      "tracked_to": "2026-12-31T10:54:33+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29937": {
+      "flight_number": "IRB9710",
+      "registration": "EP-MDU",
+      "type": "A306",
+      "icao24": "733495",
+      "tracked_from": "2026-12-31T10:21:02+03:30",
+      "tracked_to": "2026-12-31T10:49:22+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29938": {
+      "flight_number": "IRZ8262",
+      "registration": "EP-SIM",
+      "type": "B733",
+      "icao24": "734d2d",
+      "tracked_from": "2026-12-31T09:52:47+03:30",
+      "tracked_to": "2026-12-31T12:27:56+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29959": {
+      "flight_number": "TBZ6617",
+      "registration": "EP-TAD",
+      "type": "A320",
+      "icao24": "735024",
+      "tracked_from": "2026-12-31T10:34:22+03:30",
+      "tracked_to": "2026-12-31T13:32:44+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29939": {
+      "flight_number": "IRB9740",
+      "registration": "EP-MDT",
+      "type": "A320",
+      "icao24": "733494",
+      "tracked_from": "2026-12-31T10:50:16+03:30",
+      "tracked_to": "2026-12-31T10:50:16+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29940": {
+      "flight_number": "IZG3070",
+      "registration": "EP-ZAX",
+      "type": "A319",
+      "icao24": "736838",
+      "tracked_from": "2026-12-31T10:38:47+03:30",
+      "tracked_to": "2026-12-31T13:38:49+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29941": {
+      "flight_number": "CPN7953",
+      "registration": "EP-DOA",
+      "type": "B733",
+      "icao24": "7311e1",
+      "tracked_from": "2026-12-31T14:25:00+03:30",
+      "tracked_to": "2026-12-31T15:44:44+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29954": {
+      "flight_number": "AXV9200",
+      "registration": "EP-RBC",
+      "type": "B735",
+      "icao24": "734843",
+      "tracked_from": "2026-12-31T16:01:58+03:30",
+      "tracked_to": "2026-12-31T17:21:46+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29955": {
+      "flight_number": "CPN7900",
+      "registration": "EP-KPC",
+      "type": "B735",
+      "icao24": "732e03",
+      "tracked_from": "2026-12-31T15:25:55+03:30",
+      "tracked_to": "2026-12-31T16:48:51+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29963": {
+      "flight_number": "TBN7265",
+      "registration": "C5-SUA",
+      "type": "A320",
+      "icao24": "09a050",
+      "tracked_from": "2026-12-31T19:41:26+03:30",
+      "tracked_to": "2026-12-31T20:57:58+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29942": {
+      "flight_number": "QSM2251",
+      "registration": "EP-FQP",
+      "type": "A320",
+      "icao24": "731a30",
+      "tracked_from": "2026-12-31T15:56:52+03:30",
+      "tracked_to": "2026-12-31T16:59:28+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29943": {
+      "flight_number": "IRB9700",
+      "registration": "EP-MDM",
+      "type": "A306",
+      "icao24": "73348d",
+      "tracked_from": "2026-12-31T16:29:47+03:30",
+      "tracked_to": "2026-12-31T19:11:25+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29944": {
+      "flight_number": "VRH6817",
+      "registration": "EP-VAA",
+      "type": "B733",
+      "icao24": "735821",
+      "tracked_from": "2026-12-31T16:59:50+03:30",
+      "tracked_to": "2026-12-31T18:13:43+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29945": {
+      "flight_number": "SHR5291",
+      "registration": "EP-HNA",
+      "type": "A310",
+      "icao24": "7321c1",
+      "tracked_from": "2026-12-31T17:47:44+03:30",
+      "tracked_to": "2026-12-31T20:48:57+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29964": {
+      "flight_number": "IRZ8244",
+      "registration": "EP-SIM",
+      "type": "B733",
+      "icao24": "734d2d",
+      "tracked_from": "2026-12-31T18:14:38+03:30",
+      "tracked_to": "2026-12-31T19:32:49+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29946": {
+      "flight_number": "QSM2215",
+      "registration": "EP-FQK",
+      "type": "A306",
+      "icao24": "731a2b",
+      "tracked_from": "2026-12-31T19:17:08+03:30",
+      "tracked_to": "2026-12-31T21:51:04+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29947": {
+      "flight_number": "IRA769",
+      "registration": "EP-IJC",
+      "type": "A332",
+      "icao24": "732543",
+      "tracked_from": "2026-12-31T21:11:02+03:30",
+      "tracked_to": "2026-12-31T21:50:44+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29948": {
+      "flight_number": "IRM077",
+      "registration": "EP-MMG",
+      "type": "A346",
+      "icao24": "7335a7",
+      "tracked_from": "2026-12-31T20:35:38+03:30",
+      "tracked_to": "2026-12-31T20:35:38+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29956": {
+      "flight_number": "IZG3020",
+      "registration": "EP-ZAX",
+      "type": "A319",
+      "icao24": "736838",
+      "tracked_from": "2026-12-31T20:19:25+03:30",
+      "tracked_to": "2026-12-31T21:32:57+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "29957": {
+      "flight_number": "IRA5329",
+      "registration": "EP-IJD",
+      "type": "A332",
+      "icao24": "732544",
+      "tracked_from": "2026-12-31T21:48:48+03:30",
+      "tracked_to": "2026-12-31T21:48:48+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29949": {
+      "flight_number": "IRM081",
+      "registration": "EP-MTE",
+      "type": "B772",
+      "icao24": "733685",
+      "tracked_from": "2026-12-31T21:35:48+03:30",
+      "tracked_to": "2026-12-31T21:35:48+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29950": {
+      "flight_number": "IRM131",
+      "registration": "EP-MTB",
+      "type": "B772",
+      "icao24": "733682",
+      "tracked_from": "2026-12-31T22:05:55+03:30",
+      "tracked_to": "2027-01-01T03:43:40+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
 }

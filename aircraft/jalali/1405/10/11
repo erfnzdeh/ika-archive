@@ -1,0 +1,27 @@
+{
+  "arrivals": {
+    "28443": {
+      "flight_number": "IRM090",
+      "registration": "EP-MTA",
+      "type": "B772",
+      "icao24": "733681",
+      "tracked_from": "2026-12-31T19:48:55+03:30",
+      "tracked_to": "2026-12-31T21:50:16+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28444": {
+      "flight_number": "IRM076",
+      "registration": "EP-MMR",
+      "type": "A346",
+      "icao24": "7335b2",
+      "tracked_from": "2026-12-31T19:48:26+03:30",
+      "tracked_to": "2026-12-31T20:32:04+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    }
+  },
+  "departures": {}
+}
