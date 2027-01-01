@@ -455,8 +455,8 @@
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-31T20:00:58+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": [
         {
           "at": "2027-01-01T10:40:51+03:30",
@@ -506,8 +506,8 @@
       "type": "operational",
       "belt": "1",
       "first_seen": "2026-12-31T20:00:58+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": []
     },
     "28448": {
@@ -526,13 +526,16 @@
         "fa": "یک"
       },
       "scheduled": "2027-01-01T11:45:00",
-      "estimated": "2027-01-01T16:00:00",
+      "estimated": null,
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Wait for Announce",
+        "fa": "در انتظار اعلام"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
@@ -555,6 +558,22 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-01T16:00:00",
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Wait for Announce",
+                "fa": "در انتظار اعلام"
               }
             ]
           }
@@ -588,8 +607,8 @@
       "type": "operational",
       "belt": "2",
       "first_seen": "2026-12-31T20:00:58+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": []
     },
     "28449": {
@@ -608,16 +627,19 @@
         "fa": "یک"
       },
       "scheduled": "2027-01-01T12:50:00",
-      "estimated": "2027-01-01T14:30:00",
-      "actual": null,
+      "estimated": "2027-01-01T15:20:00",
+      "actual": "2027-01-01T15:15:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Passport Inspection",
+        "fa": "بازرسی گذرنامه"
+      },
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "1",
       "first_seen": "2026-12-31T20:00:58+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -640,6 +662,40 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-01T14:30:00",
+              "2027-01-01T15:20:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T15:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Passport Inspection",
+                "fa": "بازرسی گذرنامه"
+              }
+            ],
+            "belt": [
+              "3",
+              "1"
+            ]
+          }
         }
       ]
     },
@@ -659,20 +715,48 @@
         "fa": "یک"
       },
       "scheduled": "2027-01-01T13:20:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T14:10:00",
+      "actual": "2027-01-01T14:21:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "1",
+      "belt": "5",
       "first_seen": "2026-12-31T20:00:58+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T14:10:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T14:21:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "belt": [
+              "1",
+              "5"
+            ]
+          }
+        }
+      ]
     },
     "28451": {
       "flight_number": "IRM1102",
@@ -690,20 +774,54 @@
         "fa": "یک"
       },
       "scheduled": "2027-01-01T13:25:00",
-      "estimated": null,
-      "actual": null,
+      "estimated": "2027-01-01T14:40:00",
+      "actual": "2027-01-01T14:58:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Customs Inspection",
+        "fa": "بازرسی گمرک"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-31T20:00:58+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T14:40:00"
+            ],
+            "actual": [
+              null,
+              "2027-01-01T14:58:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Customs Inspection",
+                "fa": "بازرسی گمرک"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28452": {
       "flight_number": "SHR5292",
@@ -732,8 +850,8 @@
       "type": "operational",
       "belt": "5",
       "first_seen": "2026-12-31T20:00:58+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": []
     },
     "28453": {
@@ -753,10 +871,10 @@
       },
       "scheduled": "2027-01-01T14:35:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T14:26:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -765,7 +883,27 @@
       "first_seen": "2026-12-31T20:00:58+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T14:26:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28454": {
       "flight_number": "CPN7950",
@@ -783,11 +921,11 @@
         "fa": "یک"
       },
       "scheduled": "2027-01-01T15:30:00",
-      "estimated": null,
+      "estimated": "2027-01-01T16:30:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "flight_status": "Operational",
@@ -796,7 +934,27 @@
       "first_seen": "2026-12-31T20:00:58+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T16:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28455": {
       "flight_number": "SHI8307",
@@ -815,19 +973,49 @@
       },
       "scheduled": "2027-01-01T15:45:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T15:26:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "به‌ موقع"
+        "en": "Arrived",
+        "fa": "وارد شد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Landed",
+        "fa": "فرود آمد"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "belt": "3",
       "first_seen": "2026-12-31T20:00:58+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T15:26:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "به‌ موقع"
+              },
+              {
+                "en": "Arrived",
+                "fa": "وارد شد"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Landed",
+                "fa": "فرود آمد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "28469": {
       "flight_number": "MEH4181",
@@ -1226,11 +1414,21 @@
       "remark": null,
       "flight_status": "Operational",
       "type": "operational",
-      "belt": "3",
+      "belt": "5",
       "first_seen": "2026-12-31T20:00:58+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "belt": [
+              "3",
+              "5"
+            ]
+          }
+        }
+      ]
     },
     "28473": {
       "flight_number": "IRZ8245",
@@ -1969,16 +2167,13 @@
         "fa": "یک"
       },
       "scheduled": "2027-01-01T08:45:00",
-      "estimated": "2027-01-01T12:30:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2027-01-01T15:11:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
-      "remark": {
-        "en": "Check-in Now",
-        "fa": "در حال پذیرش"
-      },
+      "remark": null,
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
@@ -2031,6 +2226,36 @@
                 "en": "Check-in Now",
                 "fa": "در حال پذیرش"
               }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-01T12:30:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2027-01-01T15:11:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              },
+              null
             ]
           }
         }
@@ -2143,8 +2368,8 @@
       "check_in_end": "2027-01-01T09:10:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": [
         {
           "at": "2027-01-01T10:40:51+03:30",
@@ -2200,8 +2425,8 @@
       "check_in_end": "2027-01-01T09:30:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": [
         {
           "at": "2027-01-01T10:40:51+03:30",
@@ -2260,8 +2485,8 @@
       "check_in_end": "2027-01-01T09:45:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": [
         {
           "at": "2027-01-01T10:40:51+03:30",
@@ -2313,8 +2538,8 @@
       "check_in_end": "2027-01-01T10:55:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": [
         {
           "at": "2027-01-01T10:40:51+03:30",
@@ -2370,8 +2595,8 @@
       "check_in_end": "2027-01-01T11:25:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": [
         {
           "at": "2027-01-01T10:40:51+03:30",
@@ -2423,8 +2648,8 @@
       "check_in_end": "2027-01-01T12:15:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": [
         {
           "at": "2027-01-01T10:40:51+03:30",
@@ -2476,8 +2701,8 @@
       "check_in_end": "2027-01-01T12:15:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T10:40:51+03:30",
+      "gone_at": "2027-01-01T15:41:08+03:30",
       "history": [
         {
           "at": "2027-01-01T10:40:51+03:30",
@@ -2510,7 +2735,7 @@
         "fa": "سلام"
       },
       "scheduled": "2027-01-01T14:45:00",
-      "estimated": "2027-01-01T19:00:00",
+      "estimated": "2027-01-01T21:15:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -2520,7 +2745,7 @@
       "flight_status": "Operational",
       "type": "operational",
       "gate": "3",
-      "check_in_text": "118-121",
+      "check_in_text": "123-126",
       "chute_text": "03",
       "check_in_start": "2027-01-01T16:00:00",
       "check_in_end": "2027-01-01T18:15:00",
@@ -2555,6 +2780,19 @@
               "2027-01-01T18:15:00"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-01T19:00:00",
+              "2027-01-01T21:15:00"
+            ],
+            "check_in_text": [
+              "118-121",
+              "123-126"
+            ]
+          }
         }
       ]
     },
@@ -2581,7 +2819,10 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "9",
@@ -2620,6 +2861,18 @@
               "2027-01-01T15:35:00"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2646,7 +2899,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -2658,7 +2914,20 @@
       "first_seen": "2026-12-31T19:50:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29986": {
       "flight_number": "IRB9700",
@@ -2683,19 +2952,43 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "12",
-      "check_in_text": "32-36",
+      "check_in_text": "36",
       "chute_text": "23",
       "check_in_start": "2027-01-01T12:50:00",
-      "check_in_end": "2027-01-01T15:00:00",
+      "check_in_end": "2027-01-01T15:20:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "check_in_text": [
+              "32-36",
+              "36"
+            ],
+            "check_in_end": [
+              "2027-01-01T15:00:00",
+              "2027-01-01T15:20:00"
+            ]
+          }
+        }
+      ]
     },
     "29987": {
       "flight_number": "IRB9724",
@@ -2720,7 +3013,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "26",
@@ -2732,7 +3028,20 @@
       "first_seen": "2026-12-31T19:50:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29988": {
       "flight_number": "VRH6846",
@@ -2757,14 +3066,17 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Gate",
+        "fa": "پذیرش گیت خروج"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "23",
-      "check_in_text": "83-86",
+      "check_in_text": "85",
       "chute_text": "01",
       "check_in_start": "2027-01-01T13:15:00",
-      "check_in_end": "2027-01-01T15:30:00",
+      "check_in_end": "2027-01-01T15:40:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
       "last_seen": null,
@@ -2780,6 +3092,26 @@
             "check_in_end": [
               "2027-01-01T16:15:00",
               "2027-01-01T15:30:00"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Gate",
+                "fa": "پذیرش گیت خروج"
+              }
+            ],
+            "check_in_text": [
+              "83-86",
+              "85"
+            ],
+            "check_in_end": [
+              "2027-01-01T15:30:00",
+              "2027-01-01T15:40:00"
             ]
           }
         }
@@ -2808,7 +3140,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -2827,6 +3162,18 @@
             "check_in_text": [
               "61-64",
               "61-62"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
@@ -2855,7 +3202,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "5",
@@ -2874,6 +3224,18 @@
             "check_in_text": [
               "101-104",
               "101-103"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
             ]
           }
         }
@@ -2902,7 +3264,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "22",
@@ -2914,7 +3279,20 @@
       "first_seen": "2026-12-31T19:50:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29991": {
       "flight_number": "QSM2251",
@@ -2939,10 +3317,13 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
-      "gate": "25",
+      "gate": "24",
       "check_in_text": "55-58",
       "chute_text": "09",
       "check_in_start": "2027-01-01T14:50:00",
@@ -2962,6 +3343,22 @@
             "chute_text": [
               "29",
               "09"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ],
+            "gate": [
+              "25",
+              "24"
             ]
           }
         }
@@ -2990,7 +3387,10 @@
         "en": "On Time",
         "fa": "به‌ موقع"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "در حال پذیرش"
+      },
       "flight_status": "Operational",
       "type": "operational",
       "gate": "11",
@@ -3002,7 +3402,20 @@
       "first_seen": "2026-12-31T19:50:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "در حال پذیرش"
+              }
+            ]
+          }
+        }
+      ]
     },
     "29993": {
       "flight_number": "IRM079",
@@ -3163,14 +3576,24 @@
       "type": "operational",
       "gate": "5",
       "check_in_text": "101-104",
-      "chute_text": "03",
+      "chute_text": "05",
       "check_in_start": "2027-01-01T17:05:00",
       "check_in_end": "2027-01-01T19:05:00",
       "gate_end": null,
       "first_seen": "2026-12-31T19:50:57+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T15:41:08+03:30",
+          "changes": {
+            "chute_text": [
+              "03",
+              "05"
+            ]
+          }
+        }
+      ]
     },
     "29995": {
       "flight_number": "MRJ4835",
