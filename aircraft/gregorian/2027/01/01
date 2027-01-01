@@ -23,5 +23,28 @@
       ]
     }
   },
-  "departures": {}
+  "departures": {
+    "29978": {
+      "flight_number": "IRB9710",
+      "registration": "EP-MDL",
+      "type": "A310",
+      "icao24": "73348c",
+      "tracked_from": "2027-01-01T10:41:28+03:30",
+      "tracked_to": "2027-01-01T10:51:22+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "29981": {
+      "flight_number": "VRH6817",
+      "registration": "EP-VAA",
+      "type": "B733",
+      "icao24": "735821",
+      "tracked_from": "2027-01-01T10:52:22+03:30",
+      "tracked_to": "2027-01-01T10:52:22+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    }
+  }
 }
