@@ -1,0 +1,72 @@
+{
+  "arrivals": {
+    "28524": {
+      "flight_number": "IRB9701",
+      "registration": "EP-MDU",
+      "type": "A306",
+      "icao24": "733495",
+      "tracked_from": "2027-01-01T22:20:52+03:30",
+      "tracked_to": "2027-01-01T22:20:52+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28529": {
+      "flight_number": "IRM130",
+      "registration": "EP-MTB",
+      "type": "B772",
+      "icao24": "733682",
+      "tracked_from": "2027-01-01T22:20:54+03:30",
+      "tracked_to": "2027-01-01T22:20:54+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28530": {
+      "flight_number": "IRA768",
+      "registration": "EP-IJD",
+      "type": "A332",
+      "icao24": "732544",
+      "tracked_from": "2027-01-02T01:30:53+03:30",
+      "tracked_to": "2027-01-02T01:30:53+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28531": {
+      "flight_number": "IRM080",
+      "registration": "EP-MTE",
+      "type": "B772",
+      "icao24": "733685",
+      "tracked_from": "2027-01-01T19:48:56+03:30",
+      "tracked_to": "2027-01-02T01:29:52+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    },
+    "28532": {
+      "flight_number": "IRM076",
+      "registration": "EP-MMG",
+      "type": "A346",
+      "icao24": "7335a7",
+      "tracked_from": "2027-01-01T19:56:23+03:30",
+      "tracked_to": "2027-01-02T01:29:52+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    }
+  },
+  "departures": {
+    "30010": {
+      "flight_number": "IRB9702",
+      "registration": "EP-MDL",
+      "type": "A310",
+      "icao24": "73348c",
+      "tracked_from": "2027-01-02T01:29:50+03:30",
+      "tracked_to": "2027-01-02T01:29:50+03:30",
+      "sources": [
+        "airlabs"
+      ]
+    }
+  }
+}
